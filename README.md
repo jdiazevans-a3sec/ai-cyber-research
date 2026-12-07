@@ -1,0 +1,31 @@
+# Notas de investigación: IA aplicada a la ciberseguridad
+
+Notas técnicas cortas, con formato de preprint, sobre evaluación de sistemas de IA en operaciones de seguridad, conocimiento estructurado para seguridad y gobierno de la propia IA. Cada nota plantea una pregunta, describe un método reproducible, informa de los resultados (también los negativos) y declara sus límites.
+
+Autor: Javier Díaz Evans · ORCID: _pendiente_
+
+## Líneas de investigación
+
+1. **Evaluación y confianza en decisiones de IA**: cómo medir si un sistema automático de triaje o cierre de alertas es fiable antes de darle autonomía.
+2. **Conocimiento estructurado para seguridad**: grafos, ontologías y catálogos (CVE, CWE, CAPEC, ATT&CK, D3FEND) como base para agentes.
+3. **Gobierno y seguridad de la IA**: control de agentes con herramientas, soberanía de modelos y criptografía postcuántica.
+
+## Notas
+
+| Id | Título | Estado | DOI |
+| --- | --- | --- | --- |
+| [2026-001](notas/2026-001-cadena-cwe-capec-attack/nota.md) | ¿Sirve la cadena CWE→CAPEC→ATT&CK para atribuir técnicas a una vulnerabilidad? Una evaluación con datos abiertos | borrador | — |
+
+## Cómo citar
+
+Cada nota tiene su propio DOI en Zenodo cuando se publica. Para citar el repositorio completo, usa [`CITATION.cff`](CITATION.cff).
+
+## Licencias
+
+- Texto y figuras: [CC BY 4.0](LICENSE).
+- Código de experimentos: [Apache-2.0](LICENSE-CODE).
+- Los datos de terceros conservan su licencia original; cada nota indica de dónde se descargan.
+
+## Reglas de este repositorio
+
+Solo contiene datos públicos o sintéticos. Ninguna nota identifica organizaciones, infraestructuras ni sistemas concretos. Antes de fusionar, cada cambio pasa un filtro automático y una revisión humana: ver [`sanitizacion/`](sanitizacion/).

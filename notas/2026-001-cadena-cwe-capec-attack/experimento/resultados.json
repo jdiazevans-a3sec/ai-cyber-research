@@ -1,0 +1,27 @@
+{
+  "kev": {
+    "cves": 1814,
+    "con_cwe_especifica": 1639,
+    "con_capec": 1231,
+    "con_tecnica_por_cadena": 543,
+    "tecnicas_por_cve_mediana": 7,
+    "tecnicas_por_cve_p90": 25
+  },
+  "acuerdo_ctid": {
+    "cves_ctid_con_tecnica": 827,
+    "con_cwe_especifica": 457,
+    "linea_base_tecnica_mas_frecuente": "T1190",
+    "linea_base_acierto": 198,
+    "con_tecnica_por_cadena": 158,
+    "al_menos_una_coincidencia_exacta": 9,
+    "al_menos_una_coincidencia_tecnica_padre": 28,
+    "precision_media_padre": 0.093,
+    "recall_medio_padre": 0.113,
+    "tecnicas_padre_por_cve_mediana": 6.0
+  },
+  "catalogo": {
+    "capec_con_attack": 177,
+    "capec_total": 559,
+    "cwe_con_capec": 336
+  }
+}

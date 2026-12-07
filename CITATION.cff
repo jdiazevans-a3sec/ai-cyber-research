@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Si usas este material, cítalo así."
+title: "Notas de investigación: IA aplicada a la ciberseguridad"
+type: dataset
+authors:
+  - family-names: "Díaz Evans"
+    given-names: "Javier"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # pendiente
+    # affiliation: "A3Sec"                              # pendiente de decidir
+license: CC-BY-4.0
+repository-code: "https://github.com/OWNER/ai-cyber-research"
+keywords:
+  - cybersecurity
+  - artificial intelligence
+  - security operations
+  - knowledge graphs
+  - MITRE ATT&CK

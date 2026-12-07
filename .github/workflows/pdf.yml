@@ -1,0 +1,24 @@
+name: pdf
+on:
+  push:
+    branches: [main]
+    paths: ["notas/**/nota.md"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  pdf:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar pandoc y LaTeX
+        run: sudo apt-get update && sudo apt-get install -y pandoc texlive-xetex texlive-lang-spanish
+      - name: Generar PDF de cada nota
+        run: |
+          for n in notas/*/nota.md; do
+            pandoc "$n" -o "${n%.md}.pdf" --pdf-engine=xelatex -V geometry:margin=2.5cm -V lang=es --number-sections
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: notas-pdf
+          path: notas/*/nota.pdf

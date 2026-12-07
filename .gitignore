@@ -1,0 +1,5 @@
+datos-descargados/
+*.pyc
+__pycache__/
+.DS_Store
+sanitizacion/terminos-prohibidos.txt

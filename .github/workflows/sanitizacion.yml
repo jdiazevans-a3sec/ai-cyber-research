@@ -1,0 +1,27 @@
+name: sanitizacion
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  filtro:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Términos prohibidos y patrones genéricos
+        env:
+          TERMINOS_PROHIBIDOS: ${{ secrets.TERMINOS_PROHIBIDOS }}
+        run: |
+          if [ -z "$TERMINOS_PROHIBIDOS" ]; then echo "Falta el secreto TERMINOS_PROHIBIDOS"; exit 1; fi
+          python -I scripts/sanitizar.py .
+      - name: Secretos en todo el historial
+        uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -1,0 +1,6 @@
+# Una cadena exacta por línea que el filtro debe ignorar, con su motivo en un comentario anterior.
+# Huellas SHA-256 de los ficheros públicos usados en la nota 2026-001 (reproducibilidad).
+2bc6299ff4ae1571221e64ba1f4664ee20199488dbce23846f415efab04cbae1
+209e189bcfcea184a39a67a6ce90a491359661f46d8f24b744cf594b7b68ded2
+6ba3971aefee4c2ce4d29c2b50b85acab15016133f1f60a765229d780af4f44f
+b1daf3ed8918838e55f0f424f67fdb343882622c06d7c1c67e8a92624b19eea9

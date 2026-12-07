@@ -1,0 +1,16 @@
+id: "AAAA-NNN"
+titulo: ""
+version: "0.1"
+fecha: "AAAA-MM-DD"
+estado: borrador        # borrador | revisada | publicada
+autores:
+  - "Javier Díaz Evans"
+palabras_clave: []
+acm_ccs: []             # p. ej. "Security and privacy → Intrusion/anomaly detection and malware mitigation"
+arxiv_categoria: ""     # cs.CR, cs.AI, cs.LG
+doi: ""
+datos: []               # fuentes públicas: nombre, URL, versión o fecha de descarga, sha256
+revision:
+  filtro_automatico: pendiente
+  revisor_humano: ""
+  fecha_revision: ""

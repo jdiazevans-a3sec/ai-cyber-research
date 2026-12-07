@@ -1,0 +1,35 @@
+id: "2026-001"
+titulo: "¿Sirve la cadena CWE→CAPEC→ATT&CK para atribuir técnicas a una vulnerabilidad? Una evaluación con datos abiertos"
+version: "0.1"
+fecha: "2026-12-07"
+estado: borrador
+autores:
+  - "Javier Díaz Evans"
+palabras_clave: [CVE, CWE, CAPEC, MITRE ATT&CK, vulnerability management, threat-informed defense, evaluation]
+acm_ccs: ["Security and privacy → Vulnerability management"]
+arxiv_categoria: cs.CR
+doi: ""
+datos:
+  - nombre: CISA KEV (réplica cisagov/kev-data, rama develop)
+    url: https://raw.githubusercontent.com/cisagov/kev-data/develop/known_exploited_vulnerabilities.csv
+    descarga: "2026-12-07"
+    sha256: 2bc6299ff4ae1571221e64ba1f4664ee20199488dbce23846f415efab04cbae1
+  - nombre: CWE vista 1000 (CSV)
+    url: https://cwe.mitre.org/data/csv/1000.csv.zip
+    descarga: "2026-12-07"
+    sha256: 209e189bcfcea184a39a67a6ce90a491359661f46d8f24b744cf594b7b68ded2
+  - nombre: CAPEC vista 1000 (CSV)
+    url: https://capec.mitre.org/data/csv/1000.csv.zip
+    descarga: "2026-12-07"
+    sha256: 6ba3971aefee4c2ce4d29c2b50b85acab15016133f1f60a765229d780af4f44f
+  - nombre: CTID attack_to_cve
+    url: https://github.com/center-for-threat-informed-defense/attack_to_cve
+    descarga: "2026-12-07"
+    sha256: b1daf3ed8918838e55f0f424f67fdb343882622c06d7c1c67e8a92624b19eea9
+  - nombre: CVE List v5 (836 registros de los CVE del CTID)
+    url: https://github.com/CVEProject/cvelistV5
+    descarga: "2026-12-07"
+revision:
+  filtro_automatico: verde (2026-12-07, 46 términos)
+  revisor_humano: ""
+  fecha_revision: ""

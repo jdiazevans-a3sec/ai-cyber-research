@@ -1,0 +1,11 @@
+{
+  "title": "Notas de investigación: IA aplicada a la ciberseguridad",
+  "upload_type": "publication",
+  "publication_type": "workingpaper",
+  "creators": [
+    {"name": "Díaz Evans, Javier"}
+  ],
+  "license": "cc-by-4.0",
+  "language": "spa",
+  "keywords": ["cybersecurity", "artificial intelligence", "security operations", "knowledge graphs", "MITRE ATT&CK"]
+}
