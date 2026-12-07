@@ -3,9 +3,18 @@
   "upload_type": "publication",
   "publication_type": "workingpaper",
   "creators": [
-    {"name": "Díaz Evans, Javier"}
+    {
+      "name": "Díaz Evans, Javier",
+      "orcid": "0009-0009-1798-947X"
+    }
   ],
   "license": "cc-by-4.0",
   "language": "spa",
-  "keywords": ["cybersecurity", "artificial intelligence", "security operations", "knowledge graphs", "MITRE ATT&CK"]
+  "keywords": [
+    "cybersecurity",
+    "artificial intelligence",
+    "security operations",
+    "knowledge graphs",
+    "MITRE ATT&CK"
+  ]
 }

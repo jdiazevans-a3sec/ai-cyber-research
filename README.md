@@ -2,7 +2,7 @@
 
 Notas técnicas cortas, con formato de preprint, sobre evaluación de sistemas de IA en operaciones de seguridad, conocimiento estructurado para seguridad y gobierno de la propia IA. Cada nota plantea una pregunta, describe un método reproducible, informa de los resultados (también los negativos) y declara sus límites.
 
-Autor: Javier Díaz Evans · ORCID: _pendiente_
+Autor: Javier Díaz Evans · ORCID: [0009-0009-1798-947X](https://orcid.org/0009-0009-1798-947X)
 
 ## Líneas de investigación
 
