@@ -1,0 +1,18 @@
+id: "2026-002"
+titulo: "Medir antes de delegar: un protocolo para evaluar la concordancia entre el cierre de alertas por IA y el veredicto de los analistas"
+version: "0.1"
+fecha: "2026-12-07"
+estado: borrador
+autores:
+  - "Javier Díaz Evans"
+palabras_clave: [security operations, alert triage, AI autonomy, inter-rater agreement, Cohen's kappa, selective classification, calibration, evaluation]
+acm_ccs: ["Security and privacy → Intrusion/anomaly detection and malware mitigation", "Computing methodologies → Machine learning"]
+arxiv_categoria: cs.CR
+doi: ""
+datos:
+  - nombre: Simulación sintética (semilla 7)
+    url: experimento/simulacion.py
+revision:
+  filtro_automatico: verde (2026-12-07, 46 términos)
+  revisor_humano: ""
+  fecha_revision: ""

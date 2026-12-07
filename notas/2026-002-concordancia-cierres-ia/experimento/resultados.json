@@ -1,0 +1,62 @@
+{
+  "parametros": {
+    "casos": 2000,
+    "prevalencia_fp": 0.8,
+    "semilla": 7
+  },
+  "S1_siempre_fp": {
+    "cobertura": 1.0,
+    "acuerdo_bruto_sobre_decididos": 0.793,
+    "ic95_acuerdo": [
+      0.775,
+      0.811
+    ],
+    "acuerdo_sobre_todos (duda = error)": 0.793,
+    "kappa_sobre_decididos": 0.0,
+    "tp_cerrados_como_fp (tasa sobre TP reales)": 1.0
+  },
+  "S2_abstencion_masiva": {
+    "cobertura": 0.025,
+    "acuerdo_bruto_sobre_decididos": 1.0,
+    "ic95_acuerdo": [
+      0.929,
+      1.0
+    ],
+    "acuerdo_sobre_todos (duda = error)": 0.025,
+    "kappa_sobre_decididos": 1.0,
+    "tp_cerrados_como_fp (tasa sobre TP reales)": 0.0
+  },
+  "S3_sistema_util": {
+    "cobertura": 0.616,
+    "acuerdo_bruto_sobre_decididos": 0.926,
+    "ic95_acuerdo": [
+      0.91,
+      0.939
+    ],
+    "acuerdo_sobre_todos (duda = error)": 0.571,
+    "kappa_sobre_decididos": 0.763,
+    "tp_cerrados_como_fp (tasa sobre TP reales)": 0.104
+  },
+  "S4_calibracion": {
+    "acierto_por_confianza_declarada": {
+      "0.6": 0.567,
+      "0.7": 0.659,
+      "0.8": 0.729,
+      "0.9": 0.813
+    },
+    "ece": 0.058
+  },
+  "S5_casos_necesarios_limite_inferior_085": {
+    "0.9": 175,
+    "0.92": 91,
+    "0.95": 45,
+    "0.98": 22
+  },
+  "S5_ejemplo_17_de_20": {
+    "acuerdo": 0.85,
+    "ic95": [
+      0.64,
+      0.948
+    ]
+  }
+}
