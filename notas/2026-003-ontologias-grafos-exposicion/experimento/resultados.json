@@ -1,0 +1,54 @@
+{
+  "terminos_verificados": 81,
+  "terminos_no_encontrados": [],
+  "conceptos": {
+    "entidad": 16,
+    "relacion": 13,
+    "propiedad": 4
+  },
+  "cobertura_por_estandar": {
+    "CycloneDX 1.6": {
+      "entidad": 0.25,
+      "relacion": 0.19,
+      "propiedad": 0.38,
+      "total": 0.24
+    },
+    "D3FEND 1.6": {
+      "entidad": 0.5,
+      "relacion": 0.31,
+      "propiedad": 0.0,
+      "total": 0.36
+    },
+    "OCSF 1.6": {
+      "entidad": 0.88,
+      "relacion": 0.46,
+      "propiedad": 0.75,
+      "total": 0.7
+    },
+    "STIX 2.1": {
+      "entidad": 0.56,
+      "relacion": 0.5,
+      "propiedad": 0.88,
+      "total": 0.58
+    },
+    "UCO": {
+      "entidad": 0.22,
+      "relacion": 0.0,
+      "propiedad": 0.38,
+      "total": 0.15
+    }
+  },
+  "cobertura_union_de_estandares": {
+    "entidad": 0.97,
+    "relacion": 0.88,
+    "propiedad": 0.88,
+    "total": 0.92
+  },
+  "conceptos_sin_equivalente_exacto_en_ningun_estandar": [
+    "Activo alcanza activo",
+    "Activo en zona",
+    "Agente de IA",
+    "Identidad puede autenticarse en activo",
+    "Validez temporal (desde/hasta)"
+  ]
+}

@@ -16,6 +16,7 @@ Autor: Javier Díaz Evans · ORCID: [0009-0009-1798-947X](https://orcid.org/0009
 | --- | --- | --- | --- |
 | [2026-001](notas/2026-001-cadena-cwe-capec-attack/nota.md) | ¿Sirve la cadena CWE→CAPEC→ATT&CK para atribuir técnicas a una vulnerabilidad? Una evaluación con datos abiertos | revisada | — |
 | [2026-002](notas/2026-002-concordancia-cierres-ia/nota.md) | Medir antes de delegar: un protocolo para evaluar la concordancia entre el cierre de alertas por IA y el veredicto de los analistas | borrador | — |
+| [2026-003](notas/2026-003-ontologias-grafos-exposicion/nota.md) | Lo que los estándares no dicen de la superficie de ataque: cobertura de STIX, OCSF, D3FEND, UCO y CycloneDX para grafos de exposición | borrador | — |
 
 ## Cómo citar
 
