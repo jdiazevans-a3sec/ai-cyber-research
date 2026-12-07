@@ -14,7 +14,7 @@ Autor: Javier Díaz Evans · ORCID: [0009-0009-1798-947X](https://orcid.org/0009
 
 | Id | Título | Estado | DOI |
 | --- | --- | --- | --- |
-| [2026-001](notas/2026-001-cadena-cwe-capec-attack/nota.md) | ¿Sirve la cadena CWE→CAPEC→ATT&CK para atribuir técnicas a una vulnerabilidad? Una evaluación con datos abiertos | borrador | — |
+| [2026-001](notas/2026-001-cadena-cwe-capec-attack/nota.md) | ¿Sirve la cadena CWE→CAPEC→ATT&CK para atribuir técnicas a una vulnerabilidad? Una evaluación con datos abiertos | revisada | — |
 
 ## Cómo citar
 

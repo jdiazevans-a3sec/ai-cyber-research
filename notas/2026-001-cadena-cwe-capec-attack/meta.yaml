@@ -2,7 +2,7 @@ id: "2026-001"
 titulo: "¿Sirve la cadena CWE→CAPEC→ATT&CK para atribuir técnicas a una vulnerabilidad? Una evaluación con datos abiertos"
 version: "0.1"
 fecha: "2026-12-07"
-estado: borrador
+estado: revisada
 autores:
   - "Javier Díaz Evans"
 palabras_clave: [CVE, CWE, CAPEC, MITRE ATT&CK, vulnerability management, threat-informed defense, evaluation]
@@ -31,5 +31,5 @@ datos:
     descarga: "2026-12-07"
 revision:
   filtro_automatico: verde (2026-12-07, 46 términos)
-  revisor_humano: ""
-  fecha_revision: ""
+  revisor_humano: "Javier Díaz Evans (autor; checklist completa)"
+  fecha_revision: "2026-12-07"
