@@ -1,0 +1,30 @@
+{
+  "eventos": 15853,
+  "eventos_de_prueba": 7927,
+  "identificadores_distintos": 65,
+  "sin_tratar": {
+    "eventos_con_identificador": 1.0,
+    "apariciones": 26293,
+    "fraccion_de_caracteres_que_son_identificador": 0.0373
+  },
+  "campo": {
+    "eventos_con_fuga": 0.346,
+    "apariciones_residuales": 5399,
+    "reduccion": 0.795
+  },
+  "campo+regex": {
+    "eventos_con_fuga": 0.137,
+    "apariciones_residuales": 2370,
+    "reduccion": 0.91
+  },
+  "campo+regex+diccionario": {
+    "eventos_con_fuga": 0.01,
+    "apariciones_residuales": 130,
+    "reduccion": 0.995
+  },
+  "utilidad_pares_equipo_usuario": {
+    "original": 18,
+    "redaccion": 5,
+    "seudonimo_hmac": 18
+  }
+}
