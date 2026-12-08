@@ -2,7 +2,7 @@ id: "2026-004"
 titulo: "Soberanía de la IA en un SOC: qué sale en un prompt de triaje y cuánto se puede retener"
 version: "0.1"
 fecha: "2026-12-08"
-estado: borrador
+estado: revisada
 autores:
   - "Javier Díaz Evans"
 palabras_clave: [AI sovereignty, security operations, large language models, pseudonymisation, data residency, GDPR, LLM gateway]
@@ -15,5 +15,5 @@ datos:
     descarga: "2026-12-08"
 revision:
   filtro_automatico: verde (2026-12-08, 46 términos)
-  revisor_humano: ""
-  fecha_revision: ""
+  revisor_humano: "Javier Díaz Evans (autor; checklist completa)"
+  fecha_revision: "2026-12-08"
