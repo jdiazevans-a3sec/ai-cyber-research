@@ -1,5 +1,6 @@
 id: "2026-004"
 titulo: "Soberanía de la IA en un SOC: qué sale en un prompt de triaje y cuánto se puede retener"
+titulo_en: "AI sovereignty in a SOC: what leaves in a triage prompt and how much can be held back"
 version: "0.1"
 fecha: "2026-12-08"
 estado: revisada
@@ -7,6 +8,7 @@ autores:
   - "Javier Díaz Evans"
 palabras_clave: [AI sovereignty, security operations, large language models, pseudonymisation, data residency, GDPR, LLM gateway]
 acm_ccs: ["Security and privacy → Privacy-preserving protocols", "Computing methodologies → Natural language processing"]
+idiomas: [es, en]   # nota.md (original) y nota.en.md
 arxiv_categoria: cs.CR
 doi: "10.5281/zenodo.25042357"
 datos:

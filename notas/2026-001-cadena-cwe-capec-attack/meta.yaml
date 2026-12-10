@@ -1,5 +1,6 @@
 id: "2026-001"
 titulo: "¿Sirve la cadena CWE→CAPEC→ATT&CK para atribuir técnicas a una vulnerabilidad? Una evaluación con datos abiertos"
+titulo_en: "Does the CWE→CAPEC→ATT&CK chain attribute techniques to a vulnerability? An evaluation with open data"
 version: "0.1"
 fecha: "2026-12-07"
 estado: revisada
@@ -7,6 +8,7 @@ autores:
   - "Javier Díaz Evans"
 palabras_clave: [CVE, CWE, CAPEC, MITRE ATT&CK, vulnerability management, threat-informed defense, evaluation]
 acm_ccs: ["Security and privacy → Vulnerability management"]
+idiomas: [es, en]   # nota.md (original) y nota.en.md
 arxiv_categoria: cs.CR
 doi: "10.5281/zenodo.25042357"
 datos:

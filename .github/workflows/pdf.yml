@@ -2,7 +2,7 @@ name: pdf
 on:
   push:
     branches: [main]
-    paths: ["notas/**/nota.md"]
+    paths: ["notas/**/nota.md", "notas/**/nota.en.md"]
   workflow_dispatch:
 permissions:
   contents: read
@@ -18,7 +18,10 @@ jobs:
           for n in notas/*/nota.md; do
             pandoc "$n" -o "${n%.md}.pdf" --pdf-engine=xelatex -V geometry:margin=2.5cm -V lang=es --number-sections
           done
+          for n in notas/*/nota.en.md; do
+            pandoc "$n" -o "${n%.md}.pdf" --pdf-engine=xelatex -V geometry:margin=2.5cm -V lang=en --number-sections
+          done
       - uses: actions/upload-artifact@v4
         with:
           name: notas-pdf
-          path: notas/*/nota.pdf
+          path: notas/*/nota*.pdf

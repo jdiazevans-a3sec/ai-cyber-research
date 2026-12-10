@@ -1,5 +1,6 @@
 id: "2026-005"
 titulo: "Inventario criptográfico para migrar a poscuántica: qué ve la búsqueda de texto, qué ve el AST y qué no ve ninguno"
+titulo_en: "Cryptographic inventory for the post-quantum migration: what text search sees, what the AST sees, and what neither sees"
 version: "0.1"
 fecha: "2026-12-10"
 estado: revisada
@@ -7,6 +8,7 @@ autores:
   - "Javier Díaz Evans"
 palabras_clave: [post-quantum cryptography, cryptographic inventory, CBOM, CycloneDX, static analysis, software supply chain, crypto-agility]
 acm_ccs: ["Security and privacy → Cryptography", "Software and its engineering → Software maintenance tools"]
+idiomas: [es, en]   # nota.md (original) y nota.en.md
 arxiv_categoria: cs.CR
 doi: "10.5281/zenodo.25042357"
 datos:

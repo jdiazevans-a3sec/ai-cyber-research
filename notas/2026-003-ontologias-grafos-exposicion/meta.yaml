@@ -1,5 +1,6 @@
 id: "2026-003"
 titulo: "Lo que los estándares no dicen de la superficie de ataque: cobertura de STIX, OCSF, D3FEND, UCO y CycloneDX para grafos de exposición"
+titulo_en: "What standards do not say about the attack surface: coverage of STIX, OCSF, D3FEND, UCO and CycloneDX for exposure graphs"
 version: "0.1"
 fecha: "2026-12-07"
 estado: revisada
@@ -7,6 +8,7 @@ autores:
   - "Javier Díaz Evans"
 palabras_clave: [exposure management, attack graphs, ontology, STIX, OCSF, D3FEND, UCO, CycloneDX, interoperability]
 acm_ccs: ["Security and privacy → Systems security", "Information systems → Ontologies"]
+idiomas: [es, en]   # nota.md (original) y nota.en.md
 arxiv_categoria: cs.CR
 doi: "10.5281/zenodo.25042357"
 datos:
