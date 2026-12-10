@@ -2,7 +2,7 @@ id: "2026-005"
 titulo: "Inventario criptográfico para migrar a poscuántica: qué ve la búsqueda de texto, qué ve el AST y qué no ve ninguno"
 version: "0.1"
 fecha: "2026-12-10"
-estado: borrador
+estado: revisada
 autores:
   - "Javier Díaz Evans"
 palabras_clave: [post-quantum cryptography, cryptographic inventory, CBOM, CycloneDX, static analysis, software supply chain, crypto-agility]
@@ -15,5 +15,5 @@ datos:
     descarga: "2026-12-10"
 revision:
   filtro_automatico: verde (2026-12-10, 46 términos)
-  revisor_humano: ""
-  fecha_revision: ""
+  revisor_humano: "Javier Díaz Evans (autor; checklist completa y etiquetas revisadas)"
+  fecha_revision: "2026-12-10"

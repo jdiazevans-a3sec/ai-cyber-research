@@ -80,7 +80,7 @@ MD5 y SHA-1 aparecen en 17 paquetes, pero no tienen que ver con la amenaza cuán
 # 6. Limitaciones y amenazas a la validez
 
 - La verdad de referencia es la unión de las dos técnicas: lo que no detecta ninguna no se cuenta, así que ambas exhaustividades son cotas superiores.
-- Una sola persona etiquetó la muestra, con asistencia de IA. Las etiquetas están en `experimento/etiquetas.csv` para que se puedan revisar. El estrato que solo marca el texto (80 líneas) es el que más pesa en las cifras.
+- Una sola persona etiquetó la muestra, con asistencia de IA, y el autor la revisó. Las etiquetas están en `experimento/etiquetas.csv` para que se puedan revisar. El estrato que solo marca el texto (80 líneas) es el que más pesa en las cifras.
 - El corpus son bibliotecas, no aplicaciones. Una aplicación añade su propio código y sus propias claves, y el reparto entre capas puede cambiar.
 - Solo Python, y una única instantánea (diciembre de 2026). Las versiones de cada paquete están fijadas, pero el ranking de descargas cambia cada mes.
 - La tabla de API del AST es manual. Ampliarla subiría su exhaustividad, aunque nunca cubriría los puntos agnósticos.

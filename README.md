@@ -18,7 +18,7 @@ Autor: Javier Díaz Evans · ORCID: [0009-0009-1798-947X](https://orcid.org/0009
 | [2026-002](notas/2026-002-concordancia-cierres-ia/nota.md) | Medir antes de delegar: un protocolo para evaluar la concordancia entre el cierre de alertas por IA y el veredicto de los analistas | revisada | — |
 | [2026-003](notas/2026-003-ontologias-grafos-exposicion/nota.md) | Lo que los estándares no dicen de la superficie de ataque: cobertura de STIX, OCSF, D3FEND, UCO y CycloneDX para grafos de exposición | revisada | — |
 | [2026-004](notas/2026-004-soberania-ia-soc/nota.md) | Soberanía de la IA en un SOC: qué sale en un prompt de triaje y cuánto se puede retener | revisada | — |
-| [2026-005](notas/2026-005-inventario-criptografico-pqc/nota.md) | Inventario criptográfico para migrar a poscuántica: qué ve la búsqueda de texto, qué ve el AST y qué no ve ninguno | borrador | — |
+| [2026-005](notas/2026-005-inventario-criptografico-pqc/nota.md) | Inventario criptográfico para migrar a poscuántica: qué ve la búsqueda de texto, qué ve el AST y qué no ve ninguno | revisada | — |
 
 ## Cómo citar
 
