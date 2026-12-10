@@ -8,7 +8,7 @@ autores:
 palabras_clave: [post-quantum cryptography, cryptographic inventory, CBOM, CycloneDX, static analysis, software supply chain, crypto-agility]
 acm_ccs: ["Security and privacy → Cryptography", "Software and its engineering → Software maintenance tools"]
 arxiv_categoria: cs.CR
-doi: ""
+doi: "10.5281/zenodo.25042357"
 datos:
   - nombre: 100 paquetes más descargados de PyPI (top-pypi-packages, 2026-12-01); versiones y sha256 en experimento/corpus.json
     url: https://hugovk.github.io/top-pypi-packages/

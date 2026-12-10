@@ -8,7 +8,7 @@ autores:
 palabras_clave: [exposure management, attack graphs, ontology, STIX, OCSF, D3FEND, UCO, CycloneDX, interoperability]
 acm_ccs: ["Security and privacy → Systems security", "Information systems → Ontologies"]
 arxiv_categoria: cs.CR
-doi: ""
+doi: "10.5281/zenodo.25042357"
 datos:
   - nombre: Esquemas y especificaciones oficiales (STIX 2.1, OCSF 1.6.0, D3FEND 1.6.0, UCO, CycloneDX 1.6)
     url: experimento/reproducir.sh

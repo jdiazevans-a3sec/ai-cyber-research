@@ -8,7 +8,7 @@ autores:
 palabras_clave: [AI sovereignty, security operations, large language models, pseudonymisation, data residency, GDPR, LLM gateway]
 acm_ccs: ["Security and privacy → Privacy-preserving protocols", "Computing methodologies → Natural language processing"]
 arxiv_categoria: cs.CR
-doi: ""
+doi: "10.5281/zenodo.25042357"
 datos:
   - nombre: OTRF Security-Datasets (5 conjuntos atómicos de Windows, licencia MIT)
     url: https://github.com/OTRF/Security-Datasets

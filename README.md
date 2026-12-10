@@ -1,8 +1,16 @@
 # Notas de investigación: IA aplicada a la ciberseguridad
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25042356.svg)](https://doi.org/10.5281/zenodo.25042356)
+
 Notas técnicas cortas, con formato de preprint, sobre evaluación de sistemas de IA en operaciones de seguridad, conocimiento estructurado para seguridad y gobierno de la propia IA. Cada nota plantea una pregunta, describe un método reproducible, informa de los resultados (también los negativos) y declara sus límites.
 
 Autor: Javier Díaz Evans · ORCID: [0009-0009-1798-947X](https://orcid.org/0009-0009-1798-947X)
+
+## Cómo citar
+
+Díaz Evans, J. (2026). *Notas de investigación: IA aplicada a la ciberseguridad* (v0.1.2). Zenodo. https://doi.org/10.5281/zenodo.25042357
+
+Para citar siempre la última versión, usa el DOI del conjunto: https://doi.org/10.5281/zenodo.25042356. GitHub ofrece también la cita en «Cite this repository» a partir de `CITATION.cff`.
 
 ## Líneas de investigación
 
@@ -14,11 +22,11 @@ Autor: Javier Díaz Evans · ORCID: [0009-0009-1798-947X](https://orcid.org/0009
 
 | Id | Título | Estado | DOI |
 | --- | --- | --- | --- |
-| [2026-001](notas/2026-001-cadena-cwe-capec-attack/nota.md) | ¿Sirve la cadena CWE→CAPEC→ATT&CK para atribuir técnicas a una vulnerabilidad? Una evaluación con datos abiertos | revisada | — |
-| [2026-002](notas/2026-002-concordancia-cierres-ia/nota.md) | Medir antes de delegar: un protocolo para evaluar la concordancia entre el cierre de alertas por IA y el veredicto de los analistas | revisada | — |
-| [2026-003](notas/2026-003-ontologias-grafos-exposicion/nota.md) | Lo que los estándares no dicen de la superficie de ataque: cobertura de STIX, OCSF, D3FEND, UCO y CycloneDX para grafos de exposición | revisada | — |
-| [2026-004](notas/2026-004-soberania-ia-soc/nota.md) | Soberanía de la IA en un SOC: qué sale en un prompt de triaje y cuánto se puede retener | revisada | — |
-| [2026-005](notas/2026-005-inventario-criptografico-pqc/nota.md) | Inventario criptográfico para migrar a poscuántica: qué ve la búsqueda de texto, qué ve el AST y qué no ve ninguno | revisada | — |
+| [2026-001](notas/2026-001-cadena-cwe-capec-attack/nota.md) | ¿Sirve la cadena CWE→CAPEC→ATT&CK para atribuir técnicas a una vulnerabilidad? Una evaluación con datos abiertos | revisada | [10.5281/zenodo.25042357](https://doi.org/10.5281/zenodo.25042357) |
+| [2026-002](notas/2026-002-concordancia-cierres-ia/nota.md) | Medir antes de delegar: un protocolo para evaluar la concordancia entre el cierre de alertas por IA y el veredicto de los analistas | revisada | [10.5281/zenodo.25042357](https://doi.org/10.5281/zenodo.25042357) |
+| [2026-003](notas/2026-003-ontologias-grafos-exposicion/nota.md) | Lo que los estándares no dicen de la superficie de ataque: cobertura de STIX, OCSF, D3FEND, UCO y CycloneDX para grafos de exposición | revisada | [10.5281/zenodo.25042357](https://doi.org/10.5281/zenodo.25042357) |
+| [2026-004](notas/2026-004-soberania-ia-soc/nota.md) | Soberanía de la IA en un SOC: qué sale en un prompt de triaje y cuánto se puede retener | revisada | [10.5281/zenodo.25042357](https://doi.org/10.5281/zenodo.25042357) |
+| [2026-005](notas/2026-005-inventario-criptografico-pqc/nota.md) | Inventario criptográfico para migrar a poscuántica: qué ve la búsqueda de texto, qué ve el AST y qué no ve ninguno | revisada | [10.5281/zenodo.25042357](https://doi.org/10.5281/zenodo.25042357) |
 
 ## Cómo citar
 

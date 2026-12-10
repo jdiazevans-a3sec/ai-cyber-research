@@ -8,7 +8,7 @@ autores:
 palabras_clave: [security operations, alert triage, AI autonomy, inter-rater agreement, Cohen's kappa, selective classification, calibration, evaluation]
 acm_ccs: ["Security and privacy → Intrusion/anomaly detection and malware mitigation", "Computing methodologies → Machine learning"]
 arxiv_categoria: cs.CR
-doi: ""
+doi: "10.5281/zenodo.25042357"
 datos:
   - nombre: Simulación sintética (semilla 7)
     url: experimento/simulacion.py
