@@ -5,7 +5,8 @@ version: "0.1"
 fecha: "AAAA-MM-DD"
 estado: borrador        # borrador | revisada | publicada
 autores:
-  - "Javier Díaz Evans"
+  - nombre: "Javier Díaz Evans"
+    orcid: "https://orcid.org/0009-0009-1798-947X"
 palabras_clave: []
 acm_ccs: []             # p. ej. "Security and privacy → Intrusion/anomaly detection and malware mitigation"
 idiomas: [es, en]   # cada nota se publica en español (nota.md) y en inglés (nota.en.md)

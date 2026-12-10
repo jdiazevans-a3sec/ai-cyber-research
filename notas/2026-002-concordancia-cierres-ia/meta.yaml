@@ -5,7 +5,8 @@ version: "0.1"
 fecha: "2026-12-07"
 estado: revisada
 autores:
-  - "Javier Díaz Evans"
+  - nombre: "Javier Díaz Evans"
+    orcid: "https://orcid.org/0009-0009-1798-947X"
 palabras_clave: [security operations, alert triage, AI autonomy, inter-rater agreement, Cohen's kappa, selective classification, calibration, evaluation]
 acm_ccs: ["Security and privacy → Intrusion/anomaly detection and malware mitigation", "Computing methodologies → Machine learning"]
 idiomas: [es, en]   # nota.md (original) y nota.en.md

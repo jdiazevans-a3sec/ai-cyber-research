@@ -5,7 +5,8 @@ version: "0.1"
 fecha: "2026-12-07"
 estado: revisada
 autores:
-  - "Javier Díaz Evans"
+  - nombre: "Javier Díaz Evans"
+    orcid: "https://orcid.org/0009-0009-1798-947X"
 palabras_clave: [exposure management, attack graphs, ontology, STIX, OCSF, D3FEND, UCO, CycloneDX, interoperability]
 acm_ccs: ["Security and privacy → Systems security", "Information systems → Ontologies"]
 idiomas: [es, en]   # nota.md (original) y nota.en.md
