@@ -1,0 +1,6 @@
+paquete,version,algoritmos_vulnerables,intercambio_de_clave,puntos_fijos,puntos_parametrizados,puntos_agnosticos,ofrece_pqc,plazo
+botocore,1.44.22,ECDSA,no,1,4,0,no,2030/2035
+cryptography,51.0.1,DH|DSA|EC|ECDH|ECDSA|EdDSA|RSA|XDH,si,234,0,0,si,2030/2035
+google-auth,2.63.4,EC|ECDSA|RSA,no,34,3,14,no,2030/2035
+pyjwt,2.15.1,EC|ECDSA|EdDSA|RSA,no,68,1,5,no,2030/2035
+urllib3,2.8.0,-,no,0,6,1,no,depende del dato

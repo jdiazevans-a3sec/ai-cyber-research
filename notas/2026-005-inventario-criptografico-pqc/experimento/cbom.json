@@ -1,0 +1,2913 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.6",
+ "serialNumber": "urn:uuid:58baf5bb-5bbe-5efa-b62f-f1f0dca2f79e",
+ "version": 1,
+ "metadata": {
+  "component": {
+   "type": "application",
+   "name": "top-100-pypi-2026-12"
+  }
+ },
+ "components": [
+  {
+   "type": "library",
+   "bom-ref": "pkg:pypi/aiohttp@3.14.5",
+   "name": "aiohttp",
+   "version": "3.14.5",
+   "purl": "pkg:pypi/aiohttp@3.14.5"
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:pypi/botocore@1.44.22",
+   "name": "botocore",
+   "version": "1.44.22",
+   "purl": "pkg:pypi/botocore@1.44.22"
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:pypi/cryptography@51.0.1",
+   "name": "cryptography",
+   "version": "51.0.1",
+   "purl": "pkg:pypi/cryptography@51.0.1"
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:pypi/fsspec@2026.9.0",
+   "name": "fsspec",
+   "version": "2026.9.0",
+   "purl": "pkg:pypi/fsspec@2026.9.0"
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:pypi/google-auth@2.63.4",
+   "name": "google-auth",
+   "version": "2.63.4",
+   "purl": "pkg:pypi/google-auth@2.63.4"
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:pypi/httpx@0.29.0",
+   "name": "httpx",
+   "version": "0.29.0",
+   "purl": "pkg:pypi/httpx@0.29.0"
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:pypi/httpx2@2.18.1",
+   "name": "httpx2",
+   "version": "2.18.1",
+   "purl": "pkg:pypi/httpx2@2.18.1"
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:pypi/jinja2@3.1.6",
+   "name": "jinja2",
+   "version": "3.1.6",
+   "purl": "pkg:pypi/jinja2@3.1.6"
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:pypi/openai@3.66.0",
+   "name": "openai",
+   "version": "3.66.0",
+   "purl": "pkg:pypi/openai@3.66.0"
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:pypi/pip@26.3.1",
+   "name": "pip",
+   "version": "26.3.1",
+   "purl": "pkg:pypi/pip@26.3.1"
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:pypi/protobuf@7.37.0",
+   "name": "protobuf",
+   "version": "7.37.0",
+   "purl": "pkg:pypi/protobuf@7.37.0"
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:pypi/pygments@2.21.0",
+   "name": "pygments",
+   "version": "2.21.0",
+   "purl": "pkg:pypi/pygments@2.21.0"
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:pypi/pyjwt@2.15.1",
+   "name": "pyjwt",
+   "version": "2.15.1",
+   "purl": "pkg:pypi/pyjwt@2.15.1"
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:pypi/pytest@9.2.0",
+   "name": "pytest",
+   "version": "9.2.0",
+   "purl": "pkg:pypi/pytest@9.2.0"
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:pypi/requests@2.34.2",
+   "name": "requests",
+   "version": "2.34.2",
+   "purl": "pkg:pypi/requests@2.34.2"
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:pypi/sqlalchemy@2.1.10",
+   "name": "sqlalchemy",
+   "version": "2.1.10",
+   "purl": "pkg:pypi/sqlalchemy@2.1.10"
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:pypi/starlette@1.10.0",
+   "name": "starlette",
+   "version": "1.10.0",
+   "purl": "pkg:pypi/starlette@1.10.0"
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:pypi/urllib3@2.8.0",
+   "name": "urllib3",
+   "version": "2.8.0",
+   "purl": "pkg:pypi/urllib3@2.8.0"
+  },
+  {
+   "type": "library",
+   "bom-ref": "pkg:pypi/websockets@17.4",
+   "name": "websockets",
+   "version": "17.4",
+   "purl": "pkg:pypi/websockets@17.4"
+  },
+  {
+   "type": "cryptographic-asset",
+   "bom-ref": "crypto/algorithm/AES",
+   "name": "AES",
+   "cryptoProperties": {
+    "assetType": "algorithm",
+    "algorithmProperties": {
+     "primitive": "block-cipher"
+    }
+   },
+   "evidence": {
+    "occurrences": [
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/ciphers/modes.py",
+      "line": 69
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/ciphers/modes.py",
+      "line": 69
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 95
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 107
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 116
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 125
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs7.py",
+      "line": 43
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs7.py",
+      "line": 43
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs7.py",
+      "line": 251
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs7.py",
+      "line": 252
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs7.py",
+      "line": 276
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 22
+     }
+    ]
+   }
+  },
+  {
+   "type": "cryptographic-asset",
+   "bom-ref": "crypto/algorithm/DH",
+   "name": "DH",
+   "cryptoProperties": {
+    "assetType": "algorithm",
+    "algorithmProperties": {
+     "primitive": "key-agree",
+     "nistQuantumSecurityLevel": 0
+    }
+   },
+   "evidence": {
+    "occurrences": [
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 9
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 25
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 41
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/__init__.py",
+      "line": 18
+     }
+    ]
+   }
+  },
+  {
+   "type": "cryptographic-asset",
+   "bom-ref": "crypto/algorithm/DSA",
+   "name": "DSA",
+   "cryptoProperties": {
+    "assetType": "algorithm",
+    "algorithmProperties": {
+     "primitive": "signature",
+     "nistQuantumSecurityLevel": 0
+    }
+   },
+   "evidence": {
+    "occurrences": [
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 9
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 26
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 50
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 61
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 70
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 82
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 18
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 150
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 150
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 398
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 399
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 395
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 413
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 414
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 416
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 406
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 421
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 434
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 440
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 850
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 967
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 985
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 1058
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 1382
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 1394
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs12.py",
+      "line": 14
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs12.py",
+      "line": 36
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs12.py",
+      "line": 57
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs12.py",
+      "line": 153
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 15
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 368
+     }
+    ]
+   }
+  },
+  {
+   "type": "cryptographic-asset",
+   "bom-ref": "crypto/algorithm/EC",
+   "name": "EC",
+   "cryptoProperties": {
+    "assetType": "algorithm",
+    "algorithmProperties": {
+     "primitive": "signature",
+     "nistQuantumSecurityLevel": 0
+    }
+   },
+   "evidence": {
+    "occurrences": [
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 9
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 28
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 51
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 62
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 72
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 84
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 18
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 144
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 146
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 164
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 458
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 481
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 478
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 495
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 488
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 506
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 516
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 811
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 829
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 830
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 831
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 848
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 1056
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 1064
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 1183
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 1210
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 1211
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 1213
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 1216
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 1413
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 1455
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 1692
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 1790
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs7.py",
+      "line": 19
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs7.py",
+      "line": 39
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs7.py",
+      "line": 108
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs12.py",
+      "line": 14
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs12.py",
+      "line": 37
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs12.py",
+      "line": 58
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs12.py",
+      "line": 154
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 11
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 58
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 59
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 60
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 61
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 226
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 236
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 237
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 249
+     },
+     {
+      "location": "cryptography/cryptography/x509/extensions.py",
+      "line": 20
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 15
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 280
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 370
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 564
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 750
+     },
+     {
+      "location": "google-auth/google/auth/crypt/es.py",
+      "line": 24
+     },
+     {
+      "location": "google-auth/google/auth/crypt/es.py",
+      "line": 54
+     },
+     {
+      "location": "google-auth/google/auth/crypt/es.py",
+      "line": 54
+     },
+     {
+      "location": "google-auth/google/auth/crypt/es.py",
+      "line": 59
+     },
+     {
+      "location": "google-auth/google/auth/crypt/es.py",
+      "line": 64
+     },
+     {
+      "location": "google-auth/google/auth/crypt/es.py",
+      "line": 80
+     },
+     {
+      "location": "google-auth/google/auth/crypt/es.py",
+      "line": 127
+     },
+     {
+      "location": "google-auth/google/auth/crypt/es.py",
+      "line": 146
+     },
+     {
+      "location": "google-auth/google/auth/crypt/es.py",
+      "line": 201
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 41
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 41
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 41
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 41
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 41
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 41
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 41
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 41
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 41
+     },
+     {
+      "location": "pyjwt/jwt/utils.py",
+      "line": 7
+     }
+    ]
+   }
+  },
+  {
+   "type": "cryptographic-asset",
+   "bom-ref": "crypto/algorithm/ECB",
+   "name": "ECB",
+   "cryptoProperties": {
+    "assetType": "algorithm",
+    "algorithmProperties": {
+     "primitive": "block-cipher",
+     "nistQuantumSecurityLevel": 0
+    }
+   },
+   "evidence": {
+    "occurrences": [
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/ciphers/base.py",
+      "line": 138
+     }
+    ]
+   }
+  },
+  {
+   "type": "cryptographic-asset",
+   "bom-ref": "crypto/algorithm/ECDH",
+   "name": "ECDH",
+   "cryptoProperties": {
+    "assetType": "algorithm",
+    "algorithmProperties": {
+     "primitive": "key-agree",
+     "nistQuantumSecurityLevel": 0
+    }
+   },
+   "evidence": {
+    "occurrences": [
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 249
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 252
+     }
+    ]
+   }
+  },
+  {
+   "type": "cryptographic-asset",
+   "bom-ref": "crypto/algorithm/ECDSA",
+   "name": "ECDSA",
+   "cryptoProperties": {
+    "assetType": "algorithm",
+    "algorithmProperties": {
+     "primitive": "signature",
+     "nistQuantumSecurityLevel": 0
+    }
+   },
+   "evidence": {
+    "occurrences": [
+     {
+      "location": "botocore/botocore/credentials.py",
+      "line": 2545
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 1191
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 1792
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 240
+     },
+     {
+      "location": "google-auth/google/auth/jwt.py",
+      "line": 71
+     },
+     {
+      "location": "google-auth/google/auth/jwt.py",
+      "line": 71
+     },
+     {
+      "location": "google-auth/google/auth/jwt.py",
+      "line": 74
+     },
+     {
+      "location": "google-auth/google/auth/jwt.py",
+      "line": 75
+     },
+     {
+      "location": "google-auth/google/auth/crypt/es.py",
+      "line": 65
+     },
+     {
+      "location": "google-auth/google/auth/crypt/es.py",
+      "line": 68
+     },
+     {
+      "location": "google-auth/google/auth/crypt/es.py",
+      "line": 96
+     },
+     {
+      "location": "google-auth/google/auth/crypt/es.py",
+      "line": 168
+     },
+     {
+      "location": "pyjwt/jwt/api_jwk.py",
+      "line": 45
+     },
+     {
+      "location": "pyjwt/jwt/api_jwk.py",
+      "line": 47
+     },
+     {
+      "location": "pyjwt/jwt/api_jwk.py",
+      "line": 49
+     },
+     {
+      "location": "pyjwt/jwt/api_jwk.py",
+      "line": 51
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 41
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 130
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 131
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 132
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 134
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 159
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 160
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 161
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 163
+     }
+    ]
+   }
+  },
+  {
+   "type": "cryptographic-asset",
+   "bom-ref": "crypto/algorithm/EdDSA",
+   "name": "EdDSA",
+   "cryptoProperties": {
+    "assetType": "algorithm",
+    "algorithmProperties": {
+     "primitive": "signature",
+     "nistQuantumSecurityLevel": 0
+    }
+   },
+   "evidence": {
+    "occurrences": [
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 9
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 9
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 29
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 30
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 42
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 43
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 58
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 59
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 73
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 74
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 85
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 86
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 18
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 153
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 153
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 548
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 545
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 564
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 555
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 575
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 584
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 606
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 610
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 660
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 664
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 711
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 729
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 785
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 851
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 1059
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 1066
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 1179
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 1415
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 1457
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 1694
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 1784
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs12.py",
+      "line": 14
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs12.py",
+      "line": 14
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs12.py",
+      "line": 38
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs12.py",
+      "line": 39
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs12.py",
+      "line": 59
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs12.py",
+      "line": 60
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs12.py",
+      "line": 155
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs12.py",
+      "line": 156
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 15
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 15
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 371
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 372
+     },
+     {
+      "location": "pyjwt/jwt/api_jwk.py",
+      "line": 61
+     },
+     {
+      "location": "pyjwt/jwt/api_jwk.py",
+      "line": 62
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 53
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 53
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 57
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 57
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 138
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 169
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 1038
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 1063
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 1094
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 1103
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 1104
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 1105
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 1108
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 1109
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 1111
+     }
+    ]
+   }
+  },
+  {
+   "type": "cryptographic-asset",
+   "bom-ref": "crypto/algorithm/HMAC",
+   "name": "HMAC",
+   "cryptoProperties": {
+    "assetType": "algorithm",
+    "algorithmProperties": {
+     "primitive": "mac"
+    }
+   },
+   "evidence": {
+    "occurrences": [
+     {
+      "location": "botocore/botocore/auth.py",
+      "line": 18
+     },
+     {
+      "location": "botocore/botocore/auth.py",
+      "line": 150
+     },
+     {
+      "location": "botocore/botocore/auth.py",
+      "line": 210
+     },
+     {
+      "location": "botocore/botocore/auth.py",
+      "line": 241
+     },
+     {
+      "location": "botocore/botocore/auth.py",
+      "line": 243
+     },
+     {
+      "location": "botocore/botocore/auth.py",
+      "line": 915
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/constant_time.py",
+      "line": 7
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/constant_time.py",
+      "line": 14
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/twofactor/hotp.py",
+      "line": 11
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/twofactor/hotp.py",
+      "line": 83
+     },
+     {
+      "location": "google-auth/google/auth/aws.py",
+      "line": 43
+     },
+     {
+      "location": "google-auth/google/auth/aws.py",
+      "line": 206
+     },
+     {
+      "location": "google-auth/google/auth/aws.py",
+      "line": 325
+     },
+     {
+      "location": "openai/openai/lib/_webhooks.py",
+      "line": 3
+     },
+     {
+      "location": "openai/openai/lib/_webhooks.py",
+      "line": 59
+     },
+     {
+      "location": "openai/openai/lib/_webhooks.py",
+      "line": 75
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 4
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 494
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 497
+     },
+     {
+      "location": "urllib3/urllib3/util/ssl_.py",
+      "line": 4
+     },
+     {
+      "location": "urllib3/urllib3/util/ssl_.py",
+      "line": 139
+     },
+     {
+      "location": "websockets/websockets/asyncio/server.py",
+      "line": 4
+     },
+     {
+      "location": "websockets/websockets/asyncio/server.py",
+      "line": 873
+     },
+     {
+      "location": "websockets/websockets/sync/server.py",
+      "line": 4
+     },
+     {
+      "location": "websockets/websockets/sync/server.py",
+      "line": 896
+     },
+     {
+      "location": "websockets/websockets/legacy/auth.py",
+      "line": 4
+     },
+     {
+      "location": "websockets/websockets/legacy/auth.py",
+      "line": 176
+     }
+    ]
+   }
+  },
+  {
+   "type": "cryptographic-asset",
+   "bom-ref": "crypto/algorithm/MD5",
+   "name": "MD5",
+   "cryptoProperties": {
+    "assetType": "algorithm",
+    "algorithmProperties": {
+     "primitive": "hash",
+     "nistQuantumSecurityLevel": 0
+    }
+   },
+   "evidence": {
+    "occurrences": [
+     {
+      "location": "aiohttp/aiohttp/client_reqrep.py",
+      "line": 13
+     },
+     {
+      "location": "aiohttp/aiohttp/client_middleware_digest_auth.py",
+      "line": 38
+     },
+     {
+      "location": "aiohttp/aiohttp/client_middleware_digest_auth.py",
+      "line": 38
+     },
+     {
+      "location": "aiohttp/aiohttp/client_middleware_digest_auth.py",
+      "line": 39
+     },
+     {
+      "location": "aiohttp/aiohttp/client_middleware_digest_auth.py",
+      "line": 264
+     },
+     {
+      "location": "botocore/botocore/compat.py",
+      "line": 146
+     },
+     {
+      "location": "botocore/botocore/compat.py",
+      "line": 162
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/_oid.py",
+      "line": 134
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/hashes.py",
+      "line": 14
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/hashes.py",
+      "line": 291
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 1349
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 1353
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 139
+     },
+     {
+      "location": "fsspec/fsspec/utils.py",
+      "line": 13
+     },
+     {
+      "location": "httpx/httpx/_auth.py",
+      "line": 177
+     },
+     {
+      "location": "httpx/httpx/_auth.py",
+      "line": 177
+     },
+     {
+      "location": "httpx/httpx/_auth.py",
+      "line": 178
+     },
+     {
+      "location": "httpx/httpx/_auth.py",
+      "line": 245
+     },
+     {
+      "location": "httpx2/httpx2/_auth.py",
+      "line": 172
+     },
+     {
+      "location": "httpx2/httpx2/_auth.py",
+      "line": 172
+     },
+     {
+      "location": "httpx2/httpx2/_auth.py",
+      "line": 173
+     },
+     {
+      "location": "httpx2/httpx2/_auth.py",
+      "line": 234
+     },
+     {
+      "location": "openai/openai/resources/uploads/uploads.py",
+      "line": 302
+     },
+     {
+      "location": "openai/openai/resources/uploads/uploads.py",
+      "line": 582
+     },
+     {
+      "location": "pip/pip/_internal/models/link.py",
+      "line": 79
+     },
+     {
+      "location": "pygments/pygments/lexers/lisp.py",
+      "line": 1946
+     },
+     {
+      "location": "pygments/pygments/lexers/dsls.py",
+      "line": 412
+     },
+     {
+      "location": "pygments/pygments/lexers/dsls.py",
+      "line": 811
+     },
+     {
+      "location": "pygments/pygments/lexers/configs.py",
+      "line": 742
+     },
+     {
+      "location": "pygments/pygments/lexers/_mysql_builtins.py",
+      "line": 322
+     },
+     {
+      "location": "pygments/pygments/lexers/q.py",
+      "line": 171
+     },
+     {
+      "location": "pygments/pygments/lexers/_googlesql_builtins.py",
+      "line": 303
+     },
+     {
+      "location": "pygments/pygments/lexers/ride.py",
+      "line": 39
+     },
+     {
+      "location": "pygments/pygments/lexers/scripting.py",
+      "line": 1261
+     },
+     {
+      "location": "pygments/pygments/lexers/_php_builtins.py",
+      "line": 2610
+     },
+     {
+      "location": "pygments/pygments/lexers/erlang.py",
+      "line": 53
+     },
+     {
+      "location": "pytest/_pytest/_py/path.py",
+      "line": 618
+     },
+     {
+      "location": "requests/requests/auth.py",
+      "line": 170
+     },
+     {
+      "location": "requests/requests/auth.py",
+      "line": 174
+     },
+     {
+      "location": "requests/requests/auth.py",
+      "line": 179
+     },
+     {
+      "location": "sqlalchemy/sqlalchemy/util/compat.py",
+      "line": 143
+     },
+     {
+      "location": "starlette/starlette/responses.py",
+      "line": 340
+     },
+     {
+      "location": "urllib3/urllib3/util/ssl_.py",
+      "line": 27
+     }
+    ]
+   }
+  },
+  {
+   "type": "cryptographic-asset",
+   "bom-ref": "crypto/algorithm/PQC",
+   "name": "PQC",
+   "cryptoProperties": {
+    "assetType": "algorithm",
+    "algorithmProperties": {
+     "primitive": "kem",
+     "nistQuantumSecurityLevel": 1
+    }
+   },
+   "evidence": {
+    "occurrences": [
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 9
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 9
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 31
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 32
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 33
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 34
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 35
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 44
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 45
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 46
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 47
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 48
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 63
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 64
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 65
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 75
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 76
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 77
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 87
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 88
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 89
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 90
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 91
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 18
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 605
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 608
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 659
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 662
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 696
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 708
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 728
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 15
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 15
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 373
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 374
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 375
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 376
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 377
+     }
+    ]
+   }
+  },
+  {
+   "type": "cryptographic-asset",
+   "bom-ref": "crypto/algorithm/RSA",
+   "name": "RSA",
+   "cryptoProperties": {
+    "assetType": "algorithm",
+    "algorithmProperties": {
+     "primitive": "pke",
+     "nistQuantumSecurityLevel": 0
+    }
+   },
+   "evidence": {
+    "occurrences": [
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 9
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 27
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 49
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 60
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 71
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 83
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/padding.py",
+      "line": 13
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/padding.py",
+      "line": 132
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/padding.py",
+      "line": 132
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/padding.py",
+      "line": 135
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/padding.py",
+      "line": 135
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 18
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 18
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 148
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 148
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 324
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 321
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 341
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 342
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 343
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 344
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 330
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 353
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 361
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 849
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 1057
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 1065
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 1194
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 1205
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 1414
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 1456
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 1693
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 1803
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 1811
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs7.py",
+      "line": 19
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs7.py",
+      "line": 19
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs7.py",
+      "line": 39
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs7.py",
+      "line": 65
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs7.py",
+      "line": 65
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs7.py",
+      "line": 89
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs7.py",
+      "line": 89
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs7.py",
+      "line": 108
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs7.py",
+      "line": 113
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs7.py",
+      "line": 113
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs7.py",
+      "line": 115
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs7.py",
+      "line": 205
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs7.py",
+      "line": 233
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs12.py",
+      "line": 14
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs12.py",
+      "line": 35
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs12.py",
+      "line": 56
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs12.py",
+      "line": 152
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 13
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 13
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 13
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 13
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 193
+     },
+     {
+      "location": "cryptography/cryptography/x509/extensions.py",
+      "line": 21
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 15
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 15
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 264
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 264
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 274
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 274
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 276
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 306
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 360
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 369
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 390
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 394
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 530
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 530
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 558
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 558
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 560
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 731
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 731
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 744
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 744
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 746
+     },
+     {
+      "location": "google-auth/google/auth/jwt.py",
+      "line": 70
+     },
+     {
+      "location": "google-auth/google/auth/jwt.py",
+      "line": 104
+     },
+     {
+      "location": "google-auth/google/auth/crypt/_cryptography_rsa.py",
+      "line": 26
+     },
+     {
+      "location": "google-auth/google/auth/crypt/_cryptography_rsa.py",
+      "line": 33
+     },
+     {
+      "location": "google-auth/google/auth/crypt/_python_rsa.py",
+      "line": 27
+     },
+     {
+      "location": "google-auth/google/auth/crypt/_python_rsa.py",
+      "line": 93
+     },
+     {
+      "location": "google-auth/google/auth/crypt/_python_rsa.py",
+      "line": 94
+     },
+     {
+      "location": "google-auth/google/auth/crypt/_python_rsa.py",
+      "line": 117
+     },
+     {
+      "location": "google-auth/google/auth/crypt/_python_rsa.py",
+      "line": 124
+     },
+     {
+      "location": "google-auth/google/auth/crypt/_python_rsa.py",
+      "line": 126
+     },
+     {
+      "location": "google-auth/google/auth/crypt/_python_rsa.py",
+      "line": 161
+     },
+     {
+      "location": "google-auth/google/auth/crypt/_python_rsa.py",
+      "line": 185
+     },
+     {
+      "location": "google-auth/google/auth/crypt/_python_rsa.py",
+      "line": 192
+     },
+     {
+      "location": "google-auth/google/auth/crypt/rsa.py",
+      "line": 22
+     },
+     {
+      "location": "google-auth/google/auth/crypt/rsa.py",
+      "line": 22
+     },
+     {
+      "location": "google-auth/google/auth/crypt/es.py",
+      "line": 24
+     },
+     {
+      "location": "google-auth/google/auth/crypt/es.py",
+      "line": 35
+     },
+     {
+      "location": "pyjwt/jwt/api_jwk.py",
+      "line": 55
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 40
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 61
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 61
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 61
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 61
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 61
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 61
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 61
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 61
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 127
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 128
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 129
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 135
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 136
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 137
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 156
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 157
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 158
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 166
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 167
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 168
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 683
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 688
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 916
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 917
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 929
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 930
+     }
+    ]
+   }
+  },
+  {
+   "type": "cryptographic-asset",
+   "bom-ref": "crypto/algorithm/SHA1",
+   "name": "SHA1",
+   "cryptoProperties": {
+    "assetType": "algorithm",
+    "algorithmProperties": {
+     "primitive": "hash",
+     "nistQuantumSecurityLevel": 0
+    }
+   },
+   "evidence": {
+    "occurrences": [
+     {
+      "location": "aiohttp/aiohttp/web_ws.py",
+      "line": 338
+     },
+     {
+      "location": "aiohttp/aiohttp/client.py",
+      "line": 1357
+     },
+     {
+      "location": "aiohttp/aiohttp/client_reqrep.py",
+      "line": 13
+     },
+     {
+      "location": "aiohttp/aiohttp/client_middleware_digest_auth.py",
+      "line": 40
+     },
+     {
+      "location": "aiohttp/aiohttp/client_middleware_digest_auth.py",
+      "line": 41
+     },
+     {
+      "location": "aiohttp/aiohttp/client_middleware_digest_auth.py",
+      "line": 332
+     },
+     {
+      "location": "botocore/botocore/auth.py",
+      "line": 24
+     },
+     {
+      "location": "botocore/botocore/httpchecksum.py",
+      "line": 26
+     },
+     {
+      "location": "botocore/botocore/httpchecksum.py",
+      "line": 634
+     },
+     {
+      "location": "botocore/botocore/httpchecksum.py",
+      "line": 675
+     },
+     {
+      "location": "botocore/botocore/credentials.py",
+      "line": 26
+     },
+     {
+      "location": "botocore/botocore/utils.py",
+      "line": 3420
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/_oid.py",
+      "line": 135
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/_oid.py",
+      "line": 136
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/_oid.py",
+      "line": 145
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/_oid.py",
+      "line": 154
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/hashes.py",
+      "line": 15
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/hashes.py",
+      "line": 103
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/twofactor/hotp.py",
+      "line": 12
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 1196
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 1349
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 1353
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 115
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 133
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 140
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 168
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 174
+     },
+     {
+      "location": "cryptography/cryptography/x509/ocsp.py",
+      "line": 34
+     },
+     {
+      "location": "cryptography/cryptography/x509/extensions.py",
+      "line": 78
+     },
+     {
+      "location": "httpx/httpx/_auth.py",
+      "line": 179
+     },
+     {
+      "location": "httpx/httpx/_auth.py",
+      "line": 180
+     },
+     {
+      "location": "httpx/httpx/_auth.py",
+      "line": 309
+     },
+     {
+      "location": "httpx2/httpx2/_auth.py",
+      "line": 174
+     },
+     {
+      "location": "httpx2/httpx2/_auth.py",
+      "line": 175
+     },
+     {
+      "location": "httpx2/httpx2/_auth.py",
+      "line": 300
+     },
+     {
+      "location": "jinja2/jinja2/loaders.py",
+      "line": 13
+     },
+     {
+      "location": "jinja2/jinja2/bccache.py",
+      "line": 18
+     },
+     {
+      "location": "pip/pip/_internal/models/link.py",
+      "line": 79
+     },
+     {
+      "location": "protobuf/google/protobuf/proto_builder.py",
+      "line": 69
+     },
+     {
+      "location": "pygments/pygments/lexers/dsls.py",
+      "line": 421
+     },
+     {
+      "location": "pygments/pygments/lexers/dsls.py",
+      "line": 817
+     },
+     {
+      "location": "pygments/pygments/lexers/configs.py",
+      "line": 742
+     },
+     {
+      "location": "pygments/pygments/lexers/_mysql_builtins.py",
+      "line": 359
+     },
+     {
+      "location": "pygments/pygments/lexers/_googlesql_builtins.py",
+      "line": 397
+     },
+     {
+      "location": "pygments/pygments/lexers/ride.py",
+      "line": 39
+     },
+     {
+      "location": "pygments/pygments/lexers/scripting.py",
+      "line": 1260
+     },
+     {
+      "location": "pygments/pygments/lexers/_php_builtins.py",
+      "line": 2626
+     },
+     {
+      "location": "pytest/_pytest/_py/path.py",
+      "line": 624
+     },
+     {
+      "location": "requests/requests/auth.py",
+      "line": 187
+     },
+     {
+      "location": "requests/requests/auth.py",
+      "line": 237
+     },
+     {
+      "location": "urllib3/urllib3/util/ssl_.py",
+      "line": 27
+     },
+     {
+      "location": "websockets/websockets/utils.py",
+      "line": 35
+     }
+    ]
+   }
+  },
+  {
+   "type": "cryptographic-asset",
+   "bom-ref": "crypto/algorithm/SHA2/SHA3/BLAKE2",
+   "name": "SHA2/SHA3/BLAKE2",
+   "cryptoProperties": {
+    "assetType": "algorithm",
+    "algorithmProperties": {
+     "primitive": "hash"
+    }
+   },
+   "evidence": {
+    "occurrences": [
+     {
+      "location": "cryptography/cryptography/hazmat/_oid.py",
+      "line": 137
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/_oid.py",
+      "line": 138
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/_oid.py",
+      "line": 139
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/_oid.py",
+      "line": 140
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/_oid.py",
+      "line": 141
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/_oid.py",
+      "line": 142
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/_oid.py",
+      "line": 143
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/_oid.py",
+      "line": 144
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/_oid.py",
+      "line": 146
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/_oid.py",
+      "line": 147
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/_oid.py",
+      "line": 148
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/_oid.py",
+      "line": 149
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/_oid.py",
+      "line": 150
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/_oid.py",
+      "line": 151
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/_oid.py",
+      "line": 152
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/_oid.py",
+      "line": 153
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/_oid.py",
+      "line": 155
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/_oid.py",
+      "line": 156
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/twofactor/hotp.py",
+      "line": 12
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/twofactor/hotp.py",
+      "line": 12
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 1198
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 1201
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 1212
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 1214
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 1217
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 1349
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 1353
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+      "line": 1811
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs7.py",
+      "line": 32
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs7.py",
+      "line": 33
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs7.py",
+      "line": 34
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs7.py",
+      "line": 35
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs7.py",
+      "line": 94
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs7.py",
+      "line": 95
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs7.py",
+      "line": 96
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/serialization/pkcs7.py",
+      "line": 97
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 44
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 45
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 46
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 47
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 48
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 49
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 50
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 51
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 52
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 53
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 54
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 55
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 141
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 142
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 143
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 144
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 145
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 146
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 147
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 148
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 149
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 150
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 175
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 176
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 177
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+      "line": 178
+     },
+     {
+      "location": "cryptography/cryptography/x509/ocsp.py",
+      "line": 35
+     },
+     {
+      "location": "cryptography/cryptography/x509/ocsp.py",
+      "line": 36
+     },
+     {
+      "location": "cryptography/cryptography/x509/ocsp.py",
+      "line": 37
+     },
+     {
+      "location": "cryptography/cryptography/x509/ocsp.py",
+      "line": 38
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 44
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 45
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 46
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 47
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 48
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 49
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 50
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 51
+     },
+     {
+      "location": "google-auth/google/auth/transport/_custom_tls_signer.py",
+      "line": 145
+     },
+     {
+      "location": "google-auth/google/auth/crypt/_cryptography_rsa.py",
+      "line": 34
+     },
+     {
+      "location": "google-auth/google/auth/crypt/es.py",
+      "line": 65
+     },
+     {
+      "location": "google-auth/google/auth/crypt/es.py",
+      "line": 68
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 508
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 509
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 510
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 699
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 700
+     },
+     {
+      "location": "pyjwt/jwt/algorithms.py",
+      "line": 701
+     }
+    ]
+   }
+  },
+  {
+   "type": "cryptographic-asset",
+   "bom-ref": "crypto/algorithm/XDH",
+   "name": "XDH",
+   "cryptoProperties": {
+    "assetType": "algorithm",
+    "algorithmProperties": {
+     "primitive": "key-agree",
+     "nistQuantumSecurityLevel": 0
+    }
+   },
+   "evidence": {
+    "occurrences": [
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 9
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 9
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 36
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 37
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 52
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 53
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 92
+     },
+     {
+      "location": "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+      "line": 93
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 15
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 15
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 378
+     },
+     {
+      "location": "cryptography/cryptography/x509/base.py",
+      "line": 379
+     }
+    ]
+   }
+  }
+ ],
+ "dependencies": [
+  {
+   "ref": "pkg:pypi/aiohttp@3.14.5",
+   "dependsOn": [
+    "crypto/algorithm/MD5",
+    "crypto/algorithm/SHA1"
+   ]
+  },
+  {
+   "ref": "pkg:pypi/botocore@1.44.22",
+   "dependsOn": [
+    "crypto/algorithm/ECDSA",
+    "crypto/algorithm/HMAC",
+    "crypto/algorithm/MD5",
+    "crypto/algorithm/SHA1"
+   ]
+  },
+  {
+   "ref": "pkg:pypi/cryptography@51.0.1",
+   "dependsOn": [
+    "crypto/algorithm/AES",
+    "crypto/algorithm/DH",
+    "crypto/algorithm/DSA",
+    "crypto/algorithm/EC",
+    "crypto/algorithm/ECB",
+    "crypto/algorithm/ECDH",
+    "crypto/algorithm/ECDSA",
+    "crypto/algorithm/EdDSA",
+    "crypto/algorithm/HMAC",
+    "crypto/algorithm/MD5",
+    "crypto/algorithm/PQC",
+    "crypto/algorithm/RSA",
+    "crypto/algorithm/SHA1",
+    "crypto/algorithm/SHA2/SHA3/BLAKE2",
+    "crypto/algorithm/XDH"
+   ]
+  },
+  {
+   "ref": "pkg:pypi/fsspec@2026.9.0",
+   "dependsOn": [
+    "crypto/algorithm/MD5"
+   ]
+  },
+  {
+   "ref": "pkg:pypi/google-auth@2.63.4",
+   "dependsOn": [
+    "crypto/algorithm/EC",
+    "crypto/algorithm/ECDSA",
+    "crypto/algorithm/HMAC",
+    "crypto/algorithm/RSA",
+    "crypto/algorithm/SHA2/SHA3/BLAKE2"
+   ]
+  },
+  {
+   "ref": "pkg:pypi/httpx@0.29.0",
+   "dependsOn": [
+    "crypto/algorithm/MD5",
+    "crypto/algorithm/SHA1"
+   ]
+  },
+  {
+   "ref": "pkg:pypi/httpx2@2.18.1",
+   "dependsOn": [
+    "crypto/algorithm/MD5",
+    "crypto/algorithm/SHA1"
+   ]
+  },
+  {
+   "ref": "pkg:pypi/jinja2@3.1.6",
+   "dependsOn": [
+    "crypto/algorithm/SHA1"
+   ]
+  },
+  {
+   "ref": "pkg:pypi/openai@3.66.0",
+   "dependsOn": [
+    "crypto/algorithm/HMAC",
+    "crypto/algorithm/MD5"
+   ]
+  },
+  {
+   "ref": "pkg:pypi/pip@26.3.1",
+   "dependsOn": [
+    "crypto/algorithm/MD5",
+    "crypto/algorithm/SHA1"
+   ]
+  },
+  {
+   "ref": "pkg:pypi/protobuf@7.37.0",
+   "dependsOn": [
+    "crypto/algorithm/SHA1"
+   ]
+  },
+  {
+   "ref": "pkg:pypi/pygments@2.21.0",
+   "dependsOn": [
+    "crypto/algorithm/MD5",
+    "crypto/algorithm/SHA1"
+   ]
+  },
+  {
+   "ref": "pkg:pypi/pyjwt@2.15.1",
+   "dependsOn": [
+    "crypto/algorithm/EC",
+    "crypto/algorithm/ECDSA",
+    "crypto/algorithm/EdDSA",
+    "crypto/algorithm/HMAC",
+    "crypto/algorithm/RSA",
+    "crypto/algorithm/SHA2/SHA3/BLAKE2"
+   ]
+  },
+  {
+   "ref": "pkg:pypi/pytest@9.2.0",
+   "dependsOn": [
+    "crypto/algorithm/MD5",
+    "crypto/algorithm/SHA1"
+   ]
+  },
+  {
+   "ref": "pkg:pypi/requests@2.34.2",
+   "dependsOn": [
+    "crypto/algorithm/MD5",
+    "crypto/algorithm/SHA1"
+   ]
+  },
+  {
+   "ref": "pkg:pypi/sqlalchemy@2.1.10",
+   "dependsOn": [
+    "crypto/algorithm/MD5"
+   ]
+  },
+  {
+   "ref": "pkg:pypi/starlette@1.10.0",
+   "dependsOn": [
+    "crypto/algorithm/MD5"
+   ]
+  },
+  {
+   "ref": "pkg:pypi/urllib3@2.8.0",
+   "dependsOn": [
+    "crypto/algorithm/HMAC",
+    "crypto/algorithm/MD5",
+    "crypto/algorithm/SHA1"
+   ]
+  },
+  {
+   "ref": "pkg:pypi/websockets@17.4",
+   "dependsOn": [
+    "crypto/algorithm/HMAC",
+    "crypto/algorithm/SHA1"
+   ]
+  }
+ ]
+}

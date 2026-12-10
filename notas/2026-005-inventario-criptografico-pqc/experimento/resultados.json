@@ -1,0 +1,542 @@
+{
+ "corpus": {
+  "paquetes": 100,
+  "ficheros_py": 8798
+ },
+ "grep_total_lineas_vuln": 1174,
+ "ast_total_lineas_vuln": 271,
+ "coinciden": 218,
+ "precision_grep": 0.186,
+ "recall_grep": 0.804,
+ "grep_solo_por_zona": {
+  "docstring": 157,
+  "codigo": 554,
+  "comentario": 63,
+  "cadena": 182
+ },
+ "grep_todas_por_zona": {
+  "docstring": 157,
+  "codigo": 763,
+  "comentario": 63,
+  "cadena": 191
+ },
+ "paquetes_vuln_grep": 8,
+ "paquetes_vuln_ast": 4,
+ "paquetes_vuln_ast_lista": [
+  "botocore",
+  "cryptography",
+  "google-auth",
+  "pyjwt"
+ ],
+ "paquetes_solo_grep": [
+  "packaging",
+  "pyasn1-modules",
+  "pygments",
+  "scipy"
+ ],
+ "concentracion_ast": [
+  [
+   "cryptography",
+   234
+  ],
+  [
+   "pyjwt",
+   68
+  ],
+  [
+   "google-auth",
+   34
+  ],
+  [
+   "botocore",
+   1
+  ]
+ ],
+ "agilidad": {
+  "parametrizado": 18,
+  "fijo_literal": 43,
+  "fijo_import": 68,
+  "fijo_uso": 226,
+  "agnostico": 20
+ },
+ "agnostico_paquetes": [
+  "google-auth",
+  "pyjwt",
+  "urllib3"
+ ],
+ "tam_clave": [],
+ "literales": {
+  "MD5:md5": 17,
+  "SHA1:sha1": 14,
+  "MD5:MD5": 11,
+  "ECDSA:ES256": 7,
+  "ECDSA:ES384": 6,
+  "EdDSA:Ed25519": 6,
+  "RSA:RS256": 5,
+  "SHA1:SHA1": 3,
+  "ECDSA:ES512": 3,
+  "ECDSA:ES256K": 3,
+  "EdDSA:EdDSA": 3,
+  "RSA:RS384": 2,
+  "RSA:RS512": 2,
+  "RSA:PS256": 2,
+  "RSA:PS384": 2,
+  "RSA:PS512": 2,
+  "PQC:ML-DSA-44/Ed25519 public fields": 1
+ },
+ "ast_lineas_por_alg": {
+  "TLS": 544,
+  "RSA": 98,
+  "SHA2/SHA3/BLAKE2": 83,
+  "EC": 65,
+  "EdDSA": 59,
+  "SHA1": 52,
+  "MD5": 40,
+  "PQC": 36,
+  "DSA": 30,
+  "HMAC": 27,
+  "ECDSA": 24,
+  "PARAMETRIZADO": 17,
+  "AGNOSTICO": 17,
+  "XDH": 10,
+  "AES": 10,
+  "DH": 4,
+  "ECDH": 2,
+  "ECB": 1
+ },
+ "grep_lineas_por_alg": {
+  "TLS": 1495,
+  "SHA2/SHA3/BLAKE2": 683,
+  "RSA": 339,
+  "EC": 312,
+  "PQC": 227,
+  "EdDSA": 222,
+  "MD5": 187,
+  "SHA1": 136,
+  "ECDSA": 128,
+  "AES": 118,
+  "HMAC": 86,
+  "DSA": 83,
+  "XDH": 74,
+  "DH": 36,
+  "DES/3DES/RC4": 32,
+  "ChaCha20": 23,
+  "ECDH": 19,
+  "ECB": 4
+ },
+ "excluido": {
+  "grep_test": 93,
+  "grep_vendor": 389,
+  "ast_test": 8,
+  "ast_vendor": 241
+ },
+ "vendor_paquetes": [
+  "openai",
+  "pip",
+  "setuptools"
+ ],
+ "ejemplos_ast_sin_grep": [
+  [
+   "botocore/botocore/credentials.py",
+   2545
+  ],
+  [
+   "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+   11
+  ],
+  [
+   "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+   13
+  ],
+  [
+   "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+   193
+  ],
+  [
+   "cryptography/cryptography/hazmat/primitives/asymmetric/types.py",
+   9
+  ],
+  [
+   "cryptography/cryptography/hazmat/primitives/serialization/pkcs12.py",
+   14
+  ],
+  [
+   "cryptography/cryptography/hazmat/primitives/serialization/pkcs7.py",
+   65
+  ],
+  [
+   "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+   18
+  ],
+  [
+   "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+   495
+  ],
+  [
+   "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+   1205
+  ],
+  [
+   "cryptography/cryptography/hazmat/primitives/serialization/ssh.py",
+   1811
+  ],
+  [
+   "cryptography/cryptography/x509/base.py",
+   15
+  ],
+  [
+   "google-auth/google/auth/crypt/_cryptography_rsa.py",
+   26
+  ],
+  [
+   "google-auth/google/auth/crypt/_cryptography_rsa.py",
+   33
+  ],
+  [
+   "google-auth/google/auth/crypt/es.py",
+   24
+  ],
+  [
+   "google-auth/google/auth/crypt/es.py",
+   35
+  ],
+  [
+   "google-auth/google/auth/crypt/es.py",
+   65
+  ],
+  [
+   "google-auth/google/auth/crypt/es.py",
+   68
+  ],
+  [
+   "google-auth/google/auth/jwt.py",
+   70
+  ],
+  [
+   "google-auth/google/auth/jwt.py",
+   71
+  ],
+  [
+   "google-auth/google/auth/jwt.py",
+   74
+  ],
+  [
+   "google-auth/google/auth/jwt.py",
+   75
+  ],
+  [
+   "google-auth/google/auth/jwt.py",
+   104
+  ],
+  [
+   "pyjwt/jwt/algorithms.py",
+   40
+  ],
+  [
+   "pyjwt/jwt/algorithms.py",
+   41
+  ],
+  [
+   "pyjwt/jwt/algorithms.py",
+   127
+  ],
+  [
+   "pyjwt/jwt/algorithms.py",
+   128
+  ],
+  [
+   "pyjwt/jwt/algorithms.py",
+   129
+  ],
+  [
+   "pyjwt/jwt/algorithms.py",
+   130
+  ],
+  [
+   "pyjwt/jwt/algorithms.py",
+   131
+  ],
+  [
+   "pyjwt/jwt/algorithms.py",
+   132
+  ],
+  [
+   "pyjwt/jwt/algorithms.py",
+   134
+  ],
+  [
+   "pyjwt/jwt/algorithms.py",
+   135
+  ],
+  [
+   "pyjwt/jwt/algorithms.py",
+   136
+  ],
+  [
+   "pyjwt/jwt/algorithms.py",
+   137
+  ],
+  [
+   "pyjwt/jwt/algorithms.py",
+   156
+  ],
+  [
+   "pyjwt/jwt/algorithms.py",
+   157
+  ],
+  [
+   "pyjwt/jwt/algorithms.py",
+   158
+  ],
+  [
+   "pyjwt/jwt/algorithms.py",
+   163
+  ],
+  [
+   "pyjwt/jwt/algorithms.py",
+   166
+  ]
+ ],
+ "ejemplos_grep_codigo_sin_ast": [
+  [
+   "botocore/botocore/signers.py",
+   393
+  ],
+  [
+   "botocore/botocore/signers.py",
+   406
+  ],
+  [
+   "botocore/botocore/signers.py",
+   437
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   95
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   96
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   98
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   99
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   100
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   101
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   102
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   103
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   104
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   105
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   106
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   108
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   109
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   110
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   111
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   112
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   113
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   114
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   115
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   116
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   122
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   123
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   134
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   135
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   136
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   137
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   138
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   139
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   140
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   141
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   142
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   143
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   144
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   145
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   146
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   147
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   148
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   149
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   150
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   151
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   152
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   153
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   157
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   158
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   186
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   190
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   191
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   192
+  ],
+  [
+   "cryptography/cryptography/hazmat/_oid.py",
+   193
+  ],
+  [
+   "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+   57
+  ],
+  [
+   "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+   63
+  ],
+  [
+   "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+   64
+  ],
+  [
+   "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+   182
+  ],
+  [
+   "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+   204
+  ],
+  [
+   "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+   208
+  ],
+  [
+   "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+   228
+  ],
+  [
+   "cryptography/cryptography/hazmat/backends/openssl/backend.py",
+   234
+  ]
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "poblacion": {
+  "solo_grep": 956,
+  "ambos": 218,
+  "solo_ast": 53
+ },
+ "muestra": {
+  "solo_grep": 80,
+  "ambos": 40,
+  "solo_ast": 53
+ },
+ "reales_en_muestra": {
+  "solo_grep": 39,
+  "ambos": 40,
+  "solo_ast": 53
+ },
+ "ic95_proporcion_real": {
+  "solo_grep": [
+   0.381,
+   0.595
+  ],
+  "ambos": [
+   0.912,
+   1.0
+  ],
+  "solo_ast": [
+   0.932,
+   1.0
+  ]
+ },
+ "puntual": {
+  "texto": {
+   "marcadas": 1174,
+   "reales": 684,
+   "precision": 0.583,
+   "exhaustividad": 0.928
+  },
+  "ast": {
+   "marcadas": 271,
+   "reales": 271,
+   "precision": 1.0,
+   "exhaustividad": 0.368
+  },
+  "texto_sin_comentarios": {
+   "marcadas": 935,
+   "reales": 684,
+   "precision": 0.732,
+   "exhaustividad": 0.928
+  },
+  "reales_estimadas": 737
+ },
+ "cota_baja_solo_grep": {
+  "texto": {
+   "marcadas": 1174,
+   "reales": 582,
+   "precision": 0.496,
+   "exhaustividad": 0.917
+  },
+  "ast": {
+   "marcadas": 271,
+   "reales": 271,
+   "precision": 1.0,
+   "exhaustividad": 0.427
+  },
+  "texto_sin_comentarios": {
+   "marcadas": 935,
+   "reales": 582,
+   "precision": 0.623,
+   "exhaustividad": 0.917
+  },
+  "reales_estimadas": 635
+ },
+ "cota_alta_solo_grep": {
+  "texto": {
+   "marcadas": 1174,
+   "reales": 787,
+   "precision": 0.67,
+   "exhaustividad": 0.937
+  },
+  "ast": {
+   "marcadas": 271,
+   "reales": 271,
+   "precision": 1.0,
+   "exhaustividad": 0.323
+  },
+  "texto_sin_comentarios": {
+   "marcadas": 935,
+   "reales": 787,
+   "precision": 0.842,
+   "exhaustividad": 0.937
+  },
+  "reales_estimadas": 840
+ },
+ "solo_grep_por_zona_y_etiqueta": {
+  "codigo:1": 33,
+  "docstring:0": 13,
+  "comentario:0": 7,
+  "cadena:0": 16,
+  "cadena:1": 6,
+  "codigo:0": 5
+ }
+}
