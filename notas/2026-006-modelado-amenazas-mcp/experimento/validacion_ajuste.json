@@ -1,0 +1,124 @@
+{
+ "n": 120,
+ "n_aleatorio": 60,
+ "privado": {
+  "vp": 12,
+  "fp": 10,
+  "fn": 22,
+  "precision": [
+   0.545,
+   0.347,
+   0.731
+  ],
+  "exhaustividad_aleatoria": [
+   0.556,
+   0.267,
+   0.811
+  ],
+  "prevalencia_aleatoria": [
+   0.15,
+   0.081,
+   0.261
+  ]
+ },
+ "no_confiable": {
+  "vp": 14,
+  "fp": 13,
+  "fn": 6,
+  "precision": [
+   0.519,
+   0.34,
+   0.693
+  ],
+  "exhaustividad_aleatoria": [
+   0.778,
+   0.453,
+   0.937
+  ],
+  "prevalencia_aleatoria": [
+   0.15,
+   0.081,
+   0.261
+  ]
+ },
+ "comunica": {
+  "vp": 6,
+  "fp": 6,
+  "fn": 0,
+  "precision": [
+   0.5,
+   0.254,
+   0.746
+  ],
+  "exhaustividad_aleatoria": [
+   1.0,
+   0.342,
+   1
+  ],
+  "prevalencia_aleatoria": [
+   0.033,
+   0.009,
+   0.114
+  ]
+ },
+ "escribe": {
+  "vp": 27,
+  "fp": 6,
+  "fn": 6,
+  "precision": [
+   0.818,
+   0.656,
+   0.914
+  ],
+  "exhaustividad_aleatoria": [
+   0.556,
+   0.267,
+   0.811
+  ],
+  "prevalencia_aleatoria": [
+   0.15,
+   0.081,
+   0.261
+  ]
+ },
+ "destruye": {
+  "vp": 11,
+  "fp": 2,
+  "fn": 4,
+  "precision": [
+   0.846,
+   0.578,
+   0.957
+  ],
+  "exhaustividad_aleatoria": [
+   0.333,
+   0.061,
+   0.792
+  ],
+  "prevalencia_aleatoria": [
+   0.05,
+   0.017,
+   0.137
+  ]
+ },
+ "ejecuta": {
+  "vp": 3,
+  "fp": 0,
+  "fn": 0,
+  "precision": [
+   1.0,
+   0.438,
+   1
+  ],
+  "exhaustividad_aleatoria": [
+   1.0,
+   0.207,
+   1
+  ],
+  "prevalencia_aleatoria": [
+   0.017,
+   0.003,
+   0.089
+  ]
+ }
+}

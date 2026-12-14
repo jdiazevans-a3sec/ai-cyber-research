@@ -1,0 +1,332 @@
+{
+ "corpus_registro": {
+  "servidores": 257,
+  "herramientas": 8770,
+  "herramientas_con_anotaciones": 0,
+  "mediana_herramientas_por_servidor": 10
+ },
+ "reglas_herramienta": {
+  "privado": {
+   "n": 855,
+   "de": 8770,
+   "pct": 9.7
+  },
+  "no_confiable": {
+   "n": 1164,
+   "de": 8770,
+   "pct": 13.3
+  },
+  "comunica": {
+   "n": 308,
+   "de": 8770,
+   "pct": 3.5
+  },
+  "escribe": {
+   "n": 998,
+   "de": 8770,
+   "pct": 11.4
+  },
+  "destruye": {
+   "n": 206,
+   "de": 8770,
+   "pct": 2.3
+  },
+  "ejecuta": {
+   "n": 10,
+   "de": 8770,
+   "pct": 0.1
+  }
+ },
+ "reglas_servidor": {
+  "escribe": {
+   "n": 115,
+   "de": 257,
+   "pct": 44.7
+  },
+  "destruye": {
+   "n": 61,
+   "de": 257,
+   "pct": 23.7
+  },
+  "ejecuta": {
+   "n": 8,
+   "de": 257,
+   "pct": 3.1
+  },
+  "trifecta": {
+   "n": 46,
+   "de": 257,
+   "pct": 17.9
+  }
+ },
+ "descripciones": {
+  "directiva": {
+   "n": 83,
+   "de": 8770,
+   "pct": 0.9
+  },
+  "servidores_con_directiva": {
+   "n": 35,
+   "de": 257,
+   "pct": 13.6
+  },
+  "reclama_prioridad": {
+   "n": 7,
+   "de": 8770,
+   "pct": 0.1
+  },
+  "caracteres_ocultos": 0,
+  "confirmacion_en_texto": {
+   "n": 88,
+   "de": 8770,
+   "pct": 1.0
+  },
+  "servidores_confirmacion_en_texto": {
+   "n": 26,
+   "de": 257,
+   "pct": 10.1
+  },
+  "confirmacion_entre_las_que_escriben": {
+   "n": 52,
+   "de": 998,
+   "pct": 5.2
+  },
+  "cobro_por_llamada": {
+   "n": 192,
+   "de": 8770,
+   "pct": 2.2
+  },
+  "servidores_cobro_por_llamada": {
+   "n": 17,
+   "de": 257,
+   "pct": 6.6
+  },
+  "longitud_mediana": 140,
+  "longitud_p95": 733
+ },
+ "esquemas": {
+  "param_identidad": {
+   "n": 97,
+   "de": 8770,
+   "pct": 1.1
+  },
+  "servidores_param_identidad": {
+   "n": 10,
+   "de": 257,
+   "pct": 3.9
+  },
+  "param_codigo_libre": {
+   "n": 64,
+   "de": 8770,
+   "pct": 0.7
+  },
+  "param_url": {
+   "n": 177,
+   "de": 8770,
+   "pct": 2.0
+  },
+  "strings_sin_cota": {
+   "n": 13814,
+   "de": 16268,
+   "pct": 84.9
+  },
+  "output_schema": {
+   "n": 1831,
+   "de": 8770,
+   "pct": 20.9
+  }
+ },
+ "paquetes": {
+  "analizados": 71,
+  "medibles": 62,
+  "con_alguna_anotacion": {
+   "n": 24,
+   "de": 62,
+   "pct": 38.7
+  },
+  "peso_descargas_con_anotacion_pct": 87.0,
+  "por_pista": {
+   "readOnlyHint": 24,
+   "destructiveHint": 23,
+   "idempotentHint": 20,
+   "openWorldHint": 21
+  },
+  "no_deprecados_medibles": {
+   "n": 24,
+   "de": 50,
+   "pct": 48.0
+  },
+  "deprecados_medibles_con_anotacion": {
+   "n": 0,
+   "de": 12,
+   "pct": 0.0
+  }
+ },
+ "validacion_prueba": {
+  "n": 90,
+  "n_aleatorio": 40,
+  "privado": {
+   "vp": 13,
+   "fp": 8,
+   "fn": 22,
+   "precision": [
+    0.619,
+    0.409,
+    0.792
+   ],
+   "exhaustividad_aleatoria": [
+    0.154,
+    0.043,
+    0.422
+   ],
+   "prevalencia_aleatoria": [
+    0.325,
+    0.201,
+    0.48
+   ]
+  },
+  "no_confiable": {
+   "vp": 9,
+   "fp": 22,
+   "fn": 8,
+   "precision": [
+    0.29,
+    0.161,
+    0.466
+   ],
+   "exhaustividad_aleatoria": [
+    0.375,
+    0.137,
+    0.694
+   ],
+   "prevalencia_aleatoria": [
+    0.2,
+    0.105,
+    0.348
+   ]
+  },
+  "comunica": {
+   "vp": 5,
+   "fp": 7,
+   "fn": 4,
+   "precision": [
+    0.417,
+    0.193,
+    0.68
+   ],
+   "exhaustividad_aleatoria": [
+    0.0,
+    0,
+    0.793
+   ],
+   "prevalencia_aleatoria": [
+    0.025,
+    0.004,
+    0.129
+   ]
+  },
+  "escribe": {
+   "vp": 24,
+   "fp": 10,
+   "fn": 3,
+   "precision": [
+    0.706,
+    0.538,
+    0.832
+   ],
+   "exhaustividad_aleatoria": [
+    0.833,
+    0.436,
+    0.97
+   ],
+   "prevalencia_aleatoria": [
+    0.15,
+    0.071,
+    0.291
+   ]
+  },
+  "destruye": {
+   "vp": 10,
+   "fp": 6,
+   "fn": 1,
+   "precision": [
+    0.625,
+    0.386,
+    0.815
+   ],
+   "exhaustividad_aleatoria": [
+    1.0,
+    0.342,
+    1
+   ],
+   "prevalencia_aleatoria": [
+    0.05,
+    0.014,
+    0.165
+   ]
+  },
+  "ejecuta": {
+   "vp": 0,
+   "fp": 0,
+   "fn": 1,
+   "precision": null,
+   "exhaustividad_aleatoria": null,
+   "prevalencia_aleatoria": [
+    0.0,
+    0,
+    0.088
+   ]
+  }
+ },
+ "prevalencia_a_mano": {
+  "n": 100,
+  "privado": {
+   "n": 22,
+   "wilson": [
+    0.22,
+    0.15,
+    0.311
+   ]
+  },
+  "no_confiable": {
+   "n": 17,
+   "wilson": [
+    0.17,
+    0.109,
+    0.255
+   ]
+  },
+  "comunica": {
+   "n": 3,
+   "wilson": [
+    0.03,
+    0.01,
+    0.085
+   ]
+  },
+  "escribe": {
+   "n": 15,
+   "wilson": [
+    0.15,
+    0.093,
+    0.233
+   ]
+  },
+  "destruye": {
+   "n": 5,
+   "wilson": [
+    0.05,
+    0.022,
+    0.112
+   ]
+  },
+  "ejecuta": {
+   "n": 1,
+   "wilson": [
+    0.01,
+    0.002,
+    0.054
+   ]
+  }
+ }
+}

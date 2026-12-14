@@ -1,0 +1,25 @@
+id: "2026-006"
+titulo: "Modelado de amenazas para servidores MCP: lo que un cliente puede saber de un servidor antes de usarlo"
+titulo_en: "Threat modeling MCP servers: what a client can know about a server before using it"
+version: "0.1"
+fecha: "2026-12-14"
+estado: borrador
+autores:
+  - nombre: "Javier Díaz Evans"
+    orcid: "https://orcid.org/0009-0009-1798-947X"
+palabras_clave: [Model Context Protocol, AI agents, tool poisoning, prompt injection, threat modeling, LLM security, software supply chain]
+acm_ccs: ["Security and privacy → Software and application security", "Computing methodologies → Artificial intelligence"]
+idiomas: [es, en]   # nota.md (original) y nota.en.md
+arxiv_categoria: cs.CR
+doi: ""
+datos:
+  - nombre: Registro público Smithery (listado y fichas de 263 servidores; 257 con herramientas)
+    url: https://registry.smithery.ai
+    descarga: "2026-12-14"
+  - nombre: 71 paquetes MCP de npm y PyPI (versiones y hashes en experimento/paquetes.json)
+    url: https://registry.npmjs.org y https://pypi.org
+    descarga: "2026-12-14"
+revision:
+  filtro_automatico: verde (2026-12-14, 46 términos)
+  revisor_humano: ""
+  fecha_revision: ""
