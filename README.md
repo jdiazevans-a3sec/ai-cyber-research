@@ -10,7 +10,7 @@ Autor: Javier Díaz Evans · ORCID: [0009-0009-1798-947X](https://orcid.org/0009
 
 ## Cómo citar
 
-Díaz Evans, J. (2026). *Notas de investigación: IA aplicada a la ciberseguridad* (v0.1.3). Zenodo. https://doi.org/10.5281/zenodo.25048127
+Díaz Evans, J. (2026). *Notas de investigación: IA aplicada a la ciberseguridad* (v0.1.4). Zenodo. https://doi.org/10.5281/zenodo.25190359
 
 Para citar siempre la última versión, usa el DOI del conjunto: https://doi.org/10.5281/zenodo.25042356. GitHub ofrece también la cita en «Cite this repository» a partir de `CITATION.cff`.
 
@@ -29,7 +29,7 @@ Para citar siempre la última versión, usa el DOI del conjunto: https://doi.org
 | [2026-003](notas/2026-003-ontologias-grafos-exposicion/nota.md) | Lo que los estándares no dicen de la superficie de ataque: cobertura de STIX, OCSF, D3FEND, UCO y CycloneDX para grafos de exposición | [What standards do not say about the attack surface: coverage of STIX, OCSF, D3FEND, UCO and CycloneDX for exposure graphs](notas/2026-003-ontologias-grafos-exposicion/nota.en.md) | revisada | [10.5281/zenodo.25042357](https://doi.org/10.5281/zenodo.25042357) |
 | [2026-004](notas/2026-004-soberania-ia-soc/nota.md) | Soberanía de la IA en un SOC: qué sale en un prompt de triaje y cuánto se puede retener | [AI sovereignty in a SOC: what leaves in a triage prompt and how much can be held back](notas/2026-004-soberania-ia-soc/nota.en.md) | revisada | [10.5281/zenodo.25042357](https://doi.org/10.5281/zenodo.25042357) |
 | [2026-005](notas/2026-005-inventario-criptografico-pqc/nota.md) | Inventario criptográfico para migrar a poscuántica: qué ve la búsqueda de texto, qué ve el AST y qué no ve ninguno | [Cryptographic inventory for the post-quantum migration: what text search sees, what the AST sees, and what neither sees](notas/2026-005-inventario-criptografico-pqc/nota.en.md) | revisada | [10.5281/zenodo.25042357](https://doi.org/10.5281/zenodo.25042357) |
-| [2026-006](notas/2026-006-modelado-amenazas-mcp/nota.md) | Modelado de amenazas para servidores MCP: lo que un cliente puede saber de un servidor antes de usarlo | [Threat modeling MCP servers: what a client can know about a server before using it](notas/2026-006-modelado-amenazas-mcp/nota.en.md) | revisada | — |
+| [2026-006](notas/2026-006-modelado-amenazas-mcp/nota.md) | Modelado de amenazas para servidores MCP: lo que un cliente puede saber de un servidor antes de usarlo | [Threat modeling MCP servers: what a client can know about a server before using it](notas/2026-006-modelado-amenazas-mcp/nota.en.md) | revisada | [10.5281/zenodo.25190359](https://doi.org/10.5281/zenodo.25190359) |
 
 ## Licencias
 

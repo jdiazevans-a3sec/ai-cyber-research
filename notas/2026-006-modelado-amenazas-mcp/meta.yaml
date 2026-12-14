@@ -11,7 +11,7 @@ palabras_clave: [Model Context Protocol, AI agents, tool poisoning, prompt injec
 acm_ccs: ["Security and privacy → Software and application security", "Computing methodologies → Artificial intelligence"]
 idiomas: [es, en]   # nota.md (original) y nota.en.md
 arxiv_categoria: cs.CR
-doi: ""
+doi: "10.5281/zenodo.25190359"
 datos:
   - nombre: Registro público Smithery (listado y fichas de 263 servidores; 257 con herramientas)
     url: https://registry.smithery.ai
