@@ -3,7 +3,7 @@ titulo: "Modelado de amenazas para servidores MCP: lo que un cliente puede saber
 titulo_en: "Threat modeling MCP servers: what a client can know about a server before using it"
 version: "0.1"
 fecha: "2026-12-14"
-estado: borrador
+estado: revisada
 autores:
   - nombre: "Javier Díaz Evans"
     orcid: "https://orcid.org/0009-0009-1798-947X"
@@ -21,5 +21,5 @@ datos:
     descarga: "2026-12-14"
 revision:
   filtro_automatico: verde (2026-12-14, 46 términos)
-  revisor_humano: ""
-  fecha_revision: ""
+  revisor_humano: "Javier Díaz Evans (autor; checklist completa)"
+  fecha_revision: "2026-12-14"
