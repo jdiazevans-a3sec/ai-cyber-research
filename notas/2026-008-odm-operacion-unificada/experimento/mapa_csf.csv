@@ -1,0 +1,14 @@
+odm,nombre,categorias_csf,justificacion
+1,Latencia de descubrimiento,ID.AM,tiempo desde que un activo existe hasta que está en el inventario
+2,Ventana de exposición,ID.RA;PR.PS,días que una vulnerabilidad de un activo crítico sigue abierta; L4 cruza con incidentes (exposición conocida explotada)
+3,Cobertura efectiva Tier-0,PR.AA;PR.PS;PR.IR;DE.CM,activos críticos con EDR+MFA+registros+segmentación verificados
+4,Riesgo sin dueño,GV.RR;GV.RM;ID.AM,exposiciones sin responsable asignado
+5,Resolución sin humano,RS.MA;RS.MI,casos elegibles resueltos sin intervención con tasa de reversión
+6,Fuga crítica,DE.AE;RS.AN,críticos cerrados como benignos que no lo eran (falsos negativos medidos)
+7,Trazabilidad agéntica,GV.OV;RS.AN,decisiones de agentes trazables y reproducibles
+8,Efectividad de controles,ID.IM;PR.PS;DE.CM,controles con efectividad verificada por prueba
+9,Visibilidad de detección,DE.CM;DE.AE,técnicas ATT&CK relevantes con detección que ha disparado o validada por emulación
+10,Tiempo de adaptación,ID.RA;ID.IM;DE.AE,del aviso de amenaza a la detección firmada
+11,Tiempo de respuesta,DE.AE;RS.MA;RS.MI,MTTD y MTTR en críticos
+12,Exposición de identidades,PR.AA,identidades privilegiadas con MFA verificado; dueño y sin ruta a Tier-0
+13,Agentes gobernados,GV.RR;GV.OV;PR.AA,agentes de IA y NHI con dueño y línea base activa

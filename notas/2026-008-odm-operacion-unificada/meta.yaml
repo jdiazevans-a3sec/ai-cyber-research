@@ -1,0 +1,25 @@
+id: "2026-008"
+titulo: "¿Miden trece métricas de resultado una operación de ciberseguridad unificada? Validez de contenido y de comportamiento de un índice compuesto para transformar un SOC"
+titulo_en: "Do thirteen outcome metrics measure a unified cybersecurity operation? Content and behavioral validity of a composite index for transforming a SOC"
+version: "0.1"
+fecha: "2026-12-15"
+estado: borrador
+autores:
+  - nombre: "Javier Díaz Evans"
+    orcid: "https://orcid.org/0009-0009-1798-947X"
+palabras_clave: [outcome-driven metrics, security metrics, composite indicators, SOC, NIST CSF 2.0, Goodhart's law, security operations]
+acm_ccs: ["Security and privacy → Systems security", "General and reference → Measurement", "General and reference → Metrics"]
+idiomas: [es, en]   # nota.md (original) y nota.en.md
+arxiv_categoria: cs.CR
+doi: ""
+datos:
+  - nombre: Simulación sintética (semilla 20261215); sin datos de ninguna organización
+    url: ""
+    descarga: ""
+  - nombre: NIST CSF 2.0 (NIST CSWP 29), 22 categorías
+    url: https://doi.org/10.6028/NIST.CSWP.29
+    descarga: "2026-12-15"
+revision:
+  filtro_automatico: pendiente
+  revisor_humano: ""
+  fecha_revision: ""
