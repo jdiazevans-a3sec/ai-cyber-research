@@ -11,7 +11,7 @@ palabras_clave: [retrieval-augmented generation, knowledge graphs, KAG, cyber th
 acm_ccs: ["Security and privacy → Intrusion/anomaly detection and malware mitigation", "Information systems → Information retrieval", "Computing methodologies → Knowledge representation and reasoning"]
 idiomas: [es, en]   # nota.md (original) y nota.en.md
 arxiv_categoria: cs.CR
-doi: ""
+doi: "10.5281/zenodo.25232933"
 datos:
   - nombre: MITRE ATT&CK Enterprise 20.1 (STIX 2.1)
     url: https://github.com/mitre-attack/attack-stix-data
