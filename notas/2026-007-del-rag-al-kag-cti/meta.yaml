@@ -1,0 +1,31 @@
+id: "2026-007"
+titulo: "Del RAG al KAG en inteligencia de amenazas: qué preguntas responde un grafo que no responde la búsqueda de pasajes"
+titulo_en: "From RAG to KAG in threat intelligence: which questions a graph answers that passage retrieval does not"
+version: "0.1"
+fecha: "2026-12-15"
+estado: borrador
+autores:
+  - nombre: "Javier Díaz Evans"
+    orcid: "https://orcid.org/0009-0009-1798-947X"
+palabras_clave: [retrieval-augmented generation, knowledge graphs, KAG, cyber threat intelligence, MITRE ATT&CK, CAPEC, CWE, CISA KEV, LLM]
+acm_ccs: ["Security and privacy → Intrusion/anomaly detection and malware mitigation", "Information systems → Information retrieval", "Computing methodologies → Knowledge representation and reasoning"]
+idiomas: [es, en]   # nota.md (original) y nota.en.md
+arxiv_categoria: cs.CR
+doi: ""
+datos:
+  - nombre: MITRE ATT&CK Enterprise 20.1 (STIX 2.1)
+    url: https://github.com/mitre-attack/attack-stix-data
+    descarga: "2026-12-15"
+  - nombre: MITRE CAPEC 3.9
+    url: https://capec.mitre.org
+    descarga: "2026-12-15"
+  - nombre: MITRE CWE 5.0
+    url: https://cwe.mitre.org
+    descarga: "2026-12-15"
+  - nombre: CISA Known Exploited Vulnerabilities, versión 2026.12.11
+    url: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+    descarga: "2026-12-15"
+revision:
+  filtro_automatico: pendiente
+  revisor_humano: ""
+  fecha_revision: ""

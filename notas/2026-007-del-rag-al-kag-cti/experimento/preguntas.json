@@ -1,0 +1,8810 @@
+[
+ {
+  "id": "hecho-000",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group Aoqin Dragon use?",
+  "oro": [
+   "T1027.002",
+   "T1036",
+   "T1083",
+   "T1091",
+   "T1203",
+   "T1204.002",
+   "T1570",
+   "T1587.001",
+   "T1588.002"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": false,
+  "ancla": "G1007"
+ },
+ {
+  "id": "hecho-001",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group Group5 use?",
+  "oro": [
+   "T1027.013",
+   "T1056.001",
+   "T1070.004",
+   "T1113"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": false,
+  "ancla": "G0043"
+ },
+ {
+  "id": "hecho-002",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group DustSquad use?",
+  "oro": [
+   "T1036",
+   "T1059.001",
+   "T1059.003",
+   "T1105",
+   "T1204.002",
+   "T1564.003",
+   "T1566.001"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": true,
+  "ancla": "G0133"
+ },
+ {
+  "id": "hecho-003",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group TG-0416 use?",
+  "oro": [
+   "T1027.013",
+   "T1053.002",
+   "T1059.003",
+   "T1070.004",
+   "T1071.001",
+   "T1071.004",
+   "T1078",
+   "T1082",
+   "T1083",
+   "T1105",
+   "T1133",
+   "T1547.001"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": true,
+  "ancla": "G0026"
+ },
+ {
+  "id": "hecho-004",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group FIN10 use?",
+  "oro": [
+   "T1021.001",
+   "T1033",
+   "T1053.005",
+   "T1059.001",
+   "T1059.003",
+   "T1070.004",
+   "T1078",
+   "T1078.003",
+   "T1547.001",
+   "T1570",
+   "T1588.002"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": false,
+  "ancla": "G0051"
+ },
+ {
+  "id": "hecho-005",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group Rancor use?",
+  "oro": [
+   "T1053.005",
+   "T1059.003",
+   "T1059.005",
+   "T1071.001",
+   "T1105",
+   "T1204.002",
+   "T1218.007",
+   "T1546.003",
+   "T1566.001"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": false,
+  "ancla": "G0075"
+ },
+ {
+  "id": "hecho-006",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group Volatile Cedar use?",
+  "oro": [
+   "T1105",
+   "T1190",
+   "T1505.003",
+   "T1595.002",
+   "T1595.003"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": false,
+  "ancla": "G0123"
+ },
+ {
+  "id": "hecho-007",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group RTM use?",
+  "oro": [
+   "T1102.001",
+   "T1189",
+   "T1204.002",
+   "T1219.002",
+   "T1547.001",
+   "T1566.001",
+   "T1574.001"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": false,
+  "ancla": "G0048"
+ },
+ {
+  "id": "hecho-008",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group TA551 use?",
+  "oro": [
+   "T1027.003",
+   "T1027.010",
+   "T1036",
+   "T1059.003",
+   "T1071.001",
+   "T1105",
+   "T1132.001",
+   "T1204.002",
+   "T1218.005",
+   "T1218.010",
+   "T1218.011",
+   "T1566.001",
+   "T1568.002",
+   "T1589.002"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": false,
+  "ancla": "G0127"
+ },
+ {
+  "id": "hecho-009",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group Evilnum use?",
+  "oro": [
+   "T1059.007",
+   "T1070.004",
+   "T1105",
+   "T1204.001",
+   "T1219.002",
+   "T1497.001",
+   "T1539",
+   "T1548.002",
+   "T1555",
+   "T1566.002",
+   "T1574.001"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": false,
+  "ancla": "G0120"
+ },
+ {
+  "id": "hecho-010",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group TA578 use?",
+  "oro": [
+   "T1059.007",
+   "T1204.001",
+   "T1583.006",
+   "T1594"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": false,
+  "ancla": "G1038"
+ },
+ {
+  "id": "hecho-011",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group IndigoZebra use?",
+  "oro": [
+   "T1105",
+   "T1204.002",
+   "T1566.001",
+   "T1583.001",
+   "T1583.006",
+   "T1586.002",
+   "T1588.002"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": false,
+  "ancla": "G0136"
+ },
+ {
+  "id": "hecho-012",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group DarkHydrus use?",
+  "oro": [
+   "T1059.001",
+   "T1187",
+   "T1204.002",
+   "T1221",
+   "T1564.003",
+   "T1566.001",
+   "T1588.002"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": false,
+  "ancla": "G0079"
+ },
+ {
+  "id": "hecho-013",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group FIN5 use?",
+  "oro": [
+   "T1018",
+   "T1059",
+   "T1070.004",
+   "T1074.001",
+   "T1078",
+   "T1090.002",
+   "T1110",
+   "T1119",
+   "T1133",
+   "T1588.002",
+   "T1685.005"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": false,
+  "ancla": "G0053"
+ },
+ {
+  "id": "hecho-014",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group Whitefly use?",
+  "oro": [
+   "T1003.001",
+   "T1027.013",
+   "T1036.005",
+   "T1059",
+   "T1068",
+   "T1105",
+   "T1204.002",
+   "T1574.001",
+   "T1588.002"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": false,
+  "ancla": "G0107"
+ },
+ {
+  "id": "hecho-015",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group Malteiro use?",
+  "oro": [
+   "T1027.013",
+   "T1055.001",
+   "T1059.005",
+   "T1082",
+   "T1140",
+   "T1204.002",
+   "T1518.001",
+   "T1555",
+   "T1555.003",
+   "T1566.001",
+   "T1614.001",
+   "T1657"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": false,
+  "ancla": "G1026"
+ },
+ {
+  "id": "hecho-016",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group BlackTech use?",
+  "oro": [
+   "T1021.004",
+   "T1036.002",
+   "T1046",
+   "T1106",
+   "T1190",
+   "T1203",
+   "T1204.001",
+   "T1204.002",
+   "T1566.001",
+   "T1566.002",
+   "T1574.001",
+   "T1588.002",
+   "T1588.003",
+   "T1588.004"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": false,
+  "ancla": "G0098"
+ },
+ {
+  "id": "hecho-017",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group Naikon use?",
+  "oro": [
+   "T1016",
+   "T1018",
+   "T1036.004",
+   "T1036.005",
+   "T1046",
+   "T1047",
+   "T1053.005",
+   "T1078.002",
+   "T1137.006",
+   "T1204.002",
+   "T1518.001",
+   "T1547.001",
+   "T1566.001",
+   "T1574.001"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": false,
+  "ancla": "G0019"
+ },
+ {
+  "id": "hecho-018",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group TA407 use?",
+  "oro": [
+   "T1078",
+   "T1110.003",
+   "T1114",
+   "T1114.003",
+   "T1583.001",
+   "T1585.002",
+   "T1588.002",
+   "T1588.004",
+   "T1589.002",
+   "T1589.003",
+   "T1594",
+   "T1598.003",
+   "T1608.005"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": true,
+  "ancla": "G0122"
+ },
+ {
+  "id": "hecho-019",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group POLONIUM use?",
+  "oro": [
+   "T1078",
+   "T1090",
+   "T1102.002",
+   "T1199",
+   "T1567.002",
+   "T1583.006",
+   "T1588.002"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": false,
+  "ancla": "G1005"
+ },
+ {
+  "id": "hecho-020",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group BackdoorDiplomacy use?",
+  "oro": [
+   "T1027",
+   "T1036.004",
+   "T1036.005",
+   "T1046",
+   "T1049",
+   "T1055.001",
+   "T1074.001",
+   "T1095",
+   "T1105",
+   "T1120",
+   "T1190",
+   "T1505.003",
+   "T1574.001",
+   "T1588.001",
+   "T1588.002"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": false,
+  "ancla": "G0135"
+ },
+ {
+  "id": "hecho-021",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group APT12 use?",
+  "oro": [
+   "T1102.002",
+   "T1203",
+   "T1204.002",
+   "T1566.001",
+   "T1568.003"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": false,
+  "ancla": "G0005"
+ },
+ {
+  "id": "hecho-022",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group The White Company use?",
+  "oro": [
+   "T1027.002",
+   "T1070.004",
+   "T1124",
+   "T1203",
+   "T1204.002",
+   "T1518.001",
+   "T1566.001"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": false,
+  "ancla": "G0089"
+ },
+ {
+  "id": "hecho-023",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group MoustachedBouncer use?",
+  "oro": [
+   "T1027.002",
+   "T1059.001",
+   "T1059.007",
+   "T1068",
+   "T1074.002",
+   "T1090",
+   "T1113",
+   "T1659"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": false,
+  "ancla": "G1019"
+ },
+ {
+  "id": "hecho-024",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group Sowbug use?",
+  "oro": [
+   "T1003",
+   "T1036.005",
+   "T1039",
+   "T1056.001",
+   "T1059.003",
+   "T1082",
+   "T1083",
+   "T1135",
+   "T1560.001"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": false,
+  "ancla": "G0054"
+ },
+ {
+  "id": "hecho-025",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group Marigold Sandstorm use?",
+  "oro": [
+   "T1016",
+   "T1021.002",
+   "T1027.013",
+   "T1082",
+   "T1087.001",
+   "T1105",
+   "T1190",
+   "T1505.003",
+   "T1553.002",
+   "T1587.001",
+   "T1588.002",
+   "T1686.003"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": true,
+  "ancla": "G1009"
+ },
+ {
+  "id": "hecho-026",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group Water Galura use?",
+  "oro": [
+   "T1486",
+   "T1585.001",
+   "T1657"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": false,
+  "ancla": "G1050"
+ },
+ {
+  "id": "hecho-027",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group EXOTIC LILY use?",
+  "oro": [
+   "T1102",
+   "T1203",
+   "T1204.001",
+   "T1204.002",
+   "T1566.001",
+   "T1566.002",
+   "T1566.003",
+   "T1583.001",
+   "T1585.001",
+   "T1585.002",
+   "T1589.002",
+   "T1593.001",
+   "T1594",
+   "T1597",
+   "T1608.001"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": false,
+  "ancla": "G1011"
+ },
+ {
+  "id": "hecho-028",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group Karma Panda use?",
+  "oro": [
+   "T1003",
+   "T1056.001",
+   "T1059.001",
+   "T1059.006",
+   "T1068",
+   "T1069.001",
+   "T1090.002",
+   "T1105",
+   "T1135",
+   "T1203",
+   "T1204.002",
+   "T1210",
+   "T1505.003",
+   "T1566.001",
+   "T1574.001"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": true,
+  "ancla": "G0131"
+ },
+ {
+  "id": "hecho-029",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group StrongPity use?",
+  "oro": [
+   "T1036.004",
+   "T1036.005",
+   "T1078.003",
+   "T1189",
+   "T1204.002",
+   "T1205.001",
+   "T1543.003",
+   "T1547.001",
+   "T1553.002",
+   "T1587.002",
+   "T1587.003"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": true,
+  "ancla": "G0056"
+ },
+ {
+  "id": "hecho-030",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group TA577 use?",
+  "oro": [
+   "T1027.009",
+   "T1059.003",
+   "T1059.007",
+   "T1204.001",
+   "T1566.002",
+   "T1586.002"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": false,
+  "ancla": "G1037"
+ },
+ {
+  "id": "hecho-031",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group Dark Caracal use?",
+  "oro": [
+   "T1005",
+   "T1027.002",
+   "T1027.013",
+   "T1059.003",
+   "T1071.001",
+   "T1083",
+   "T1113",
+   "T1189",
+   "T1204.002",
+   "T1218.001",
+   "T1547.001",
+   "T1566.003"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": false,
+  "ancla": "G0070"
+ },
+ {
+  "id": "hecho-032",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group SilverTerrier use?",
+  "oro": [
+   "T1071.001",
+   "T1071.002",
+   "T1071.003",
+   "T1657"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": false,
+  "ancla": "G0083"
+ },
+ {
+  "id": "hecho-033",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group Carbanak use?",
+  "oro": [
+   "T1036.004",
+   "T1036.005",
+   "T1078",
+   "T1102.002",
+   "T1218.011",
+   "T1219",
+   "T1543.003",
+   "T1588.002",
+   "T1686"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": false,
+  "ancla": "G0008"
+ },
+ {
+  "id": "hecho-034",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group El Machete use?",
+  "oro": [
+   "T1036.005",
+   "T1053.005",
+   "T1059.003",
+   "T1059.005",
+   "T1059.006",
+   "T1189",
+   "T1204.001",
+   "T1204.002",
+   "T1218.007",
+   "T1566.001",
+   "T1566.002"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": true,
+  "ancla": "G0095"
+ },
+ {
+  "id": "hecho-035",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group Pinchy Spider use?",
+  "oro": [
+   "T1027.010",
+   "T1059.001",
+   "T1113",
+   "T1133",
+   "T1190",
+   "T1195.002",
+   "T1199",
+   "T1219",
+   "T1566"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": true,
+  "ancla": "G0115"
+ },
+ {
+  "id": "hecho-036",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group Andariel use?",
+  "oro": [
+   "T1005",
+   "T1027.003",
+   "T1049",
+   "T1057",
+   "T1105",
+   "T1189",
+   "T1203",
+   "T1204.002",
+   "T1566.001",
+   "T1588.001",
+   "T1590.005",
+   "T1592.002"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": false,
+  "ancla": "G0138"
+ },
+ {
+  "id": "hecho-037",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group PLATINUM use?",
+  "oro": [
+   "T1003.001",
+   "T1036",
+   "T1055",
+   "T1056.001",
+   "T1056.004",
+   "T1068",
+   "T1095",
+   "T1105",
+   "T1189",
+   "T1204.002",
+   "T1566.001"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": false,
+  "ancla": "G0068"
+ },
+ {
+  "id": "hecho-038",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group CopyKittens use?",
+  "oro": [
+   "T1059.001",
+   "T1090",
+   "T1218.011",
+   "T1553.002",
+   "T1560.001",
+   "T1560.003",
+   "T1564.003",
+   "T1588.002"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": false,
+  "ancla": "G0052"
+ },
+ {
+  "id": "hecho-039",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group Elderwood Gang use?",
+  "oro": [
+   "T1027.002",
+   "T1027.013",
+   "T1105",
+   "T1189",
+   "T1203",
+   "T1204.001",
+   "T1204.002",
+   "T1566.001",
+   "T1566.002"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": true,
+  "ancla": "G0066"
+ },
+ {
+  "id": "hecho-040",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group Transparent Tribe use?",
+  "oro": [
+   "T1027.013",
+   "T1036.005",
+   "T1059.005",
+   "T1189",
+   "T1203",
+   "T1204.001",
+   "T1204.002",
+   "T1564.001",
+   "T1566.001",
+   "T1566.002",
+   "T1568",
+   "T1583.001",
+   "T1584.001",
+   "T1608.004"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": false,
+  "ancla": "G0134"
+ },
+ {
+  "id": "hecho-041",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group Suckfly use?",
+  "oro": [
+   "T1003",
+   "T1046",
+   "T1059.003",
+   "T1078",
+   "T1553.002"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": false,
+  "ancla": "G0039"
+ },
+ {
+  "id": "hecho-042",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group Gallmaker use?",
+  "oro": [
+   "T1027",
+   "T1059.001",
+   "T1204.002",
+   "T1559.002",
+   "T1560.001",
+   "T1566.001"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": false,
+  "ancla": "G0084"
+ },
+ {
+  "id": "hecho-043",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group Mustard Tempest use?",
+  "oro": [
+   "T1036.005",
+   "T1082",
+   "T1105",
+   "T1189",
+   "T1204.001",
+   "T1566.002",
+   "T1583.004",
+   "T1583.008",
+   "T1584.001",
+   "T1608.001",
+   "T1608.004",
+   "T1608.006"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": false,
+  "ancla": "G1020"
+ },
+ {
+  "id": "hecho-044",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group DarkVishnya use?",
+  "oro": [
+   "T1040",
+   "T1046",
+   "T1059.001",
+   "T1110",
+   "T1135",
+   "T1200",
+   "T1219",
+   "T1543.003",
+   "T1571",
+   "T1588.002"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": false,
+  "ancla": "G0105"
+ },
+ {
+  "id": "hecho-045",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group Deep Panda use?",
+  "oro": [
+   "T1018",
+   "T1021.002",
+   "T1027.005",
+   "T1047",
+   "T1057",
+   "T1059.001",
+   "T1218.010",
+   "T1505.003",
+   "T1546.008",
+   "T1564.003"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": false,
+  "ancla": "G0009"
+ },
+ {
+  "id": "hecho-046",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group Windigo use?",
+  "oro": [
+   "T1005",
+   "T1059",
+   "T1082",
+   "T1083",
+   "T1090",
+   "T1189",
+   "T1518"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": false,
+  "ancla": "G0124"
+ },
+ {
+  "id": "hecho-047",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group Cleaver use?",
+  "oro": [
+   "T1003.001",
+   "T1557.002",
+   "T1585.001",
+   "T1587.001",
+   "T1588.002"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": false,
+  "ancla": "G0003"
+ },
+ {
+  "id": "hecho-048",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group TA459 use?",
+  "oro": [
+   "T1059.001",
+   "T1059.005",
+   "T1203",
+   "T1204.002",
+   "T1566.001"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": false,
+  "ancla": "G0062"
+ },
+ {
+  "id": "hecho-049",
+  "tipo": "hecho",
+  "pregunta": "Which ATT&CK techniques does the threat group admin@338 use?",
+  "oro": [
+   "T1007",
+   "T1016",
+   "T1036.005",
+   "T1049",
+   "T1059.003",
+   "T1069.001",
+   "T1082",
+   "T1083",
+   "T1087.001",
+   "T1203",
+   "T1204.002",
+   "T1566.001"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica"
+  ],
+  "alias": false,
+  "ancla": "G0018"
+ },
+ {
+  "id": "saltos-000",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group Aoqin Dragon?",
+  "oro": [
+   "M1017",
+   "M1018",
+   "M1022",
+   "M1031",
+   "M1034",
+   "M1037",
+   "M1038",
+   "M1040",
+   "M1042",
+   "M1045",
+   "M1047",
+   "M1048",
+   "M1049",
+   "M1050",
+   "M1051",
+   "M1056"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": false,
+  "ancla": "G1007",
+  "evidencia": [
+   "M1017",
+   "M1018",
+   "M1022",
+   "M1031",
+   "M1034",
+   "M1037",
+   "M1038",
+   "M1040",
+   "M1042",
+   "M1045",
+   "M1047",
+   "M1048",
+   "M1049",
+   "M1050",
+   "M1051",
+   "M1056",
+   "T1027.002",
+   "T1036",
+   "T1083",
+   "T1091",
+   "T1203",
+   "T1204.002",
+   "T1570",
+   "T1587.001",
+   "T1588.002"
+  ]
+ },
+ {
+  "id": "saltos-001",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group Group5?",
+  "oro": [
+   "M1040",
+   "M1049"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": false,
+  "ancla": "G0043",
+  "evidencia": [
+   "M1040",
+   "M1049",
+   "T1027.013",
+   "T1056.001",
+   "T1070.004",
+   "T1113"
+  ]
+ },
+ {
+  "id": "saltos-002",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group Nomadic Octopus?",
+  "oro": [
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1022",
+   "M1026",
+   "M1031",
+   "M1033",
+   "M1037",
+   "M1038",
+   "M1040",
+   "M1042",
+   "M1045",
+   "M1047",
+   "M1049",
+   "M1054"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": false,
+  "ancla": "G0133",
+  "evidencia": [
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1022",
+   "M1026",
+   "M1031",
+   "M1033",
+   "M1037",
+   "M1038",
+   "M1040",
+   "M1042",
+   "M1045",
+   "M1047",
+   "M1049",
+   "M1054",
+   "T1036",
+   "T1059.001",
+   "T1059.003",
+   "T1105",
+   "T1204.002",
+   "T1564.003",
+   "T1566.001"
+  ]
+ },
+ {
+  "id": "saltos-003",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group APT18?",
+  "oro": [
+   "M1013",
+   "M1015",
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1026",
+   "M1027",
+   "M1028",
+   "M1030",
+   "M1031",
+   "M1032",
+   "M1035",
+   "M1036",
+   "M1037",
+   "M1038",
+   "M1040",
+   "M1042",
+   "M1047",
+   "M1049"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": false,
+  "ancla": "G0026",
+  "evidencia": [
+   "M1013",
+   "M1015",
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1026",
+   "M1027",
+   "M1028",
+   "M1030",
+   "M1031",
+   "M1032",
+   "M1035",
+   "M1036",
+   "M1037",
+   "M1038",
+   "M1040",
+   "M1042",
+   "M1047",
+   "M1049",
+   "T1027.013",
+   "T1053.002",
+   "T1059.003",
+   "T1070.004",
+   "T1071.001",
+   "T1071.004",
+   "T1078",
+   "T1082",
+   "T1083",
+   "T1105",
+   "T1133",
+   "T1547.001"
+  ]
+ },
+ {
+  "id": "saltos-004",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group FIN10?",
+  "oro": [
+   "M1013",
+   "M1015",
+   "M1017",
+   "M1018",
+   "M1026",
+   "M1027",
+   "M1028",
+   "M1030",
+   "M1031",
+   "M1032",
+   "M1035",
+   "M1036",
+   "M1037",
+   "M1038",
+   "M1042",
+   "M1045",
+   "M1047",
+   "M1049",
+   "M1056"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": false,
+  "ancla": "G0051",
+  "evidencia": [
+   "M1013",
+   "M1015",
+   "M1017",
+   "M1018",
+   "M1026",
+   "M1027",
+   "M1028",
+   "M1030",
+   "M1031",
+   "M1032",
+   "M1035",
+   "M1036",
+   "M1037",
+   "M1038",
+   "M1042",
+   "M1045",
+   "M1047",
+   "M1049",
+   "M1056",
+   "T1021.001",
+   "T1033",
+   "T1053.005",
+   "T1059.001",
+   "T1059.003",
+   "T1070.004",
+   "T1078",
+   "T1078.003",
+   "T1547.001",
+   "T1570",
+   "T1588.002"
+  ]
+ },
+ {
+  "id": "saltos-005",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group Rancor?",
+  "oro": [
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1026",
+   "M1028",
+   "M1031",
+   "M1037",
+   "M1038",
+   "M1040",
+   "M1042",
+   "M1047",
+   "M1049",
+   "M1054"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": false,
+  "ancla": "G0075",
+  "evidencia": [
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1026",
+   "M1028",
+   "M1031",
+   "M1037",
+   "M1038",
+   "M1040",
+   "M1042",
+   "M1047",
+   "M1049",
+   "M1054",
+   "T1053.005",
+   "T1059.003",
+   "T1059.005",
+   "T1071.001",
+   "T1105",
+   "T1204.002",
+   "T1218.007",
+   "T1546.003",
+   "T1566.001"
+  ]
+ },
+ {
+  "id": "saltos-006",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group Lebanese Cedar?",
+  "oro": [
+   "M1016",
+   "M1018",
+   "M1026",
+   "M1030",
+   "M1031",
+   "M1035",
+   "M1037",
+   "M1042",
+   "M1048",
+   "M1050",
+   "M1051",
+   "M1056"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": true,
+  "ancla": "G0123",
+  "evidencia": [
+   "M1016",
+   "M1018",
+   "M1026",
+   "M1030",
+   "M1031",
+   "M1035",
+   "M1037",
+   "M1042",
+   "M1048",
+   "M1050",
+   "M1051",
+   "M1056",
+   "T1105",
+   "T1190",
+   "T1505.003",
+   "T1595.002",
+   "T1595.003"
+  ]
+ },
+ {
+  "id": "saltos-007",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group RTM?",
+  "oro": [
+   "M1013",
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1031",
+   "M1037",
+   "M1038",
+   "M1040",
+   "M1042",
+   "M1044",
+   "M1047",
+   "M1048",
+   "M1049",
+   "M1050",
+   "M1051",
+   "M1054"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": false,
+  "ancla": "G0048",
+  "evidencia": [
+   "M1013",
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1031",
+   "M1037",
+   "M1038",
+   "M1040",
+   "M1042",
+   "M1044",
+   "M1047",
+   "M1048",
+   "M1049",
+   "M1050",
+   "M1051",
+   "M1054",
+   "T1102.001",
+   "T1189",
+   "T1204.002",
+   "T1219.002",
+   "T1547.001",
+   "T1566.001",
+   "T1574.001"
+  ]
+ },
+ {
+  "id": "saltos-008",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group APT30?",
+  "oro": [
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1031",
+   "M1038",
+   "M1040",
+   "M1047",
+   "M1049",
+   "M1054"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": false,
+  "ancla": "G0013",
+  "evidencia": [
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1031",
+   "M1038",
+   "M1040",
+   "M1047",
+   "M1049",
+   "M1054",
+   "T1204.002",
+   "T1566.001"
+  ]
+ },
+ {
+  "id": "saltos-009",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group Evilnum?",
+  "oro": [
+   "M1013",
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1026",
+   "M1027",
+   "M1031",
+   "M1032",
+   "M1037",
+   "M1038",
+   "M1040",
+   "M1042",
+   "M1044",
+   "M1047",
+   "M1051",
+   "M1052",
+   "M1054"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": false,
+  "ancla": "G0120",
+  "evidencia": [
+   "M1013",
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1026",
+   "M1027",
+   "M1031",
+   "M1032",
+   "M1037",
+   "M1038",
+   "M1040",
+   "M1042",
+   "M1044",
+   "M1047",
+   "M1051",
+   "M1052",
+   "M1054",
+   "T1059.007",
+   "T1070.004",
+   "T1105",
+   "T1204.001",
+   "T1219.002",
+   "T1497.001",
+   "T1539",
+   "T1548.002",
+   "T1555",
+   "T1566.002",
+   "T1574.001"
+  ]
+ },
+ {
+  "id": "saltos-010",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group TA578?",
+  "oro": [
+   "M1017",
+   "M1021",
+   "M1031",
+   "M1038",
+   "M1040",
+   "M1042",
+   "M1056"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": false,
+  "ancla": "G1038",
+  "evidencia": [
+   "M1017",
+   "M1021",
+   "M1031",
+   "M1038",
+   "M1040",
+   "M1042",
+   "M1056",
+   "T1059.007",
+   "T1204.001",
+   "T1583.006",
+   "T1594"
+  ]
+ },
+ {
+  "id": "saltos-011",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group IndigoZebra?",
+  "oro": [
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1031",
+   "M1037",
+   "M1038",
+   "M1040",
+   "M1047",
+   "M1049",
+   "M1054",
+   "M1056"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": false,
+  "ancla": "G0136",
+  "evidencia": [
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1031",
+   "M1037",
+   "M1038",
+   "M1040",
+   "M1047",
+   "M1049",
+   "M1054",
+   "M1056",
+   "T1105",
+   "T1204.002",
+   "T1566.001",
+   "T1583.001",
+   "T1583.006",
+   "T1586.002",
+   "T1588.002"
+  ]
+ },
+ {
+  "id": "saltos-012",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group DarkHydrus?",
+  "oro": [
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1026",
+   "M1027",
+   "M1031",
+   "M1033",
+   "M1037",
+   "M1038",
+   "M1040",
+   "M1042",
+   "M1045",
+   "M1047",
+   "M1049",
+   "M1054",
+   "M1056"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": false,
+  "ancla": "G0079",
+  "evidencia": [
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1026",
+   "M1027",
+   "M1031",
+   "M1033",
+   "M1037",
+   "M1038",
+   "M1040",
+   "M1042",
+   "M1045",
+   "M1047",
+   "M1049",
+   "M1054",
+   "M1056",
+   "T1059.001",
+   "T1187",
+   "T1204.002",
+   "T1221",
+   "T1564.003",
+   "T1566.001",
+   "T1588.002"
+  ]
+ },
+ {
+  "id": "saltos-013",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group FIN5?",
+  "oro": [
+   "M1013",
+   "M1015",
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1022",
+   "M1026",
+   "M1027",
+   "M1029",
+   "M1030",
+   "M1031",
+   "M1032",
+   "M1033",
+   "M1035",
+   "M1036",
+   "M1038",
+   "M1040",
+   "M1041",
+   "M1042",
+   "M1045",
+   "M1047",
+   "M1049",
+   "M1056"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": false,
+  "ancla": "G0053",
+  "evidencia": [
+   "M1013",
+   "M1015",
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1022",
+   "M1026",
+   "M1027",
+   "M1029",
+   "M1030",
+   "M1031",
+   "M1032",
+   "M1033",
+   "M1035",
+   "M1036",
+   "M1038",
+   "M1040",
+   "M1041",
+   "M1042",
+   "M1045",
+   "M1047",
+   "M1049",
+   "M1056",
+   "T1018",
+   "T1059",
+   "T1070.004",
+   "T1074.001",
+   "T1078",
+   "T1090.002",
+   "T1110",
+   "T1119",
+   "T1133",
+   "T1588.002",
+   "T1685.005"
+  ]
+ },
+ {
+  "id": "saltos-014",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group Whitefly?",
+  "oro": [
+   "M1013",
+   "M1017",
+   "M1019",
+   "M1021",
+   "M1022",
+   "M1025",
+   "M1026",
+   "M1027",
+   "M1028",
+   "M1031",
+   "M1033",
+   "M1037",
+   "M1038",
+   "M1040",
+   "M1042",
+   "M1043",
+   "M1044",
+   "M1045",
+   "M1047",
+   "M1048",
+   "M1049",
+   "M1050",
+   "M1051",
+   "M1056"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": false,
+  "ancla": "G0107",
+  "evidencia": [
+   "M1013",
+   "M1017",
+   "M1019",
+   "M1021",
+   "M1022",
+   "M1025",
+   "M1026",
+   "M1027",
+   "M1028",
+   "M1031",
+   "M1033",
+   "M1037",
+   "M1038",
+   "M1040",
+   "M1042",
+   "M1043",
+   "M1044",
+   "M1045",
+   "M1047",
+   "M1048",
+   "M1049",
+   "M1050",
+   "M1051",
+   "M1056",
+   "T1003.001",
+   "T1027.013",
+   "T1036.005",
+   "T1059",
+   "T1068",
+   "T1105",
+   "T1204.002",
+   "T1574.001",
+   "T1588.002"
+  ]
+ },
+ {
+  "id": "saltos-015",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group Malteiro?",
+  "oro": [
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1026",
+   "M1027",
+   "M1031",
+   "M1038",
+   "M1040",
+   "M1042",
+   "M1047",
+   "M1049",
+   "M1051",
+   "M1054"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": false,
+  "ancla": "G1026",
+  "evidencia": [
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1026",
+   "M1027",
+   "M1031",
+   "M1038",
+   "M1040",
+   "M1042",
+   "M1047",
+   "M1049",
+   "M1051",
+   "M1054",
+   "T1027.013",
+   "T1055.001",
+   "T1059.005",
+   "T1082",
+   "T1140",
+   "T1204.002",
+   "T1518.001",
+   "T1555",
+   "T1555.003",
+   "T1566.001",
+   "T1614.001",
+   "T1657"
+  ]
+ },
+ {
+  "id": "saltos-016",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group Plaid Rain?",
+  "oro": [
+   "M1013",
+   "M1015",
+   "M1017",
+   "M1018",
+   "M1020",
+   "M1021",
+   "M1026",
+   "M1027",
+   "M1030",
+   "M1031",
+   "M1032",
+   "M1036",
+   "M1037",
+   "M1056"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": true,
+  "ancla": "G1005",
+  "evidencia": [
+   "M1013",
+   "M1015",
+   "M1017",
+   "M1018",
+   "M1020",
+   "M1021",
+   "M1026",
+   "M1027",
+   "M1030",
+   "M1031",
+   "M1032",
+   "M1036",
+   "M1037",
+   "M1056",
+   "T1078",
+   "T1090",
+   "T1102.002",
+   "T1199",
+   "T1567.002",
+   "T1583.006",
+   "T1588.002"
+  ]
+ },
+ {
+  "id": "saltos-017",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group IXESHE?",
+  "oro": [
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1031",
+   "M1038",
+   "M1040",
+   "M1047",
+   "M1048",
+   "M1049",
+   "M1050",
+   "M1051",
+   "M1054"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": true,
+  "ancla": "G0005",
+  "evidencia": [
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1031",
+   "M1038",
+   "M1040",
+   "M1047",
+   "M1048",
+   "M1049",
+   "M1050",
+   "M1051",
+   "M1054",
+   "T1102.002",
+   "T1203",
+   "T1204.002",
+   "T1566.001",
+   "T1568.003"
+  ]
+ },
+ {
+  "id": "saltos-018",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group The White Company?",
+  "oro": [
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1031",
+   "M1038",
+   "M1040",
+   "M1047",
+   "M1048",
+   "M1049",
+   "M1050",
+   "M1051",
+   "M1054"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": false,
+  "ancla": "G0089",
+  "evidencia": [
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1031",
+   "M1038",
+   "M1040",
+   "M1047",
+   "M1048",
+   "M1049",
+   "M1050",
+   "M1051",
+   "M1054",
+   "T1027.002",
+   "T1070.004",
+   "T1124",
+   "T1203",
+   "T1204.002",
+   "T1518.001",
+   "T1566.001"
+  ]
+ },
+ {
+  "id": "saltos-019",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group MoustachedBouncer?",
+  "oro": [
+   "M1019",
+   "M1020",
+   "M1021",
+   "M1026",
+   "M1031",
+   "M1037",
+   "M1038",
+   "M1040",
+   "M1041",
+   "M1042",
+   "M1045",
+   "M1048",
+   "M1049",
+   "M1050",
+   "M1051"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": false,
+  "ancla": "G1019",
+  "evidencia": [
+   "M1019",
+   "M1020",
+   "M1021",
+   "M1026",
+   "M1031",
+   "M1037",
+   "M1038",
+   "M1040",
+   "M1041",
+   "M1042",
+   "M1045",
+   "M1048",
+   "M1049",
+   "M1050",
+   "M1051",
+   "T1027.002",
+   "T1059.001",
+   "T1059.007",
+   "T1068",
+   "T1074.002",
+   "T1090",
+   "T1113",
+   "T1659"
+  ]
+ },
+ {
+  "id": "saltos-020",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group Sowbug?",
+  "oro": [
+   "M1015",
+   "M1017",
+   "M1022",
+   "M1025",
+   "M1026",
+   "M1027",
+   "M1028",
+   "M1038",
+   "M1040",
+   "M1041",
+   "M1043",
+   "M1045",
+   "M1047"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": false,
+  "ancla": "G0054",
+  "evidencia": [
+   "M1015",
+   "M1017",
+   "M1022",
+   "M1025",
+   "M1026",
+   "M1027",
+   "M1028",
+   "M1038",
+   "M1040",
+   "M1041",
+   "M1043",
+   "M1045",
+   "M1047",
+   "T1003",
+   "T1036.005",
+   "T1039",
+   "T1056.001",
+   "T1059.003",
+   "T1082",
+   "T1083",
+   "T1135",
+   "T1560.001"
+  ]
+ },
+ {
+  "id": "saltos-021",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group Moses Staff?",
+  "oro": [
+   "M1016",
+   "M1018",
+   "M1022",
+   "M1024",
+   "M1026",
+   "M1027",
+   "M1028",
+   "M1030",
+   "M1031",
+   "M1035",
+   "M1037",
+   "M1040",
+   "M1042",
+   "M1047",
+   "M1048",
+   "M1049",
+   "M1050",
+   "M1051",
+   "M1056"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": false,
+  "ancla": "G1009",
+  "evidencia": [
+   "M1016",
+   "M1018",
+   "M1022",
+   "M1024",
+   "M1026",
+   "M1027",
+   "M1028",
+   "M1030",
+   "M1031",
+   "M1035",
+   "M1037",
+   "M1040",
+   "M1042",
+   "M1047",
+   "M1048",
+   "M1049",
+   "M1050",
+   "M1051",
+   "M1056",
+   "T1016",
+   "T1021.002",
+   "T1027.013",
+   "T1082",
+   "T1087.001",
+   "T1105",
+   "T1190",
+   "T1505.003",
+   "T1553.002",
+   "T1587.001",
+   "T1588.002",
+   "T1686.003"
+  ]
+ },
+ {
+  "id": "saltos-022",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group GOLD FEATHER?",
+  "oro": [
+   "M1017",
+   "M1018",
+   "M1040",
+   "M1053",
+   "M1056"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": true,
+  "ancla": "G1050",
+  "evidencia": [
+   "M1017",
+   "M1018",
+   "M1040",
+   "M1053",
+   "M1056",
+   "T1486",
+   "T1585.001",
+   "T1657"
+  ]
+ },
+ {
+  "id": "saltos-023",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group GCMAN?",
+  "oro": [
+   "M1018",
+   "M1032",
+   "M1033",
+   "M1037",
+   "M1042",
+   "M1047"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": false,
+  "ancla": "G0036",
+  "evidencia": [
+   "M1018",
+   "M1032",
+   "M1033",
+   "M1037",
+   "M1042",
+   "M1047",
+   "T1021.004",
+   "T1021.005"
+  ]
+ },
+ {
+  "id": "saltos-024",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group PROMETHIUM?",
+  "oro": [
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1022",
+   "M1026",
+   "M1027",
+   "M1028",
+   "M1032",
+   "M1037",
+   "M1038",
+   "M1040",
+   "M1045",
+   "M1047",
+   "M1048",
+   "M1050",
+   "M1051",
+   "M1056"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": false,
+  "ancla": "G0056",
+  "evidencia": [
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1022",
+   "M1026",
+   "M1027",
+   "M1028",
+   "M1032",
+   "M1037",
+   "M1038",
+   "M1040",
+   "M1045",
+   "M1047",
+   "M1048",
+   "M1050",
+   "M1051",
+   "M1056",
+   "T1036.004",
+   "T1036.005",
+   "T1078.003",
+   "T1189",
+   "T1204.002",
+   "T1205.001",
+   "T1543.003",
+   "T1547.001",
+   "T1553.002",
+   "T1587.002",
+   "T1587.003"
+  ]
+ },
+ {
+  "id": "saltos-025",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group TA577?",
+  "oro": [
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1031",
+   "M1038",
+   "M1040",
+   "M1042",
+   "M1047",
+   "M1049",
+   "M1054",
+   "M1056"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": false,
+  "ancla": "G1037",
+  "evidencia": [
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1031",
+   "M1038",
+   "M1040",
+   "M1042",
+   "M1047",
+   "M1049",
+   "M1054",
+   "M1056",
+   "T1027.009",
+   "T1059.003",
+   "T1059.007",
+   "T1204.001",
+   "T1566.002",
+   "T1586.002"
+  ]
+ },
+ {
+  "id": "saltos-026",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group Dark Caracal?",
+  "oro": [
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1031",
+   "M1037",
+   "M1038",
+   "M1040",
+   "M1047",
+   "M1048",
+   "M1049",
+   "M1050",
+   "M1051",
+   "M1057"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": false,
+  "ancla": "G0070",
+  "evidencia": [
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1031",
+   "M1037",
+   "M1038",
+   "M1040",
+   "M1047",
+   "M1048",
+   "M1049",
+   "M1050",
+   "M1051",
+   "M1057",
+   "T1005",
+   "T1027.002",
+   "T1027.013",
+   "T1059.003",
+   "T1071.001",
+   "T1083",
+   "T1113",
+   "T1189",
+   "T1204.002",
+   "T1218.001",
+   "T1547.001",
+   "T1566.003"
+  ]
+ },
+ {
+  "id": "saltos-027",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group SilverTerrier?",
+  "oro": [
+   "M1017",
+   "M1018",
+   "M1031",
+   "M1037"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": false,
+  "ancla": "G0083",
+  "evidencia": [
+   "M1017",
+   "M1018",
+   "M1031",
+   "M1037",
+   "T1071.001",
+   "T1071.002",
+   "T1071.003",
+   "T1657"
+  ]
+ },
+ {
+  "id": "saltos-028",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group Carbanak?",
+  "oro": [
+   "M1013",
+   "M1015",
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1022",
+   "M1024",
+   "M1026",
+   "M1027",
+   "M1028",
+   "M1031",
+   "M1032",
+   "M1034",
+   "M1036",
+   "M1037",
+   "M1038",
+   "M1040",
+   "M1042",
+   "M1045",
+   "M1047",
+   "M1050",
+   "M1056"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": false,
+  "ancla": "G0008",
+  "evidencia": [
+   "M1013",
+   "M1015",
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1022",
+   "M1024",
+   "M1026",
+   "M1027",
+   "M1028",
+   "M1031",
+   "M1032",
+   "M1034",
+   "M1036",
+   "M1037",
+   "M1038",
+   "M1040",
+   "M1042",
+   "M1045",
+   "M1047",
+   "M1050",
+   "M1056",
+   "T1036.004",
+   "T1036.005",
+   "T1078",
+   "T1102.002",
+   "T1218.011",
+   "T1219",
+   "T1543.003",
+   "T1588.002",
+   "T1686"
+  ]
+ },
+ {
+  "id": "saltos-029",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group Machete?",
+  "oro": [
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1022",
+   "M1026",
+   "M1028",
+   "M1031",
+   "M1033",
+   "M1038",
+   "M1040",
+   "M1042",
+   "M1045",
+   "M1047",
+   "M1048",
+   "M1049",
+   "M1050",
+   "M1051",
+   "M1054"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": false,
+  "ancla": "G0095",
+  "evidencia": [
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1022",
+   "M1026",
+   "M1028",
+   "M1031",
+   "M1033",
+   "M1038",
+   "M1040",
+   "M1042",
+   "M1045",
+   "M1047",
+   "M1048",
+   "M1049",
+   "M1050",
+   "M1051",
+   "M1054",
+   "T1036.005",
+   "T1053.005",
+   "T1059.003",
+   "T1059.005",
+   "T1059.006",
+   "T1189",
+   "T1204.001",
+   "T1204.002",
+   "T1218.007",
+   "T1566.001",
+   "T1566.002"
+  ]
+ },
+ {
+  "id": "saltos-030",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group GOLD SOUTHFIELD?",
+  "oro": [
+   "M1016",
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1026",
+   "M1030",
+   "M1031",
+   "M1032",
+   "M1034",
+   "M1035",
+   "M1037",
+   "M1038",
+   "M1040",
+   "M1042",
+   "M1045",
+   "M1047",
+   "M1048",
+   "M1049",
+   "M1050",
+   "M1051",
+   "M1054"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": false,
+  "ancla": "G0115",
+  "evidencia": [
+   "M1016",
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1026",
+   "M1030",
+   "M1031",
+   "M1032",
+   "M1034",
+   "M1035",
+   "M1037",
+   "M1038",
+   "M1040",
+   "M1042",
+   "M1045",
+   "M1047",
+   "M1048",
+   "M1049",
+   "M1050",
+   "M1051",
+   "M1054",
+   "T1027.010",
+   "T1059.001",
+   "T1113",
+   "T1133",
+   "T1190",
+   "T1195.002",
+   "T1199",
+   "T1219",
+   "T1566"
+  ]
+ },
+ {
+  "id": "saltos-031",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group PLUTONIUM?",
+  "oro": [
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1031",
+   "M1037",
+   "M1038",
+   "M1040",
+   "M1047",
+   "M1048",
+   "M1049",
+   "M1050",
+   "M1051",
+   "M1054",
+   "M1056",
+   "M1057"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": true,
+  "ancla": "G0138",
+  "evidencia": [
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1031",
+   "M1037",
+   "M1038",
+   "M1040",
+   "M1047",
+   "M1048",
+   "M1049",
+   "M1050",
+   "M1051",
+   "M1054",
+   "M1056",
+   "M1057",
+   "T1005",
+   "T1027.003",
+   "T1049",
+   "T1057",
+   "T1105",
+   "T1189",
+   "T1203",
+   "T1204.002",
+   "T1566.001",
+   "T1588.001",
+   "T1590.005",
+   "T1592.002"
+  ]
+ },
+ {
+  "id": "saltos-032",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group PLATINUM?",
+  "oro": [
+   "M1017",
+   "M1018",
+   "M1019",
+   "M1021",
+   "M1022",
+   "M1025",
+   "M1026",
+   "M1027",
+   "M1028",
+   "M1030",
+   "M1031",
+   "M1037",
+   "M1038",
+   "M1040",
+   "M1043",
+   "M1045",
+   "M1047",
+   "M1048",
+   "M1049",
+   "M1050",
+   "M1051",
+   "M1054"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": false,
+  "ancla": "G0068",
+  "evidencia": [
+   "M1017",
+   "M1018",
+   "M1019",
+   "M1021",
+   "M1022",
+   "M1025",
+   "M1026",
+   "M1027",
+   "M1028",
+   "M1030",
+   "M1031",
+   "M1037",
+   "M1038",
+   "M1040",
+   "M1043",
+   "M1045",
+   "M1047",
+   "M1048",
+   "M1049",
+   "M1050",
+   "M1051",
+   "M1054",
+   "T1003.001",
+   "T1036",
+   "T1055",
+   "T1056.001",
+   "T1056.004",
+   "T1068",
+   "T1095",
+   "T1105",
+   "T1189",
+   "T1204.002",
+   "T1566.001"
+  ]
+ },
+ {
+  "id": "saltos-033",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group CopyKittens?",
+  "oro": [
+   "M1020",
+   "M1026",
+   "M1031",
+   "M1033",
+   "M1037",
+   "M1038",
+   "M1042",
+   "M1045",
+   "M1047",
+   "M1049",
+   "M1050",
+   "M1056"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": false,
+  "ancla": "G0052",
+  "evidencia": [
+   "M1020",
+   "M1026",
+   "M1031",
+   "M1033",
+   "M1037",
+   "M1038",
+   "M1042",
+   "M1045",
+   "M1047",
+   "M1049",
+   "M1050",
+   "M1056",
+   "T1059.001",
+   "T1090",
+   "T1218.011",
+   "T1553.002",
+   "T1560.001",
+   "T1560.003",
+   "T1564.003",
+   "T1588.002"
+  ]
+ },
+ {
+  "id": "saltos-034",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group Elderwood?",
+  "oro": [
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1031",
+   "M1037",
+   "M1038",
+   "M1040",
+   "M1047",
+   "M1048",
+   "M1049",
+   "M1050",
+   "M1051",
+   "M1054"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": false,
+  "ancla": "G0066",
+  "evidencia": [
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1031",
+   "M1037",
+   "M1038",
+   "M1040",
+   "M1047",
+   "M1048",
+   "M1049",
+   "M1050",
+   "M1051",
+   "M1054",
+   "T1027.002",
+   "T1027.013",
+   "T1105",
+   "T1189",
+   "T1203",
+   "T1204.001",
+   "T1204.002",
+   "T1566.001",
+   "T1566.002"
+  ]
+ },
+ {
+  "id": "saltos-035",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group Suckfly?",
+  "oro": [
+   "M1013",
+   "M1015",
+   "M1017",
+   "M1018",
+   "M1025",
+   "M1026",
+   "M1027",
+   "M1028",
+   "M1030",
+   "M1031",
+   "M1032",
+   "M1036",
+   "M1038",
+   "M1040",
+   "M1041",
+   "M1042",
+   "M1043"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": false,
+  "ancla": "G0039",
+  "evidencia": [
+   "M1013",
+   "M1015",
+   "M1017",
+   "M1018",
+   "M1025",
+   "M1026",
+   "M1027",
+   "M1028",
+   "M1030",
+   "M1031",
+   "M1032",
+   "M1036",
+   "M1038",
+   "M1040",
+   "M1041",
+   "M1042",
+   "M1043",
+   "T1003",
+   "T1046",
+   "T1059.003",
+   "T1078",
+   "T1553.002"
+  ]
+ },
+ {
+  "id": "saltos-036",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group Gallmaker?",
+  "oro": [
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1026",
+   "M1031",
+   "M1038",
+   "M1040",
+   "M1042",
+   "M1045",
+   "M1047",
+   "M1048",
+   "M1049",
+   "M1054"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": false,
+  "ancla": "G0084",
+  "evidencia": [
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1026",
+   "M1031",
+   "M1038",
+   "M1040",
+   "M1042",
+   "M1045",
+   "M1047",
+   "M1048",
+   "M1049",
+   "M1054",
+   "T1027",
+   "T1059.001",
+   "T1204.002",
+   "T1559.002",
+   "T1560.001",
+   "T1566.001"
+  ]
+ },
+ {
+  "id": "saltos-037",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group Mustard Tempest?",
+  "oro": [
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1022",
+   "M1031",
+   "M1037",
+   "M1038",
+   "M1045",
+   "M1047",
+   "M1048",
+   "M1050",
+   "M1051",
+   "M1054",
+   "M1056"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": false,
+  "ancla": "G1020",
+  "evidencia": [
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1022",
+   "M1031",
+   "M1037",
+   "M1038",
+   "M1045",
+   "M1047",
+   "M1048",
+   "M1050",
+   "M1051",
+   "M1054",
+   "M1056",
+   "T1036.005",
+   "T1082",
+   "T1105",
+   "T1189",
+   "T1204.001",
+   "T1566.002",
+   "T1583.004",
+   "T1583.008",
+   "T1584.001",
+   "T1608.001",
+   "T1608.004",
+   "T1608.006"
+  ]
+ },
+ {
+  "id": "saltos-038",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group DarkVishnya?",
+  "oro": [
+   "M1018",
+   "M1026",
+   "M1027",
+   "M1028",
+   "M1030",
+   "M1031",
+   "M1032",
+   "M1034",
+   "M1035",
+   "M1036",
+   "M1037",
+   "M1038",
+   "M1040",
+   "M1041",
+   "M1042",
+   "M1045",
+   "M1047",
+   "M1049",
+   "M1056"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": false,
+  "ancla": "G0105",
+  "evidencia": [
+   "M1018",
+   "M1026",
+   "M1027",
+   "M1028",
+   "M1030",
+   "M1031",
+   "M1032",
+   "M1034",
+   "M1035",
+   "M1036",
+   "M1037",
+   "M1038",
+   "M1040",
+   "M1041",
+   "M1042",
+   "M1045",
+   "M1047",
+   "M1049",
+   "M1056",
+   "T1040",
+   "T1046",
+   "T1059.001",
+   "T1110",
+   "T1135",
+   "T1200",
+   "T1219",
+   "T1543.003",
+   "T1571",
+   "T1588.002"
+  ]
+ },
+ {
+  "id": "saltos-039",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group AppleJeus?",
+  "oro": [
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1031",
+   "M1047",
+   "M1049",
+   "M1054"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": false,
+  "ancla": "G1049",
+  "evidencia": [
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1031",
+   "M1047",
+   "M1049",
+   "M1054",
+   "T1566",
+   "T1657"
+  ]
+ },
+ {
+  "id": "saltos-040",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group Shell Crew?",
+  "oro": [
+   "M1018",
+   "M1026",
+   "M1027",
+   "M1028",
+   "M1033",
+   "M1035",
+   "M1037",
+   "M1038",
+   "M1040",
+   "M1042",
+   "M1045",
+   "M1049",
+   "M1050"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": true,
+  "ancla": "G0009",
+  "evidencia": [
+   "M1018",
+   "M1026",
+   "M1027",
+   "M1028",
+   "M1033",
+   "M1035",
+   "M1037",
+   "M1038",
+   "M1040",
+   "M1042",
+   "M1045",
+   "M1049",
+   "M1050",
+   "T1018",
+   "T1021.002",
+   "T1027.005",
+   "T1047",
+   "T1057",
+   "T1059.001",
+   "T1218.010",
+   "T1505.003",
+   "T1546.008",
+   "T1564.003"
+  ]
+ },
+ {
+  "id": "saltos-041",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group Windigo?",
+  "oro": [
+   "M1017",
+   "M1020",
+   "M1021",
+   "M1026",
+   "M1031",
+   "M1033",
+   "M1037",
+   "M1038",
+   "M1040",
+   "M1042",
+   "M1045",
+   "M1047",
+   "M1048",
+   "M1049",
+   "M1050",
+   "M1051",
+   "M1057"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": false,
+  "ancla": "G0124",
+  "evidencia": [
+   "M1017",
+   "M1020",
+   "M1021",
+   "M1026",
+   "M1031",
+   "M1033",
+   "M1037",
+   "M1038",
+   "M1040",
+   "M1042",
+   "M1045",
+   "M1047",
+   "M1048",
+   "M1049",
+   "M1050",
+   "M1051",
+   "M1057",
+   "T1005",
+   "T1059",
+   "T1082",
+   "T1083",
+   "T1090",
+   "T1189",
+   "T1518"
+  ]
+ },
+ {
+  "id": "saltos-042",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group Orangeworm?",
+  "oro": [
+   "M1026",
+   "M1027",
+   "M1031",
+   "M1035",
+   "M1037"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": false,
+  "ancla": "G0071",
+  "evidencia": [
+   "M1026",
+   "M1027",
+   "M1031",
+   "M1035",
+   "M1037",
+   "T1021.002",
+   "T1071.001"
+  ]
+ },
+ {
+  "id": "saltos-043",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group Cleaver?",
+  "oro": [
+   "M1017",
+   "M1025",
+   "M1026",
+   "M1027",
+   "M1028",
+   "M1031",
+   "M1035",
+   "M1037",
+   "M1040",
+   "M1041",
+   "M1042",
+   "M1043",
+   "M1056"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": false,
+  "ancla": "G0003",
+  "evidencia": [
+   "M1017",
+   "M1025",
+   "M1026",
+   "M1027",
+   "M1028",
+   "M1031",
+   "M1035",
+   "M1037",
+   "M1040",
+   "M1041",
+   "M1042",
+   "M1043",
+   "M1056",
+   "T1003.001",
+   "T1557.002",
+   "T1585.001",
+   "T1587.001",
+   "T1588.002"
+  ]
+ },
+ {
+  "id": "saltos-044",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group TA459?",
+  "oro": [
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1026",
+   "M1031",
+   "M1038",
+   "M1040",
+   "M1042",
+   "M1045",
+   "M1047",
+   "M1048",
+   "M1049",
+   "M1050",
+   "M1051",
+   "M1054"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": false,
+  "ancla": "G0062",
+  "evidencia": [
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1026",
+   "M1031",
+   "M1038",
+   "M1040",
+   "M1042",
+   "M1045",
+   "M1047",
+   "M1048",
+   "M1049",
+   "M1050",
+   "M1051",
+   "M1054",
+   "T1059.001",
+   "T1059.005",
+   "T1203",
+   "T1204.002",
+   "T1566.001"
+  ]
+ },
+ {
+  "id": "saltos-045",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group admin@338?",
+  "oro": [
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1022",
+   "M1028",
+   "M1031",
+   "M1038",
+   "M1040",
+   "M1045",
+   "M1047",
+   "M1048",
+   "M1049",
+   "M1050",
+   "M1051",
+   "M1054"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": false,
+  "ancla": "G0018",
+  "evidencia": [
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1022",
+   "M1028",
+   "M1031",
+   "M1038",
+   "M1040",
+   "M1045",
+   "M1047",
+   "M1048",
+   "M1049",
+   "M1050",
+   "M1051",
+   "M1054",
+   "T1007",
+   "T1016",
+   "T1036.005",
+   "T1049",
+   "T1059.003",
+   "T1069.001",
+   "T1082",
+   "T1083",
+   "T1087.001",
+   "T1203",
+   "T1204.002",
+   "T1566.001"
+  ]
+ },
+ {
+  "id": "saltos-046",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group PittyTiger?",
+  "oro": [
+   "M1013",
+   "M1015",
+   "M1017",
+   "M1018",
+   "M1026",
+   "M1027",
+   "M1032",
+   "M1036",
+   "M1056"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": false,
+  "ancla": "G0011",
+  "evidencia": [
+   "M1013",
+   "M1015",
+   "M1017",
+   "M1018",
+   "M1026",
+   "M1027",
+   "M1032",
+   "M1036",
+   "M1056",
+   "T1078",
+   "T1588.002"
+  ]
+ },
+ {
+  "id": "saltos-047",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group Ajax Security Team?",
+  "oro": [
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1027",
+   "M1031",
+   "M1037",
+   "M1038",
+   "M1040",
+   "M1047",
+   "M1049",
+   "M1051",
+   "M1054"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": false,
+  "ancla": "G0130",
+  "evidencia": [
+   "M1017",
+   "M1018",
+   "M1021",
+   "M1027",
+   "M1031",
+   "M1037",
+   "M1038",
+   "M1040",
+   "M1047",
+   "M1049",
+   "M1051",
+   "M1054",
+   "T1056.001",
+   "T1105",
+   "T1204.002",
+   "T1555.003",
+   "T1566.001",
+   "T1566.003"
+  ]
+ },
+ {
+  "id": "saltos-048",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group Metador?",
+  "oro": [
+   "M1018",
+   "M1026",
+   "M1030",
+   "M1031",
+   "M1037",
+   "M1038",
+   "M1040",
+   "M1047",
+   "M1049",
+   "M1056"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": false,
+  "ancla": "G1013",
+  "evidencia": [
+   "M1018",
+   "M1026",
+   "M1030",
+   "M1031",
+   "M1037",
+   "M1038",
+   "M1040",
+   "M1047",
+   "M1049",
+   "M1056",
+   "T1027.013",
+   "T1059.003",
+   "T1070.004",
+   "T1071.001",
+   "T1095",
+   "T1105",
+   "T1546.003",
+   "T1588.001",
+   "T1588.002"
+  ]
+ },
+ {
+  "id": "saltos-049",
+  "tipo": "saltos",
+  "pregunta": "Which mitigations address the techniques used by the threat group Equation?",
+  "oro": [
+   "M1051",
+   "M1055"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones"
+  ],
+  "alias": false,
+  "ancla": "G0020",
+  "evidencia": [
+   "M1051",
+   "M1055",
+   "T1120",
+   "T1480.001",
+   "T1542.002",
+   "T1564.005"
+  ]
+ },
+ {
+  "id": "cadena-000",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2023-44487?",
+  "oro": [
+   "T1499"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2023-44487"
+ },
+ {
+  "id": "cadena-001",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2026-6973?",
+  "oro": [
+   "T1027",
+   "T1036.001",
+   "T1539",
+   "T1553.002",
+   "T1574.006",
+   "T1574.007"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2026-6973"
+ },
+ {
+  "id": "cadena-002",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2016-7262?",
+  "oro": [
+   "T1027",
+   "T1036.001",
+   "T1539",
+   "T1553.002",
+   "T1574.006",
+   "T1574.007"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2016-7262"
+ },
+ {
+  "id": "cadena-003",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2023-25717?",
+  "oro": [
+   "T1027.006",
+   "T1027.009",
+   "T1564.009"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2023-25717"
+ },
+ {
+  "id": "cadena-004",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2026-41091?",
+  "oro": [
+   "T1027.006",
+   "T1027.009",
+   "T1547.009",
+   "T1564.009",
+   "T1574.005",
+   "T1574.010"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2026-41091"
+ },
+ {
+  "id": "cadena-005",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2017-12615?",
+  "oro": [
+   "T1574.010"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2017-12615"
+ },
+ {
+  "id": "cadena-006",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2014-3153?",
+  "oro": [
+   "T1548"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2014-3153"
+ },
+ {
+  "id": "cadena-007",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2026-87886?",
+  "oro": [
+   "T1083",
+   "T1574.010"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2026-87886"
+ },
+ {
+  "id": "cadena-008",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2013-3906?",
+  "oro": [
+   "T1027.006",
+   "T1027.009",
+   "T1564.009"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2013-3906"
+ },
+ {
+  "id": "cadena-009",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2025-32463?",
+  "oro": [
+   "T1055",
+   "T1176",
+   "T1195.001",
+   "T1505.004",
+   "T1505.005",
+   "T1574.006",
+   "T1574.013",
+   "T1620"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2025-32463"
+ },
+ {
+  "id": "cadena-010",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2021-32648?",
+  "oro": [
+   "T1040",
+   "T1134",
+   "T1185",
+   "T1505.003",
+   "T1548",
+   "T1550.001",
+   "T1557",
+   "T1563"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2021-32648"
+ },
+ {
+  "id": "cadena-011",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2021-1675?",
+  "oro": [
+   "T1005",
+   "T1012",
+   "T1083",
+   "T1134.001",
+   "T1550.004",
+   "T1552.002",
+   "T1565.002",
+   "T1574.005",
+   "T1574.006",
+   "T1574.007",
+   "T1574.010"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2021-1675"
+ },
+ {
+  "id": "cadena-012",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2015-7450?",
+  "oro": [
+   "T1027.006",
+   "T1027.009",
+   "T1564.009"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2015-7450"
+ },
+ {
+  "id": "cadena-013",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2021-25489?",
+  "oro": [
+   "T1027",
+   "T1036.001",
+   "T1539",
+   "T1553.002",
+   "T1574.006",
+   "T1574.007"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2021-25489"
+ },
+ {
+  "id": "cadena-014",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2025-34026?",
+  "oro": [
+   "T1083",
+   "T1211",
+   "T1542.002",
+   "T1556"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2025-34026"
+ },
+ {
+  "id": "cadena-015",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2024-1709?",
+  "oro": [
+   "T1083",
+   "T1211",
+   "T1542.002",
+   "T1556"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2024-1709"
+ },
+ {
+  "id": "cadena-016",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2020-3433?",
+  "oro": [
+   "T1574.001",
+   "T1574.004",
+   "T1574.007",
+   "T1574.008",
+   "T1574.009"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2020-3433"
+ },
+ {
+  "id": "cadena-017",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2024-38014?",
+  "oro": [
+   "T1548"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2024-38014"
+ },
+ {
+  "id": "cadena-018",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2023-22527?",
+  "oro": [
+   "T1027",
+   "T1574.006",
+   "T1574.007"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2023-22527"
+ },
+ {
+  "id": "cadena-019",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2019-1385?",
+  "oro": [
+   "T1027.006",
+   "T1027.009",
+   "T1547.009",
+   "T1564.009",
+   "T1574.005",
+   "T1574.010"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2019-1385"
+ },
+ {
+  "id": "cadena-020",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2018-8120?",
+  "oro": [
+   "T1498.001",
+   "T1499",
+   "T1499.001",
+   "T1499.003"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2018-8120"
+ },
+ {
+  "id": "cadena-021",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2017-1000486?",
+  "oro": [
+   "T1110"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2017-1000486"
+ },
+ {
+  "id": "cadena-022",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2017-11317?",
+  "oro": [
+   "T1110"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2017-11317"
+ },
+ {
+  "id": "cadena-023",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2024-38213?",
+  "oro": [
+   "T1040",
+   "T1083",
+   "T1565.002",
+   "T1574.005",
+   "T1574.010",
+   "T1611"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2024-38213"
+ },
+ {
+  "id": "cadena-024",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2020-8657?",
+  "oro": [
+   "T1078.001",
+   "T1552.001"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2020-8657"
+ },
+ {
+  "id": "cadena-025",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2020-8468?",
+  "oro": [
+   "T1027",
+   "T1574.006",
+   "T1574.007"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2020-8468"
+ },
+ {
+  "id": "cadena-026",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2024-21412?",
+  "oro": [
+   "T1040",
+   "T1083",
+   "T1565.002",
+   "T1574.005",
+   "T1574.010",
+   "T1611"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2024-21412"
+ },
+ {
+  "id": "cadena-027",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2022-30333?",
+  "oro": [
+   "T1027.006",
+   "T1027.009",
+   "T1547.009",
+   "T1564.009",
+   "T1574.005",
+   "T1574.010"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2022-30333"
+ },
+ {
+  "id": "cadena-028",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2009-3129?",
+  "oro": [
+   "T1027.006",
+   "T1027.009",
+   "T1564.009"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2009-3129"
+ },
+ {
+  "id": "cadena-029",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2026-3502?",
+  "oro": [
+   "T1072",
+   "T1185",
+   "T1195.001",
+   "T1195.002"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2026-3502"
+ },
+ {
+  "id": "cadena-030",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2026-133469?",
+  "oro": [
+   "T1040",
+   "T1134",
+   "T1185",
+   "T1505.003",
+   "T1548",
+   "T1550.001",
+   "T1557",
+   "T1563"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2026-133469"
+ },
+ {
+  "id": "cadena-031",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2026-76466?",
+  "oro": [
+   "T1078.001",
+   "T1552.001"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2026-76466"
+ },
+ {
+  "id": "cadena-032",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2020-25213?",
+  "oro": [
+   "T1574.010"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2020-25213"
+ },
+ {
+  "id": "cadena-033",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2024-43451?",
+  "oro": [
+   "T1027",
+   "T1574.006",
+   "T1574.007"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2024-43451"
+ },
+ {
+  "id": "cadena-034",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2025-24054?",
+  "oro": [
+   "T1027",
+   "T1574.006",
+   "T1574.007"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2025-24054"
+ },
+ {
+  "id": "cadena-035",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2025-4427?",
+  "oro": [
+   "T1083",
+   "T1211",
+   "T1542.002",
+   "T1556"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2025-4427"
+ },
+ {
+  "id": "cadena-036",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2021-35395?",
+  "oro": [
+   "T1027",
+   "T1036.001",
+   "T1539",
+   "T1553.002",
+   "T1574.006",
+   "T1574.007"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2021-35395"
+ },
+ {
+  "id": "cadena-037",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2025-48384?",
+  "oro": [
+   "T1027.006",
+   "T1027.009",
+   "T1547.009",
+   "T1564.009",
+   "T1574.005",
+   "T1574.010"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2025-48384"
+ },
+ {
+  "id": "cadena-038",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2021-30713?",
+  "oro": [
+   "T1211",
+   "T1542.002",
+   "T1556"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2021-30713"
+ },
+ {
+  "id": "cadena-039",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2025-54236?",
+  "oro": [
+   "T1027",
+   "T1036.001",
+   "T1539",
+   "T1553.002",
+   "T1574.006",
+   "T1574.007"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2025-54236"
+ },
+ {
+  "id": "cadena-040",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2020-29583?",
+  "oro": [
+   "T1021",
+   "T1021.002",
+   "T1078",
+   "T1110.004",
+   "T1114.002",
+   "T1133",
+   "T1543",
+   "T1550.002",
+   "T1550.003",
+   "T1552.004",
+   "T1558",
+   "T1558.003"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2020-29583"
+ },
+ {
+  "id": "cadena-041",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2026-105133?",
+  "oro": [
+   "T1040",
+   "T1134",
+   "T1185",
+   "T1505.003",
+   "T1548",
+   "T1550.001",
+   "T1557",
+   "T1563"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2026-105133"
+ },
+ {
+  "id": "cadena-042",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2026-34197?",
+  "oro": [
+   "T1027",
+   "T1027.006",
+   "T1027.009",
+   "T1036.001",
+   "T1539",
+   "T1553.002",
+   "T1564.009",
+   "T1574.006",
+   "T1574.007"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2026-34197"
+ },
+ {
+  "id": "cadena-043",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2021-1782?",
+  "oro": [
+   "T1499.004"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2021-1782"
+ },
+ {
+  "id": "cadena-044",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2025-30066?",
+  "oro": [
+   "T1001.002",
+   "T1027.003",
+   "T1027.004",
+   "T1027.009",
+   "T1195.001",
+   "T1195.002",
+   "T1218.001",
+   "T1221"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2025-30066"
+ },
+ {
+  "id": "cadena-045",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2020-12812?",
+  "oro": [
+   "T1040",
+   "T1134",
+   "T1185",
+   "T1505.003",
+   "T1548",
+   "T1550.001",
+   "T1557",
+   "T1563"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2020-12812"
+ },
+ {
+  "id": "cadena-046",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2013-1347?",
+  "oro": [
+   "T1027.006",
+   "T1027.009",
+   "T1564.009"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2013-1347"
+ },
+ {
+  "id": "cadena-047",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2020-5849?",
+  "oro": [
+   "T1027",
+   "T1040",
+   "T1134",
+   "T1185",
+   "T1505.003",
+   "T1548",
+   "T1550.001",
+   "T1557",
+   "T1563"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2020-5849"
+ },
+ {
+  "id": "cadena-048",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2021-42287?",
+  "oro": [
+   "T1548"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2021-42287"
+ },
+ {
+  "id": "cadena-049",
+  "tipo": "cadena",
+  "pregunta": "Which ATT&CK techniques are related to the weaknesses behind CVE-2021-22893?",
+  "oro": [
+   "T1040",
+   "T1134",
+   "T1185",
+   "T1505.003",
+   "T1548",
+   "T1550.001",
+   "T1557",
+   "T1563"
+  ],
+  "plan": [
+   "cadena_cve"
+  ],
+  "alias": false,
+  "ancla": "CVE-2021-22893"
+ },
+ {
+  "id": "conteo-000",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Hidden Files and Directories?",
+  "oro": [
+   "G0007",
+   "G0032",
+   "G0046",
+   "G0050",
+   "G0081",
+   "G0106",
+   "G0125",
+   "G0129",
+   "G0134",
+   "G1014",
+   "G1016",
+   "G1039",
+   "G1056"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1564.001",
+  "respuesta": 13
+ },
+ {
+  "id": "conteo-001",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Remote Email Collection?",
+  "oro": [
+   "G0004",
+   "G0006",
+   "G0007",
+   "G0016",
+   "G0035",
+   "G0059",
+   "G0077",
+   "G0085",
+   "G0094",
+   "G0114",
+   "G0125",
+   "G1033",
+   "G1055"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1114.002",
+  "respuesta": 13
+ },
+ {
+  "id": "conteo-002",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Account Manipulation?",
+  "oro": [
+   "G0032",
+   "G0125",
+   "G1015",
+   "G1055",
+   "G1056",
+   "G1059"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1098",
+  "respuesta": 6
+ },
+ {
+  "id": "conteo-003",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Group Policy Modification?",
+  "oro": [
+   "G0096",
+   "G0119",
+   "G1021",
+   "G1053",
+   "G1055"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1484.001",
+  "respuesta": 5
+ },
+ {
+  "id": "conteo-004",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Malware?",
+  "oro": [
+   "G0006",
+   "G0010",
+   "G0069",
+   "G0092",
+   "G0099",
+   "G0135",
+   "G0138",
+   "G0140",
+   "G0143",
+   "G1003",
+   "G1004",
+   "G1006",
+   "G1013",
+   "G1014",
+   "G1015",
+   "G1018",
+   "G1048",
+   "G1055"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1588.001",
+  "respuesta": 18
+ },
+ {
+  "id": "conteo-005",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Steal Web Session Cookie?",
+  "oro": [
+   "G0030",
+   "G0034",
+   "G0094",
+   "G0120",
+   "G1014",
+   "G1015",
+   "G1033",
+   "G1044"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1539",
+  "respuesta": 8
+ },
+ {
+  "id": "conteo-006",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Server?",
+  "oro": [
+   "G0010",
+   "G0023",
+   "G0032",
+   "G0034",
+   "G0035",
+   "G0065",
+   "G0119",
+   "G1006",
+   "G1017",
+   "G1034"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1584.004",
+  "respuesta": 10
+ },
+ {
+  "id": "conteo-007",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Systemd Service?",
+  "oro": [
+   "G0106",
+   "G0139",
+   "G1015",
+   "G1056"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1543.002",
+  "respuesta": 4
+ },
+ {
+  "id": "conteo-008",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Sharepoint?",
+  "oro": [
+   "G0004",
+   "G0007",
+   "G0114",
+   "G0125",
+   "G1004",
+   "G1024",
+   "G1055",
+   "G1059"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1213.002",
+  "respuesta": 8
+ },
+ {
+  "id": "conteo-009",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Spearphishing via Service?",
+  "oro": [
+   "G0016",
+   "G0032",
+   "G0037",
+   "G0049",
+   "G0059",
+   "G0070",
+   "G0082",
+   "G0112",
+   "G0130",
+   "G1011",
+   "G1012",
+   "G1022",
+   "G1036",
+   "G1046",
+   "G1052"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1566.003",
+  "respuesta": 15
+ },
+ {
+  "id": "conteo-010",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Linux and Mac Permissions?",
+  "oro": [
+   "G0050",
+   "G0082",
+   "G0106",
+   "G0139"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1222.002",
+  "respuesta": 4
+ },
+ {
+  "id": "conteo-011",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Compromise Software Dependencies and Development Tools?",
+  "oro": [
+   "G0082",
+   "G1056",
+   "G1057"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1195.001",
+  "respuesta": 3
+ },
+ {
+  "id": "conteo-012",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Email Forwarding Rule?",
+  "oro": [
+   "G0094",
+   "G0122",
+   "G1004",
+   "G1015",
+   "G1033"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1114.003",
+  "respuesta": 5
+ },
+ {
+  "id": "conteo-013",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique LSA Secrets?",
+  "oro": [
+   "G0004",
+   "G0016",
+   "G0027",
+   "G0035",
+   "G0045",
+   "G0049",
+   "G0064",
+   "G0069",
+   "G0077",
+   "G1003"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1003.004",
+  "respuesta": 10
+ },
+ {
+  "id": "conteo-014",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Domain Groups?",
+  "oro": [
+   "G0004",
+   "G0010",
+   "G0035",
+   "G0046",
+   "G0049",
+   "G0100",
+   "G0129",
+   "G1004",
+   "G1015",
+   "G1017",
+   "G1022",
+   "G1032",
+   "G1051"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1069.002",
+  "respuesta": 13
+ },
+ {
+  "id": "conteo-015",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Timestomp?",
+  "oro": [
+   "G0007",
+   "G0016",
+   "G0032",
+   "G0050",
+   "G0082",
+   "G0094",
+   "G0106",
+   "G0114",
+   "G0129",
+   "G1023",
+   "G1048"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1070.006",
+  "respuesta": 11
+ },
+ {
+  "id": "conteo-016",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Query Registry?",
+  "oro": [
+   "G0010",
+   "G0027",
+   "G0030",
+   "G0032",
+   "G0035",
+   "G0038",
+   "G0047",
+   "G0049",
+   "G0050",
+   "G0082",
+   "G0087",
+   "G0094",
+   "G0096",
+   "G0114",
+   "G0117",
+   "G0119",
+   "G0128",
+   "G1017",
+   "G1034",
+   "G1043"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1012",
+  "respuesta": 20
+ },
+ {
+  "id": "conteo-017",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Data Transfer Size Limits?",
+  "oro": [
+   "G0007",
+   "G0027",
+   "G0096",
+   "G1014",
+   "G1040"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1030",
+  "respuesta": 5
+ },
+ {
+  "id": "conteo-018",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Steal Application Access Token?",
+  "oro": [
+   "G0007",
+   "G0016",
+   "G1056",
+   "G1057"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1528",
+  "respuesta": 4
+ },
+ {
+  "id": "conteo-019",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Email Addresses?",
+  "oro": [
+   "G0032",
+   "G0034",
+   "G0050",
+   "G0059",
+   "G0094",
+   "G0122",
+   "G0125",
+   "G0127",
+   "G1001",
+   "G1004",
+   "G1011",
+   "G1017",
+   "G1031",
+   "G1036"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1589.002",
+  "respuesta": 14
+ },
+ {
+  "id": "conteo-020",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Clear Linux or Mac System Logs?",
+  "oro": [
+   "G0106",
+   "G0139",
+   "G1041",
+   "G1045"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1685.006",
+  "respuesta": 4
+ },
+ {
+  "id": "conteo-021",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Exfiltration to Cloud Storage?",
+  "oro": [
+   "G0010",
+   "G0027",
+   "G0046",
+   "G0065",
+   "G0069",
+   "G0094",
+   "G0102",
+   "G0114",
+   "G0119",
+   "G0125",
+   "G0128",
+   "G0129",
+   "G0142",
+   "G1001",
+   "G1003",
+   "G1005",
+   "G1006",
+   "G1014",
+   "G1015",
+   "G1021",
+   "G1022",
+   "G1024",
+   "G1051",
+   "G1052",
+   "G1053"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1567.002",
+  "respuesta": 25
+ },
+ {
+  "id": "conteo-022",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Network Service Discovery?",
+  "oro": [
+   "G0019",
+   "G0027",
+   "G0030",
+   "G0032",
+   "G0037",
+   "G0039",
+   "G0045",
+   "G0049",
+   "G0050",
+   "G0059",
+   "G0077",
+   "G0080",
+   "G0081",
+   "G0087",
+   "G0096",
+   "G0098",
+   "G0105",
+   "G0106",
+   "G0114",
+   "G0117",
+   "G0129",
+   "G0135",
+   "G0139",
+   "G1003",
+   "G1016",
+   "G1017",
+   "G1030",
+   "G1032",
+   "G1039",
+   "G1043",
+   "G1045",
+   "G1051",
+   "G1059"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1046",
+  "respuesta": 33
+ },
+ {
+  "id": "conteo-023",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Private Keys?",
+  "oro": [
+   "G0082",
+   "G0094",
+   "G0106",
+   "G0139",
+   "G1015",
+   "G1017",
+   "G1053",
+   "G1056"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1552.004",
+  "respuesta": 8
+ },
+ {
+  "id": "conteo-024",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Security Account Manager?",
+  "oro": [
+   "G0004",
+   "G0016",
+   "G0027",
+   "G0035",
+   "G0045",
+   "G0093",
+   "G0096",
+   "G0102",
+   "G1003",
+   "G1016",
+   "G1023",
+   "G1030",
+   "G1034",
+   "G1054"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1003.002",
+  "respuesta": 14
+ },
+ {
+  "id": "conteo-025",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Social Media?",
+  "oro": [
+   "G0094",
+   "G1011",
+   "G1052"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1593.001",
+  "respuesta": 3
+ },
+ {
+  "id": "conteo-026",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Archive via Custom Method?",
+  "oro": [
+   "G0030",
+   "G0032",
+   "G0037",
+   "G0052",
+   "G0094",
+   "G0129",
+   "G1048"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1560.003",
+  "respuesta": 7
+ },
+ {
+  "id": "conteo-027",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Exfiltration Over C2 Channel?",
+  "oro": [
+   "G0004",
+   "G0022",
+   "G0032",
+   "G0034",
+   "G0038",
+   "G0047",
+   "G0050",
+   "G0065",
+   "G0069",
+   "G0082",
+   "G0087",
+   "G0090",
+   "G0093",
+   "G0094",
+   "G0102",
+   "G0114",
+   "G0126",
+   "G0128",
+   "G0129",
+   "G0142",
+   "G1012",
+   "G1014",
+   "G1015",
+   "G1030",
+   "G1035",
+   "G1043",
+   "G1052",
+   "G1055"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1041",
+  "respuesta": 28
+ },
+ {
+  "id": "conteo-028",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Dynamic Resolution?",
+  "oro": [
+   "G0016",
+   "G0047",
+   "G0094",
+   "G0099",
+   "G0134",
+   "G1002",
+   "G1018",
+   "G1042"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1568",
+  "respuesta": 8
+ },
+ {
+  "id": "conteo-029",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Remote Services?",
+  "oro": [
+   "G0102",
+   "G0143",
+   "G1003"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1021",
+  "respuesta": 3
+ },
+ {
+  "id": "conteo-030",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Binary Padding?",
+  "oro": [
+   "G0002",
+   "G0016",
+   "G0040",
+   "G0060",
+   "G0065",
+   "G0094",
+   "G0126",
+   "G1024"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1027.001",
+  "respuesta": 8
+ },
+ {
+  "id": "conteo-031",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Service Stop?",
+  "oro": [
+   "G0032",
+   "G0034",
+   "G0094",
+   "G0102",
+   "G0119",
+   "G1004",
+   "G1051"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1489",
+  "respuesta": 7
+ },
+ {
+  "id": "conteo-032",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique System Service Discovery?",
+  "oro": [
+   "G0004",
+   "G0006",
+   "G0010",
+   "G0018",
+   "G0033",
+   "G0049",
+   "G0060",
+   "G0094",
+   "G0114",
+   "G0119",
+   "G0139",
+   "G0143",
+   "G1006",
+   "G1017",
+   "G1054",
+   "G1059"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1007",
+  "respuesta": 16
+ },
+ {
+  "id": "conteo-033",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Multi-hop Proxy?",
+  "oro": [
+   "G0007",
+   "G0016",
+   "G0030",
+   "G0047",
+   "G0065",
+   "G0085",
+   "G0100",
+   "G0128",
+   "G1003",
+   "G1017",
+   "G1045",
+   "G1051",
+   "G1057"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1090.003",
+  "respuesta": 13
+ },
+ {
+  "id": "conteo-034",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Boot or Logon Initialization Scripts?",
+  "oro": [
+   "G0016",
+   "G0096",
+   "G0106",
+   "G1048"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1037",
+  "respuesta": 4
+ },
+ {
+  "id": "conteo-035",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Account Discovery?",
+  "oro": [
+   "G0143",
+   "G1015",
+   "G1016"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1087",
+  "respuesta": 3
+ },
+ {
+  "id": "conteo-036",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Password Policy Discovery?",
+  "oro": [
+   "G0010",
+   "G0049",
+   "G0114"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1201",
+  "respuesta": 3
+ },
+ {
+  "id": "conteo-037",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Email Accounts?",
+  "oro": [
+   "G0007",
+   "G0016",
+   "G0049",
+   "G0059",
+   "G0065",
+   "G0090",
+   "G0094",
+   "G0099",
+   "G0129",
+   "G0136",
+   "G1001",
+   "G1004",
+   "G1033",
+   "G1037"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1586.002",
+  "respuesta": 14
+ },
+ {
+  "id": "conteo-038",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Virtualization/Sandbox Evasion?",
+  "oro": [
+   "G0012",
+   "G1031",
+   "G1052"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1497",
+  "respuesta": 3
+ },
+ {
+  "id": "conteo-039",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Internal Defacement?",
+  "oro": [
+   "G0032",
+   "G0047",
+   "G1043",
+   "G1057"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1491.001",
+  "respuesta": 4
+ },
+ {
+  "id": "conteo-040",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Delay Execution?",
+  "oro": [
+   "G0082",
+   "G0094",
+   "G0129",
+   "G1059"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1678",
+  "respuesta": 4
+ },
+ {
+  "id": "conteo-041",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Vulnerabilities?",
+  "oro": [
+   "G0034",
+   "G1017",
+   "G1053"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1588.006",
+  "respuesta": 3
+ },
+ {
+  "id": "conteo-042",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Windows Credential Manager?",
+  "oro": [
+   "G0010",
+   "G0038",
+   "G0049",
+   "G0102"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1555.004",
+  "respuesta": 4
+ },
+ {
+  "id": "conteo-043",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Botnet?",
+  "oro": [
+   "G0004",
+   "G0125",
+   "G1023"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1583.005",
+  "respuesta": 3
+ },
+ {
+  "id": "conteo-044",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Cloud Infrastructure Discovery?",
+  "oro": [
+   "G1015",
+   "G1053",
+   "G1057"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1580",
+  "respuesta": 3
+ },
+ {
+  "id": "conteo-045",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Gather Victim Network Information?",
+  "oro": [
+   "G0119",
+   "G0125",
+   "G1017"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1590",
+  "respuesta": 3
+ },
+ {
+  "id": "conteo-046",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique System Owner/User Discovery?",
+  "oro": [
+   "G0004",
+   "G0022",
+   "G0027",
+   "G0032",
+   "G0034",
+   "G0035",
+   "G0038",
+   "G0040",
+   "G0046",
+   "G0047",
+   "G0049",
+   "G0050",
+   "G0051",
+   "G0059",
+   "G0061",
+   "G0067",
+   "G0069",
+   "G0073",
+   "G0081",
+   "G0082",
+   "G0087",
+   "G0093",
+   "G0094",
+   "G0096",
+   "G0102",
+   "G0112",
+   "G0114",
+   "G0121",
+   "G0125",
+   "G0128",
+   "G0143",
+   "G1001",
+   "G1006",
+   "G1014",
+   "G1017",
+   "G1035",
+   "G1036",
+   "G1046",
+   "G1051",
+   "G1054"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1033",
+  "respuesta": 40
+ },
+ {
+  "id": "conteo-047",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Trusted Relationship?",
+  "oro": [
+   "G0007",
+   "G0016",
+   "G0027",
+   "G0034",
+   "G0045",
+   "G0115",
+   "G0125",
+   "G1004",
+   "G1005",
+   "G1039",
+   "G1041",
+   "G1045",
+   "G1055",
+   "G1059"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1199",
+  "respuesta": 14
+ },
+ {
+  "id": "conteo-048",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Local Storage Discovery?",
+  "oro": [
+   "G0032",
+   "G0040",
+   "G0081",
+   "G0094",
+   "G0114",
+   "G0126",
+   "G0139",
+   "G0142",
+   "G1017",
+   "G1022"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1680",
+  "respuesta": 10
+ },
+ {
+  "id": "conteo-049",
+  "tipo": "conteo",
+  "pregunta": "How many threat groups use the technique Ignore Process Interrupts?",
+  "oro": [
+   "G0082",
+   "G0094",
+   "G1041",
+   "G1048"
+  ],
+  "plan": [
+   "resolver",
+   "usuarios:grupo",
+   "contar"
+  ],
+  "alias": false,
+  "ancla": "T1564.011",
+  "respuesta": 4
+ },
+ {
+  "id": "ausencia-000",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group Aoqin Dragon have no mitigation?",
+  "oro": [
+   "T1083"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": false,
+  "ancla": "G1007",
+  "n_tecnicas": 9,
+  "evidencia": [
+   "T1027.002",
+   "T1036",
+   "T1083",
+   "T1091",
+   "T1203",
+   "T1204.002",
+   "T1570",
+   "T1587.001",
+   "T1588.002"
+  ]
+ },
+ {
+  "id": "ausencia-001",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group Group5 have no mitigation?",
+  "oro": [
+   "T1056.001",
+   "T1070.004",
+   "T1113"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": false,
+  "ancla": "G0043",
+  "n_tecnicas": 4,
+  "evidencia": [
+   "T1027.013",
+   "T1056.001",
+   "T1070.004",
+   "T1113"
+  ]
+ },
+ {
+  "id": "ausencia-002",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group Saint Bear have no mitigation?",
+  "oro": [
+   "T1497",
+   "T1553.002"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": false,
+  "ancla": "G1031",
+  "n_tecnicas": 18,
+  "evidencia": [
+   "T1027.002",
+   "T1027.013",
+   "T1059",
+   "T1059.001",
+   "T1059.003",
+   "T1059.007",
+   "T1112",
+   "T1203",
+   "T1204.001",
+   "T1204.002",
+   "T1497",
+   "T1553.002",
+   "T1566.001",
+   "T1583.006",
+   "T1589.002",
+   "T1608.001",
+   "T1684.001",
+   "T1685"
+  ]
+ },
+ {
+  "id": "ausencia-003",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group APT18 have no mitigation?",
+  "oro": [
+   "T1070.004",
+   "T1082",
+   "T1083",
+   "T1547.001"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": false,
+  "ancla": "G0026",
+  "n_tecnicas": 12,
+  "evidencia": [
+   "T1027.013",
+   "T1053.002",
+   "T1059.003",
+   "T1070.004",
+   "T1071.001",
+   "T1071.004",
+   "T1078",
+   "T1082",
+   "T1083",
+   "T1105",
+   "T1133",
+   "T1547.001"
+  ]
+ },
+ {
+  "id": "ausencia-004",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group FIN10 have no mitigation?",
+  "oro": [
+   "T1033",
+   "T1070.004",
+   "T1547.001"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": false,
+  "ancla": "G0051",
+  "n_tecnicas": 11,
+  "evidencia": [
+   "T1021.001",
+   "T1033",
+   "T1053.005",
+   "T1059.001",
+   "T1059.003",
+   "T1070.004",
+   "T1078",
+   "T1078.003",
+   "T1547.001",
+   "T1570",
+   "T1588.002"
+  ]
+ },
+ {
+  "id": "ausencia-005",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group ToddyCat have no mitigation?",
+  "oro": [
+   "T1018",
+   "T1049",
+   "T1057",
+   "T1069.002",
+   "T1074.002",
+   "T1083",
+   "T1518.001",
+   "T1680"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": false,
+  "ancla": "G1022",
+  "n_tecnicas": 25,
+  "evidencia": [
+   "T1005",
+   "T1018",
+   "T1021.002",
+   "T1036.005",
+   "T1047",
+   "T1049",
+   "T1053.005",
+   "T1057",
+   "T1059.001",
+   "T1059.003",
+   "T1069.002",
+   "T1074.002",
+   "T1078.002",
+   "T1083",
+   "T1087.002",
+   "T1095",
+   "T1106",
+   "T1190",
+   "T1518.001",
+   "T1560.001",
+   "T1564.003",
+   "T1566.003",
+   "T1567.002",
+   "T1680",
+   "T1686"
+  ]
+ },
+ {
+  "id": "ausencia-006",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group Agrius have no mitigation?",
+  "oro": [
+   "T1018",
+   "T1074.001",
+   "T1140"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": false,
+  "ancla": "G1030",
+  "n_tecnicas": 22,
+  "evidencia": [
+   "T1003.001",
+   "T1003.002",
+   "T1005",
+   "T1018",
+   "T1021.001",
+   "T1036",
+   "T1041",
+   "T1046",
+   "T1059.003",
+   "T1074.001",
+   "T1078.002",
+   "T1110",
+   "T1110.003",
+   "T1119",
+   "T1140",
+   "T1190",
+   "T1505.003",
+   "T1543.003",
+   "T1560.001",
+   "T1570",
+   "T1583",
+   "T1685"
+  ]
+ },
+ {
+  "id": "ausencia-007",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group RTM have no mitigation?",
+  "oro": [
+   "T1547.001"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": false,
+  "ancla": "G0048",
+  "n_tecnicas": 7,
+  "evidencia": [
+   "T1102.001",
+   "T1189",
+   "T1204.002",
+   "T1219.002",
+   "T1547.001",
+   "T1566.001",
+   "T1574.001"
+  ]
+ },
+ {
+  "id": "ausencia-008",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group TA551 have no mitigation?",
+  "oro": [
+   "T1027.003"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": false,
+  "ancla": "G0127",
+  "n_tecnicas": 14,
+  "evidencia": [
+   "T1027.003",
+   "T1027.010",
+   "T1036",
+   "T1059.003",
+   "T1071.001",
+   "T1105",
+   "T1132.001",
+   "T1204.002",
+   "T1218.005",
+   "T1218.010",
+   "T1218.011",
+   "T1566.001",
+   "T1568.002",
+   "T1589.002"
+  ]
+ },
+ {
+  "id": "ausencia-009",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group Evilnum have no mitigation?",
+  "oro": [
+   "T1070.004",
+   "T1497.001"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": false,
+  "ancla": "G0120",
+  "n_tecnicas": 11,
+  "evidencia": [
+   "T1059.007",
+   "T1070.004",
+   "T1105",
+   "T1204.001",
+   "T1219.002",
+   "T1497.001",
+   "T1539",
+   "T1548.002",
+   "T1555",
+   "T1566.002",
+   "T1574.001"
+  ]
+ },
+ {
+  "id": "ausencia-010",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group TA456 have no mitigation?",
+  "oro": [
+   "T1082",
+   "T1124"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": true,
+  "ancla": "G1012",
+  "n_tecnicas": 19,
+  "evidencia": [
+   "T1005",
+   "T1041",
+   "T1048.002",
+   "T1059.001",
+   "T1082",
+   "T1124",
+   "T1189",
+   "T1204.002",
+   "T1505.003",
+   "T1566.001",
+   "T1566.003",
+   "T1583.001",
+   "T1583.003",
+   "T1583.004",
+   "T1584.006",
+   "T1585.001",
+   "T1585.002",
+   "T1598.003",
+   "T1608.004"
+  ]
+ },
+ {
+  "id": "ausencia-011",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group FIN5 have no mitigation?",
+  "oro": [
+   "T1018",
+   "T1070.004",
+   "T1074.001"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": false,
+  "ancla": "G0053",
+  "n_tecnicas": 11,
+  "evidencia": [
+   "T1018",
+   "T1059",
+   "T1070.004",
+   "T1074.001",
+   "T1078",
+   "T1090.002",
+   "T1110",
+   "T1119",
+   "T1133",
+   "T1588.002",
+   "T1685.005"
+  ]
+ },
+ {
+  "id": "ausencia-012",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group Malteiro have no mitigation?",
+  "oro": [
+   "T1082",
+   "T1140",
+   "T1518.001",
+   "T1614.001"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": false,
+  "ancla": "G1026",
+  "n_tecnicas": 12,
+  "evidencia": [
+   "T1027.013",
+   "T1055.001",
+   "T1059.005",
+   "T1082",
+   "T1140",
+   "T1204.002",
+   "T1518.001",
+   "T1555",
+   "T1555.003",
+   "T1566.001",
+   "T1614.001",
+   "T1657"
+  ]
+ },
+ {
+  "id": "ausencia-013",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group BlackTech have no mitigation?",
+  "oro": [
+   "T1036.002"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": false,
+  "ancla": "G0098",
+  "n_tecnicas": 14,
+  "evidencia": [
+   "T1021.004",
+   "T1036.002",
+   "T1046",
+   "T1106",
+   "T1190",
+   "T1203",
+   "T1204.001",
+   "T1204.002",
+   "T1566.001",
+   "T1566.002",
+   "T1574.001",
+   "T1588.002",
+   "T1588.003",
+   "T1588.004"
+  ]
+ },
+ {
+  "id": "ausencia-014",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group Naikon have no mitigation?",
+  "oro": [
+   "T1016",
+   "T1018",
+   "T1036.004",
+   "T1518.001",
+   "T1547.001"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": false,
+  "ancla": "G0019",
+  "n_tecnicas": 14,
+  "evidencia": [
+   "T1016",
+   "T1018",
+   "T1036.004",
+   "T1036.005",
+   "T1046",
+   "T1047",
+   "T1053.005",
+   "T1078.002",
+   "T1137.006",
+   "T1204.002",
+   "T1518.001",
+   "T1547.001",
+   "T1566.001",
+   "T1574.001"
+  ]
+ },
+ {
+  "id": "ausencia-015",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group Storm-2697 have no mitigation?",
+  "oro": [
+   "T1018"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": true,
+  "ancla": "G1058",
+  "n_tecnicas": 17,
+  "evidencia": [
+   "T1018",
+   "T1027.002",
+   "T1036",
+   "T1036.001",
+   "T1036.005",
+   "T1068",
+   "T1078",
+   "T1190",
+   "T1219.002",
+   "T1486",
+   "T1583.001",
+   "T1585",
+   "T1585.001",
+   "T1588.002",
+   "T1657",
+   "T1683.001",
+   "T1683.002"
+  ]
+ },
+ {
+  "id": "ausencia-016",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group BackdoorDiplomacy have no mitigation?",
+  "oro": [
+   "T1036.004",
+   "T1049",
+   "T1074.001",
+   "T1120"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": false,
+  "ancla": "G0135",
+  "n_tecnicas": 15,
+  "evidencia": [
+   "T1027",
+   "T1036.004",
+   "T1036.005",
+   "T1046",
+   "T1049",
+   "T1055.001",
+   "T1074.001",
+   "T1095",
+   "T1105",
+   "T1120",
+   "T1190",
+   "T1505.003",
+   "T1574.001",
+   "T1588.001",
+   "T1588.002"
+  ]
+ },
+ {
+  "id": "ausencia-017",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group APT12 have no mitigation?",
+  "oro": [
+   "T1568.003"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": false,
+  "ancla": "G0005",
+  "n_tecnicas": 5,
+  "evidencia": [
+   "T1102.002",
+   "T1203",
+   "T1204.002",
+   "T1566.001",
+   "T1568.003"
+  ]
+ },
+ {
+  "id": "ausencia-018",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group The White Company have no mitigation?",
+  "oro": [
+   "T1070.004",
+   "T1124",
+   "T1518.001"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": false,
+  "ancla": "G0089",
+  "n_tecnicas": 7,
+  "evidencia": [
+   "T1027.002",
+   "T1070.004",
+   "T1124",
+   "T1203",
+   "T1204.002",
+   "T1518.001",
+   "T1566.001"
+  ]
+ },
+ {
+  "id": "ausencia-019",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group Confucius APT have no mitigation?",
+  "oro": [
+   "T1083",
+   "T1547.001",
+   "T1680"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": true,
+  "ancla": "G0142",
+  "n_tecnicas": 19,
+  "evidencia": [
+   "T1041",
+   "T1053.005",
+   "T1059.001",
+   "T1059.005",
+   "T1071.001",
+   "T1083",
+   "T1105",
+   "T1119",
+   "T1203",
+   "T1204.001",
+   "T1204.002",
+   "T1218.005",
+   "T1221",
+   "T1547.001",
+   "T1566.001",
+   "T1566.002",
+   "T1567.002",
+   "T1583.006",
+   "T1680"
+  ]
+ },
+ {
+  "id": "ausencia-020",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group MoustachedBouncer have no mitigation?",
+  "oro": [
+   "T1074.002",
+   "T1113"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": false,
+  "ancla": "G1019",
+  "n_tecnicas": 8,
+  "evidencia": [
+   "T1027.002",
+   "T1059.001",
+   "T1059.007",
+   "T1068",
+   "T1074.002",
+   "T1090",
+   "T1113",
+   "T1659"
+  ]
+ },
+ {
+  "id": "ausencia-021",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group Sowbug have no mitigation?",
+  "oro": [
+   "T1039",
+   "T1056.001",
+   "T1082",
+   "T1083"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": false,
+  "ancla": "G0054",
+  "n_tecnicas": 9,
+  "evidencia": [
+   "T1003",
+   "T1036.005",
+   "T1039",
+   "T1056.001",
+   "T1059.003",
+   "T1082",
+   "T1083",
+   "T1135",
+   "T1560.001"
+  ]
+ },
+ {
+  "id": "ausencia-022",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group Marigold Sandstorm have no mitigation?",
+  "oro": [
+   "T1016",
+   "T1082",
+   "T1553.002"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": true,
+  "ancla": "G1009",
+  "n_tecnicas": 12,
+  "evidencia": [
+   "T1016",
+   "T1021.002",
+   "T1027.013",
+   "T1082",
+   "T1087.001",
+   "T1105",
+   "T1190",
+   "T1505.003",
+   "T1553.002",
+   "T1587.001",
+   "T1588.002",
+   "T1686.003"
+  ]
+ },
+ {
+  "id": "ausencia-023",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group Tonto Team have no mitigation?",
+  "oro": [
+   "T1056.001",
+   "T1069.001"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": false,
+  "ancla": "G0131",
+  "n_tecnicas": 15,
+  "evidencia": [
+   "T1003",
+   "T1056.001",
+   "T1059.001",
+   "T1059.006",
+   "T1068",
+   "T1069.001",
+   "T1090.002",
+   "T1105",
+   "T1135",
+   "T1203",
+   "T1204.002",
+   "T1210",
+   "T1505.003",
+   "T1566.001",
+   "T1574.001"
+  ]
+ },
+ {
+  "id": "ausencia-024",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group StrongPity have no mitigation?",
+  "oro": [
+   "T1036.004",
+   "T1547.001",
+   "T1553.002"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": true,
+  "ancla": "G0056",
+  "n_tecnicas": 11,
+  "evidencia": [
+   "T1036.004",
+   "T1036.005",
+   "T1078.003",
+   "T1189",
+   "T1204.002",
+   "T1205.001",
+   "T1543.003",
+   "T1547.001",
+   "T1553.002",
+   "T1587.002",
+   "T1587.003"
+  ]
+ },
+ {
+  "id": "ausencia-025",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group Lotus Blossom have no mitigation?",
+  "oro": [
+   "T1012",
+   "T1016",
+   "T1016.001",
+   "T1018",
+   "T1049",
+   "T1074.001",
+   "T1083",
+   "T1560.003"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": false,
+  "ancla": "G0030",
+  "n_tecnicas": 21,
+  "evidencia": [
+   "T1012",
+   "T1016",
+   "T1016.001",
+   "T1018",
+   "T1046",
+   "T1047",
+   "T1049",
+   "T1074.001",
+   "T1083",
+   "T1087.001",
+   "T1087.002",
+   "T1090.001",
+   "T1090.003",
+   "T1112",
+   "T1134",
+   "T1482",
+   "T1539",
+   "T1543.003",
+   "T1560.001",
+   "T1560.003",
+   "T1588.002"
+  ]
+ },
+ {
+  "id": "ausencia-026",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group BITTER have no mitigation?",
+  "oro": [
+   "T1036.004"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": false,
+  "ancla": "G1002",
+  "n_tecnicas": 16,
+  "evidencia": [
+   "T1027.013",
+   "T1036.004",
+   "T1053.005",
+   "T1068",
+   "T1071.001",
+   "T1095",
+   "T1105",
+   "T1203",
+   "T1204.002",
+   "T1559.002",
+   "T1566.001",
+   "T1568",
+   "T1573",
+   "T1583.001",
+   "T1588.002",
+   "T1608.001"
+  ]
+ },
+ {
+  "id": "ausencia-027",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group Cinnamon Tempest have no mitigation?",
+  "oro": [
+   "T1140"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": false,
+  "ancla": "G1021",
+  "n_tecnicas": 19,
+  "evidencia": [
+   "T1021.002",
+   "T1047",
+   "T1059.001",
+   "T1059.003",
+   "T1059.006",
+   "T1078",
+   "T1078.002",
+   "T1080",
+   "T1090",
+   "T1105",
+   "T1140",
+   "T1190",
+   "T1484.001",
+   "T1543.003",
+   "T1567.002",
+   "T1572",
+   "T1574.001",
+   "T1588.002",
+   "T1657"
+  ]
+ },
+ {
+  "id": "ausencia-028",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group Dark Caracal have no mitigation?",
+  "oro": [
+   "T1083",
+   "T1113",
+   "T1547.001"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": false,
+  "ancla": "G0070",
+  "n_tecnicas": 12,
+  "evidencia": [
+   "T1005",
+   "T1027.002",
+   "T1027.013",
+   "T1059.003",
+   "T1071.001",
+   "T1083",
+   "T1113",
+   "T1189",
+   "T1204.002",
+   "T1218.001",
+   "T1547.001",
+   "T1566.003"
+  ]
+ },
+ {
+  "id": "ausencia-029",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group SideCopy have no mitigation?",
+  "oro": [
+   "T1016",
+   "T1082",
+   "T1518",
+   "T1518.001",
+   "T1614"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": false,
+  "ancla": "G1008",
+  "n_tecnicas": 16,
+  "evidencia": [
+   "T1016",
+   "T1036.005",
+   "T1059.005",
+   "T1082",
+   "T1105",
+   "T1106",
+   "T1204.002",
+   "T1218.005",
+   "T1518",
+   "T1518.001",
+   "T1566.001",
+   "T1574.001",
+   "T1584.001",
+   "T1598.002",
+   "T1608.001",
+   "T1614"
+  ]
+ },
+ {
+  "id": "ausencia-030",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group Anunak have no mitigation?",
+  "oro": [
+   "T1036.004"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": true,
+  "ancla": "G0008",
+  "n_tecnicas": 9,
+  "evidencia": [
+   "T1036.004",
+   "T1036.005",
+   "T1078",
+   "T1102.002",
+   "T1218.011",
+   "T1219",
+   "T1543.003",
+   "T1588.002",
+   "T1686"
+  ]
+ },
+ {
+  "id": "ausencia-031",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group Blue Mockingbird have no mitigation?",
+  "oro": [
+   "T1082",
+   "T1496.001"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": false,
+  "ancla": "G0108",
+  "n_tecnicas": 22,
+  "evidencia": [
+   "T1003.001",
+   "T1021.001",
+   "T1021.002",
+   "T1027.013",
+   "T1036.005",
+   "T1047",
+   "T1053.005",
+   "T1059.001",
+   "T1059.003",
+   "T1082",
+   "T1090",
+   "T1112",
+   "T1134",
+   "T1190",
+   "T1218.010",
+   "T1218.011",
+   "T1496.001",
+   "T1543.003",
+   "T1546.003",
+   "T1569.002",
+   "T1574.012",
+   "T1588.002"
+  ]
+ },
+ {
+  "id": "ausencia-032",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group GOLD SOUTHFIELD have no mitigation?",
+  "oro": [
+   "T1113"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": false,
+  "ancla": "G0115",
+  "n_tecnicas": 9,
+  "evidencia": [
+   "T1027.010",
+   "T1059.001",
+   "T1113",
+   "T1133",
+   "T1190",
+   "T1195.002",
+   "T1199",
+   "T1219",
+   "T1566"
+  ]
+ },
+ {
+  "id": "ausencia-033",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group Leafminer have no mitigation?",
+  "oro": [
+   "T1018",
+   "T1083"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": false,
+  "ancla": "G0077",
+  "n_tecnicas": 17,
+  "evidencia": [
+   "T1003.001",
+   "T1003.004",
+   "T1003.005",
+   "T1018",
+   "T1027.010",
+   "T1046",
+   "T1055.013",
+   "T1059.007",
+   "T1083",
+   "T1110.003",
+   "T1114.002",
+   "T1136.001",
+   "T1189",
+   "T1552.001",
+   "T1555",
+   "T1555.003",
+   "T1588.002"
+  ]
+ },
+ {
+  "id": "ausencia-034",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group Andariel have no mitigation?",
+  "oro": [
+   "T1027.003",
+   "T1049",
+   "T1057"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": false,
+  "ancla": "G0138",
+  "n_tecnicas": 12,
+  "evidencia": [
+   "T1005",
+   "T1027.003",
+   "T1049",
+   "T1057",
+   "T1105",
+   "T1189",
+   "T1203",
+   "T1204.002",
+   "T1566.001",
+   "T1588.001",
+   "T1590.005",
+   "T1592.002"
+  ]
+ },
+ {
+  "id": "ausencia-035",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group PLATINUM have no mitigation?",
+  "oro": [
+   "T1056.001",
+   "T1056.004"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": false,
+  "ancla": "G0068",
+  "n_tecnicas": 11,
+  "evidencia": [
+   "T1003.001",
+   "T1036",
+   "T1055",
+   "T1056.001",
+   "T1056.004",
+   "T1068",
+   "T1095",
+   "T1105",
+   "T1189",
+   "T1204.002",
+   "T1566.001"
+  ]
+ },
+ {
+  "id": "ausencia-036",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group Inception have no mitigation?",
+  "oro": [
+   "T1057",
+   "T1069.002",
+   "T1082",
+   "T1083",
+   "T1518",
+   "T1547.001"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": false,
+  "ancla": "G0100",
+  "n_tecnicas": 22,
+  "evidencia": [
+   "T1005",
+   "T1027.013",
+   "T1057",
+   "T1059.001",
+   "T1059.005",
+   "T1069.002",
+   "T1071.001",
+   "T1082",
+   "T1083",
+   "T1090.003",
+   "T1102",
+   "T1203",
+   "T1204.002",
+   "T1218.005",
+   "T1218.010",
+   "T1221",
+   "T1518",
+   "T1547.001",
+   "T1555.003",
+   "T1566.001",
+   "T1573.001",
+   "T1588.002"
+  ]
+ },
+ {
+  "id": "ausencia-037",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group CopyKittens have no mitigation?",
+  "oro": [
+   "T1553.002",
+   "T1560.003"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": false,
+  "ancla": "G0052",
+  "n_tecnicas": 8,
+  "evidencia": [
+   "T1059.001",
+   "T1090",
+   "T1218.011",
+   "T1553.002",
+   "T1560.001",
+   "T1560.003",
+   "T1564.003",
+   "T1588.002"
+  ]
+ },
+ {
+  "id": "ausencia-038",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group Akira have no mitigation?",
+  "oro": [
+   "T1018",
+   "T1027.001",
+   "T1531"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": false,
+  "ancla": "G1024",
+  "n_tecnicas": 17,
+  "evidencia": [
+   "T1018",
+   "T1021.001",
+   "T1027.001",
+   "T1036.005",
+   "T1059.001",
+   "T1078",
+   "T1133",
+   "T1213.002",
+   "T1219",
+   "T1482",
+   "T1486",
+   "T1531",
+   "T1558",
+   "T1560.001",
+   "T1567.002",
+   "T1657",
+   "T1685"
+  ]
+ },
+ {
+  "id": "ausencia-039",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group Transparent Tribe have no mitigation?",
+  "oro": [
+   "T1564.001"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": false,
+  "ancla": "G0134",
+  "n_tecnicas": 14,
+  "evidencia": [
+   "T1027.013",
+   "T1036.005",
+   "T1059.005",
+   "T1189",
+   "T1203",
+   "T1204.001",
+   "T1204.002",
+   "T1564.001",
+   "T1566.001",
+   "T1566.002",
+   "T1568",
+   "T1583.001",
+   "T1584.001",
+   "T1608.004"
+  ]
+ },
+ {
+  "id": "ausencia-040",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group Suckfly have no mitigation?",
+  "oro": [
+   "T1553.002"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": false,
+  "ancla": "G0039",
+  "n_tecnicas": 5,
+  "evidencia": [
+   "T1003",
+   "T1046",
+   "T1059.003",
+   "T1078",
+   "T1553.002"
+  ]
+ },
+ {
+  "id": "ausencia-041",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group Mustard Tempest have no mitigation?",
+  "oro": [
+   "T1082"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": false,
+  "ancla": "G1020",
+  "n_tecnicas": 12,
+  "evidencia": [
+   "T1036.005",
+   "T1082",
+   "T1105",
+   "T1189",
+   "T1204.001",
+   "T1566.002",
+   "T1583.004",
+   "T1583.008",
+   "T1584.001",
+   "T1608.001",
+   "T1608.004",
+   "T1608.006"
+  ]
+ },
+ {
+  "id": "ausencia-042",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group Molerats have no mitigation?",
+  "oro": [
+   "T1057",
+   "T1140",
+   "T1547.001",
+   "T1553.002"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": false,
+  "ancla": "G0021",
+  "n_tecnicas": 16,
+  "evidencia": [
+   "T1027.015",
+   "T1053.005",
+   "T1057",
+   "T1059.001",
+   "T1059.005",
+   "T1059.007",
+   "T1105",
+   "T1140",
+   "T1204.001",
+   "T1204.002",
+   "T1218.007",
+   "T1547.001",
+   "T1553.002",
+   "T1555.003",
+   "T1566.001",
+   "T1566.002"
+  ]
+ },
+ {
+  "id": "ausencia-043",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group Deep Panda have no mitigation?",
+  "oro": [
+   "T1018",
+   "T1027.005",
+   "T1057"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": false,
+  "ancla": "G0009",
+  "n_tecnicas": 10,
+  "evidencia": [
+   "T1018",
+   "T1021.002",
+   "T1027.005",
+   "T1047",
+   "T1057",
+   "T1059.001",
+   "T1218.010",
+   "T1505.003",
+   "T1546.008",
+   "T1564.003"
+  ]
+ },
+ {
+  "id": "ausencia-044",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group Windigo have no mitigation?",
+  "oro": [
+   "T1082",
+   "T1083",
+   "T1518"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": false,
+  "ancla": "G0124",
+  "n_tecnicas": 7,
+  "evidencia": [
+   "T1005",
+   "T1059",
+   "T1082",
+   "T1083",
+   "T1090",
+   "T1189",
+   "T1518"
+  ]
+ },
+ {
+  "id": "ausencia-045",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group Gorgon Group have no mitigation?",
+  "oro": [
+   "T1140",
+   "T1547.001"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": false,
+  "ancla": "G0078",
+  "n_tecnicas": 16,
+  "evidencia": [
+   "T1055.002",
+   "T1055.012",
+   "T1059.001",
+   "T1059.003",
+   "T1059.005",
+   "T1105",
+   "T1106",
+   "T1112",
+   "T1140",
+   "T1204.002",
+   "T1547.001",
+   "T1547.009",
+   "T1564.003",
+   "T1566.001",
+   "T1588.002",
+   "T1685"
+  ]
+ },
+ {
+  "id": "ausencia-046",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group Stealth Falcon have no mitigation?",
+  "oro": [
+   "T1012",
+   "T1016",
+   "T1033",
+   "T1057",
+   "T1082"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": false,
+  "ancla": "G0038",
+  "n_tecnicas": 16,
+  "evidencia": [
+   "T1005",
+   "T1012",
+   "T1016",
+   "T1033",
+   "T1041",
+   "T1047",
+   "T1053.005",
+   "T1057",
+   "T1059",
+   "T1059.001",
+   "T1071.001",
+   "T1082",
+   "T1555",
+   "T1555.003",
+   "T1555.004",
+   "T1573.001"
+  ]
+ },
+ {
+  "id": "ausencia-047",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group LazyScripter have no mitigation?",
+  "oro": [
+   "T1547.001"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": false,
+  "ancla": "G0140",
+  "n_tecnicas": 20,
+  "evidencia": [
+   "T1027.010",
+   "T1036",
+   "T1059.001",
+   "T1059.003",
+   "T1059.005",
+   "T1059.007",
+   "T1071.004",
+   "T1102",
+   "T1105",
+   "T1204.001",
+   "T1204.002",
+   "T1218.005",
+   "T1218.011",
+   "T1547.001",
+   "T1566.001",
+   "T1566.002",
+   "T1583.001",
+   "T1583.006",
+   "T1588.001",
+   "T1608.001"
+  ]
+ },
+ {
+  "id": "ausencia-048",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group admin@338 have no mitigation?",
+  "oro": [
+   "T1007",
+   "T1016",
+   "T1049",
+   "T1069.001",
+   "T1082",
+   "T1083"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": false,
+  "ancla": "G0018",
+  "n_tecnicas": 12,
+  "evidencia": [
+   "T1007",
+   "T1016",
+   "T1036.005",
+   "T1049",
+   "T1059.003",
+   "T1069.001",
+   "T1082",
+   "T1083",
+   "T1087.001",
+   "T1203",
+   "T1204.002",
+   "T1566.001"
+  ]
+ },
+ {
+  "id": "ausencia-049",
+  "tipo": "ausencia",
+  "pregunta": "Which techniques used by the threat group Operation Woolen-Goldfish have no mitigation?",
+  "oro": [
+   "T1056.001"
+  ],
+  "plan": [
+   "resolver",
+   "usa:tecnica",
+   "mitigaciones",
+   "filtrar_vacias"
+  ],
+  "alias": true,
+  "ancla": "G0130",
+  "n_tecnicas": 6,
+  "evidencia": [
+   "T1056.001",
+   "T1105",
+   "T1204.002",
+   "T1555.003",
+   "T1566.001",
+   "T1566.003"
+  ]
+ },
+ {
+  "id": "tiempo-000",
+  "tipo": "tiempo",
+  "pregunta": "Which Drupal vulnerabilities were added to the CISA KEV catalog in 2026-11?",
+  "oro": [
+   "CVE-2026-132165",
+   "CVE-2026-136716"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "Drupal|2026-11"
+ },
+ {
+  "id": "tiempo-001",
+  "tipo": "tiempo",
+  "pregunta": "Which Android vulnerabilities were added to the CISA KEV catalog in 2021-11?",
+  "oro": [
+   "CVE-2019-2215",
+   "CVE-2020-0041"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "Android|2021-11"
+ },
+ {
+  "id": "tiempo-002",
+  "tipo": "tiempo",
+  "pregunta": "Which GIGABYTE vulnerabilities were added to the CISA KEV catalog in 2022-10?",
+  "oro": [
+   "CVE-2018-19320",
+   "CVE-2018-19321",
+   "CVE-2018-19322",
+   "CVE-2018-19323"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "GIGABYTE|2022-10"
+ },
+ {
+  "id": "tiempo-003",
+  "tipo": "tiempo",
+  "pregunta": "Which Qualcomm vulnerabilities were added to the CISA KEV catalog in 2025-06?",
+  "oro": [
+   "CVE-2025-21479",
+   "CVE-2025-21480",
+   "CVE-2025-27038"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "Qualcomm|2025-06"
+ },
+ {
+  "id": "tiempo-004",
+  "tipo": "tiempo",
+  "pregunta": "Which Apple vulnerabilities were added to the CISA KEV catalog in 2023-09?",
+  "oro": [
+   "CVE-2023-41061",
+   "CVE-2023-41064",
+   "CVE-2023-41991",
+   "CVE-2023-41992",
+   "CVE-2023-41993"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "Apple|2023-09"
+ },
+ {
+  "id": "tiempo-005",
+  "tipo": "tiempo",
+  "pregunta": "Which Apache vulnerabilities were added to the CISA KEV catalog in 2021-12?",
+  "oro": [
+   "CVE-2019-0193",
+   "CVE-2021-40438",
+   "CVE-2021-44228"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "Apache|2021-12"
+ },
+ {
+  "id": "tiempo-006",
+  "tipo": "tiempo",
+  "pregunta": "Which Ubiquiti vulnerabilities were added to the CISA KEV catalog in 2026-06?",
+  "oro": [
+   "CVE-2026-34908",
+   "CVE-2026-34909",
+   "CVE-2026-34910"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "Ubiquiti|2026-06"
+ },
+ {
+  "id": "tiempo-007",
+  "tipo": "tiempo",
+  "pregunta": "Which VMware vulnerabilities were added to the CISA KEV catalog in 2023-06?",
+  "oro": [
+   "CVE-2023-20867",
+   "CVE-2023-20887"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "VMware|2023-06"
+ },
+ {
+  "id": "tiempo-008",
+  "tipo": "tiempo",
+  "pregunta": "Which Adobe vulnerabilities were added to the CISA KEV catalog in 2026-09?",
+  "oro": [
+   "CVE-2026-71362",
+   "CVE-2026-75650"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "Adobe|2026-09"
+ },
+ {
+  "id": "tiempo-009",
+  "tipo": "tiempo",
+  "pregunta": "Which Apple vulnerabilities were added to the CISA KEV catalog in 2023-07?",
+  "oro": [
+   "CVE-2023-37450",
+   "CVE-2023-38606"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "Apple|2023-07"
+ },
+ {
+  "id": "tiempo-010",
+  "tipo": "tiempo",
+  "pregunta": "Which D-Link vulnerabilities were added to the CISA KEV catalog in 2021-11?",
+  "oro": [
+   "CVE-2020-25506",
+   "CVE-2020-29557"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "D-Link|2021-11"
+ },
+ {
+  "id": "tiempo-011",
+  "tipo": "tiempo",
+  "pregunta": "Which WordPress vulnerabilities were added to the CISA KEV catalog in 2026-07?",
+  "oro": [
+   "CVE-2026-60137",
+   "CVE-2026-63030"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "WordPress|2026-07"
+ },
+ {
+  "id": "tiempo-012",
+  "tipo": "tiempo",
+  "pregunta": "Which Apple vulnerabilities were added to the CISA KEV catalog in 2023-12?",
+  "oro": [
+   "CVE-2023-42916",
+   "CVE-2023-42917"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "Apple|2023-12"
+ },
+ {
+  "id": "tiempo-013",
+  "tipo": "tiempo",
+  "pregunta": "Which VMware vulnerabilities were added to the CISA KEV catalog in 2021-11?",
+  "oro": [
+   "CVE-2019-5544",
+   "CVE-2020-3950",
+   "CVE-2020-3952",
+   "CVE-2020-3992",
+   "CVE-2020-4006",
+   "CVE-2021-21972",
+   "CVE-2021-21985",
+   "CVE-2021-22005"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "VMware|2021-11"
+ },
+ {
+  "id": "tiempo-014",
+  "tipo": "tiempo",
+  "pregunta": "Which D-Link vulnerabilities were added to the CISA KEV catalog in 2022-09?",
+  "oro": [
+   "CVE-2011-4723",
+   "CVE-2018-6530",
+   "CVE-2022-26258"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "D-Link|2022-09"
+ },
+ {
+  "id": "tiempo-015",
+  "tipo": "tiempo",
+  "pregunta": "Which Palo Alto Networks vulnerabilities were added to the CISA KEV catalog in 2025-02?",
+  "oro": [
+   "CVE-2025-0108",
+   "CVE-2025-0111"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "Palo Alto Networks|2025-02"
+ },
+ {
+  "id": "tiempo-016",
+  "tipo": "tiempo",
+  "pregunta": "Which Google vulnerabilities were added to the CISA KEV catalog in 2026-03?",
+  "oro": [
+   "CVE-2026-3909",
+   "CVE-2026-3910"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "Google|2026-03"
+ },
+ {
+  "id": "tiempo-017",
+  "tipo": "tiempo",
+  "pregunta": "Which Palo Alto Networks vulnerabilities were added to the CISA KEV catalog in 2022-08?",
+  "oro": [
+   "CVE-2017-15944",
+   "CVE-2022-0028"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "Palo Alto Networks|2022-08"
+ },
+ {
+  "id": "tiempo-018",
+  "tipo": "tiempo",
+  "pregunta": "Which Linux vulnerabilities were added to the CISA KEV catalog in 2023-05?",
+  "oro": [
+   "CVE-2010-3904",
+   "CVE-2014-0196"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "Linux|2023-05"
+ },
+ {
+  "id": "tiempo-019",
+  "tipo": "tiempo",
+  "pregunta": "Which SonicWall vulnerabilities were added to the CISA KEV catalog in 2026-09?",
+  "oro": [
+   "CVE-2026-83548",
+   "CVE-2026-83549"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "SonicWall|2026-09"
+ },
+ {
+  "id": "tiempo-020",
+  "tipo": "tiempo",
+  "pregunta": "Which Microsoft vulnerabilities were added to the CISA KEV catalog in 2024-10?",
+  "oro": [
+   "CVE-2024-30088",
+   "CVE-2024-38094",
+   "CVE-2024-43572",
+   "CVE-2024-43573"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "Microsoft|2024-10"
+ },
+ {
+  "id": "tiempo-021",
+  "tipo": "tiempo",
+  "pregunta": "Which Microsoft vulnerabilities were added to the CISA KEV catalog in 2023-10?",
+  "oro": [
+   "CVE-2023-28229",
+   "CVE-2023-36563",
+   "CVE-2023-41763"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "Microsoft|2023-10"
+ },
+ {
+  "id": "tiempo-022",
+  "tipo": "tiempo",
+  "pregunta": "Which Cisco vulnerabilities were added to the CISA KEV catalog in 2026-04?",
+  "oro": [
+   "CVE-2026-20122",
+   "CVE-2026-20128",
+   "CVE-2026-20133"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "Cisco|2026-04"
+ },
+ {
+  "id": "tiempo-023",
+  "tipo": "tiempo",
+  "pregunta": "Which NETGEAR vulnerabilities were added to the CISA KEV catalog in 2022-03?",
+  "oro": [
+   "CVE-2016-10174",
+   "CVE-2016-1555",
+   "CVE-2016-6277",
+   "CVE-2017-6077",
+   "CVE-2017-6334"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "NETGEAR|2022-03"
+ },
+ {
+  "id": "tiempo-024",
+  "tipo": "tiempo",
+  "pregunta": "Which Apache vulnerabilities were added to the CISA KEV catalog in 2022-02?",
+  "oro": [
+   "CVE-2016-3088",
+   "CVE-2017-9791"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "Apache|2022-02"
+ },
+ {
+  "id": "tiempo-025",
+  "tipo": "tiempo",
+  "pregunta": "Which Hewlett Packard (HP) vulnerabilities were added to the CISA KEV catalog in 2022-03?",
+  "oro": [
+   "CVE-2005-2773",
+   "CVE-2013-4810"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "Hewlett Packard (HP)|2022-03"
+ },
+ {
+  "id": "tiempo-026",
+  "tipo": "tiempo",
+  "pregunta": "Which Kentico vulnerabilities were added to the CISA KEV catalog in 2025-10?",
+  "oro": [
+   "CVE-2025-2746",
+   "CVE-2025-2747"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "Kentico|2025-10"
+ },
+ {
+  "id": "tiempo-027",
+  "tipo": "tiempo",
+  "pregunta": "Which Ping Identity vulnerabilities were added to the CISA KEV catalog in 2026-12?",
+  "oro": [
+   "CVE-2026-80325",
+   "CVE-2026-80326"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "Ping Identity|2026-12"
+ },
+ {
+  "id": "tiempo-028",
+  "tipo": "tiempo",
+  "pregunta": "Which TIBCO vulnerabilities were added to the CISA KEV catalog in 2022-12?",
+  "oro": [
+   "CVE-2018-18809",
+   "CVE-2018-5430"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "TIBCO|2022-12"
+ },
+ {
+  "id": "tiempo-029",
+  "tipo": "tiempo",
+  "pregunta": "Which Google vulnerabilities were added to the CISA KEV catalog in 2025-07?",
+  "oro": [
+   "CVE-2025-6554",
+   "CVE-2025-6558"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "Google|2025-07"
+ },
+ {
+  "id": "tiempo-030",
+  "tipo": "tiempo",
+  "pregunta": "Which Mozilla vulnerabilities were added to the CISA KEV catalog in 2022-03?",
+  "oro": [
+   "CVE-2013-1675",
+   "CVE-2013-1690",
+   "CVE-2022-26485",
+   "CVE-2022-26486"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "Mozilla|2022-03"
+ },
+ {
+  "id": "tiempo-031",
+  "tipo": "tiempo",
+  "pregunta": "Which Microsoft vulnerabilities were added to the CISA KEV catalog in 2025-04?",
+  "oro": [
+   "CVE-2025-24054",
+   "CVE-2025-29824"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "Microsoft|2025-04"
+ },
+ {
+  "id": "tiempo-032",
+  "tipo": "tiempo",
+  "pregunta": "Which Dasan vulnerabilities were added to the CISA KEV catalog in 2022-03?",
+  "oro": [
+   "CVE-2018-10561",
+   "CVE-2018-10562"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "Dasan|2022-03"
+ },
+ {
+  "id": "tiempo-033",
+  "tipo": "tiempo",
+  "pregunta": "Which Linux vulnerabilities were added to the CISA KEV catalog in 2026-09?",
+  "oro": [
+   "CVE-2025-39682",
+   "CVE-2025-39964",
+   "CVE-2026-53266"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "Linux|2026-09"
+ },
+ {
+  "id": "tiempo-034",
+  "tipo": "tiempo",
+  "pregunta": "Which Danfoss vulnerabilities were added to the CISA KEV catalog in 2026-11?",
+  "oro": [
+   "CVE-2023-25914",
+   "CVE-2023-25915",
+   "CVE-2025-41450"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "Danfoss|2026-11"
+ },
+ {
+  "id": "tiempo-035",
+  "tipo": "tiempo",
+  "pregunta": "Which Arm vulnerabilities were added to the CISA KEV catalog in 2021-11?",
+  "oro": [
+   "CVE-2021-27562",
+   "CVE-2021-28663",
+   "CVE-2021-28664"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "Arm|2021-11"
+ },
+ {
+  "id": "tiempo-036",
+  "tipo": "tiempo",
+  "pregunta": "Which Android vulnerabilities were added to the CISA KEV catalog in 2024-04?",
+  "oro": [
+   "CVE-2024-29745",
+   "CVE-2024-29748"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "Android|2024-04"
+ },
+ {
+  "id": "tiempo-037",
+  "tipo": "tiempo",
+  "pregunta": "Which Cisco vulnerabilities were added to the CISA KEV catalog in 2022-10?",
+  "oro": [
+   "CVE-2020-3153",
+   "CVE-2020-3433"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "Cisco|2022-10"
+ },
+ {
+  "id": "tiempo-038",
+  "tipo": "tiempo",
+  "pregunta": "Which Microsoft vulnerabilities were added to the CISA KEV catalog in 2024-02?",
+  "oro": [
+   "CVE-2023-29360",
+   "CVE-2024-21351",
+   "CVE-2024-21410",
+   "CVE-2024-21412"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "Microsoft|2024-02"
+ },
+ {
+  "id": "tiempo-039",
+  "tipo": "tiempo",
+  "pregunta": "Which Fortinet vulnerabilities were added to the CISA KEV catalog in 2021-11?",
+  "oro": [
+   "CVE-2018-13379",
+   "CVE-2019-5591",
+   "CVE-2020-12812"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "Fortinet|2021-11"
+ },
+ {
+  "id": "tiempo-040",
+  "tipo": "tiempo",
+  "pregunta": "Which Microsoft vulnerabilities were added to the CISA KEV catalog in 2023-01?",
+  "oro": [
+   "CVE-2022-41080",
+   "CVE-2023-21674"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "Microsoft|2023-01"
+ },
+ {
+  "id": "tiempo-041",
+  "tipo": "tiempo",
+  "pregunta": "Which Apple vulnerabilities were added to the CISA KEV catalog in 2023-06?",
+  "oro": [
+   "CVE-2023-32434",
+   "CVE-2023-32435",
+   "CVE-2023-32439"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "Apple|2023-06"
+ },
+ {
+  "id": "tiempo-042",
+  "tipo": "tiempo",
+  "pregunta": "Which TP-Link vulnerabilities were added to the CISA KEV catalog in 2025-09?",
+  "oro": [
+   "CVE-2020-24363",
+   "CVE-2023-50224",
+   "CVE-2025-9377"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "TP-Link|2025-09"
+ },
+ {
+  "id": "tiempo-043",
+  "tipo": "tiempo",
+  "pregunta": "Which Barracuda Networks vulnerabilities were added to the CISA KEV catalog in 2026-11?",
+  "oro": [
+   "CVE-2026-111560",
+   "CVE-2026-116606"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "Barracuda Networks|2026-11"
+ },
+ {
+  "id": "tiempo-044",
+  "tipo": "tiempo",
+  "pregunta": "Which Adobe vulnerabilities were added to the CISA KEV catalog in 2021-11?",
+  "oro": [
+   "CVE-2018-15961",
+   "CVE-2018-4878",
+   "CVE-2018-4939",
+   "CVE-2021-21017",
+   "CVE-2021-28550"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "Adobe|2021-11"
+ },
+ {
+  "id": "tiempo-045",
+  "tipo": "tiempo",
+  "pregunta": "Which Oracle vulnerabilities were added to the CISA KEV catalog in 2025-10?",
+  "oro": [
+   "CVE-2025-61882",
+   "CVE-2025-61884"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "Oracle|2025-10"
+ },
+ {
+  "id": "tiempo-046",
+  "tipo": "tiempo",
+  "pregunta": "Which Citrix vulnerabilities were added to the CISA KEV catalog in 2022-03?",
+  "oro": [
+   "CVE-2017-6316",
+   "CVE-2019-12989",
+   "CVE-2019-12991",
+   "CVE-2021-22941"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "Citrix|2022-03"
+ },
+ {
+  "id": "tiempo-047",
+  "tipo": "tiempo",
+  "pregunta": "Which ServiceNow vulnerabilities were added to the CISA KEV catalog in 2024-07?",
+  "oro": [
+   "CVE-2024-4879",
+   "CVE-2024-5217"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "ServiceNow|2024-07"
+ },
+ {
+  "id": "tiempo-048",
+  "tipo": "tiempo",
+  "pregunta": "Which Microsoft vulnerabilities were added to the CISA KEV catalog in 2026-07?",
+  "oro": [
+   "CVE-2026-45659",
+   "CVE-2026-50522",
+   "CVE-2026-56155",
+   "CVE-2026-56164",
+   "CVE-2026-58644"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "Microsoft|2026-07"
+ },
+ {
+  "id": "tiempo-049",
+  "tipo": "tiempo",
+  "pregunta": "Which SimpleHelp vulnerabilities were added to the CISA KEV catalog in 2026-04?",
+  "oro": [
+   "CVE-2024-57726",
+   "CVE-2024-57728"
+  ],
+  "plan": [
+   "kev(proveedor,mes)"
+  ],
+  "alias": false,
+  "ancla": "SimpleHelp|2026-04"
+ },
+ {
+  "id": "descriptiva-000",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries may make changes to the operating … of embedded network devices to weaken defenses and provide new capabilities for themselves.\"",
+  "oro": [
+   "T1601"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1601"
+ },
+ {
+  "id": "descriptiva-001",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries who have the password hash of a target service account (e.g.\"",
+  "oro": [
+   "T1558.002"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1558.002"
+ },
+ {
+  "id": "descriptiva-002",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries may iteratively probe infrastructure using brute-forcing and crawling techniques.\"",
+  "oro": [
+   "T1595.003"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1595.003"
+ },
+ {
+  "id": "descriptiva-003",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries may set … … … to be … to evade detection mechanisms.\"",
+  "oro": [
+   "T1564.001"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1564.001"
+ },
+ {
+  "id": "descriptiva-004",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries may target an Exchange server, Office 365, or Google Workspace to collect sensitive information.\"",
+  "oro": [
+   "T1114.002"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1114.002"
+ },
+ {
+  "id": "descriptiva-005",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries may … or corrupt raw … data on specific systems or in large numbers in a network to interrupt availability to system and network resources.\"",
+  "oro": [
+   "T1561"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1561"
+ },
+ {
+  "id": "descriptiva-006",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries may search compromised systems to find and obtain insecurely stored ….\"",
+  "oro": [
+   "T1552"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1552"
+ },
+ {
+  "id": "descriptiva-007",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries may manipulate accounts to maintain and/or elevate access to victim systems.\"",
+  "oro": [
+   "T1098"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1098"
+ },
+ {
+  "id": "descriptiva-008",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries may modify … … Objects (GPOs) to subvert the intended discretionary access controls for a domain, usually with the intention of escalating privileges on the domain.\"",
+  "oro": [
+   "T1484.001"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1484.001"
+ },
+ {
+  "id": "descriptiva-009",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries may use … to proxy execution of code through a trusted Windows utility.\"",
+  "oro": [
+   "T1127.001"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1127.001"
+ },
+ {
+  "id": "descriptiva-010",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries may buy, steal, or download … that can be used during targeting.\"",
+  "oro": [
+   "T1588.001"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1588.001"
+ },
+ {
+  "id": "descriptiva-011",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"An adversary may … … application or service … cookies and use them to gain access to … applications or Internet services as an authenticated user without needing credentials.\"",
+  "oro": [
+   "T1539"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1539"
+ },
+ {
+  "id": "descriptiva-012",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries may establish persistence by executing malicious content triggered by a … type ….\"",
+  "oro": [
+   "T1546.001"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1546.001"
+ },
+ {
+  "id": "descriptiva-013",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries may modify visual content available internally or externally to an enterprise network, thus affecting the integrity of the original content.\"",
+  "oro": [
+   "T1491"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1491"
+ },
+ {
+  "id": "descriptiva-014",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries may create or modify … services to repeatedly execute malicious payloads as part of persistence.\"",
+  "oro": [
+   "T1543.002"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1543.002"
+ },
+ {
+  "id": "descriptiva-015",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries may leverage the … repository as a source to mine valuable information.\"",
+  "oro": [
+   "T1213.002"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1213.002"
+ },
+ {
+  "id": "descriptiva-016",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries may search public … data for information about victims that can be used during targeting.\"",
+  "oro": [
+   "T1596.002"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1596.002"
+ },
+ {
+  "id": "descriptiva-017",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries may send … messages … third-party services in an attempt to gain access to victim systems.\"",
+  "oro": [
+   "T1566.003"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1566.003"
+ },
+ {
+  "id": "descriptiva-018",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries may modify file or directory …/attributes to evade access control lists (ACLs) … access protected files.\"",
+  "oro": [
+   "T1222.002"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1222.002"
+ },
+ {
+  "id": "descriptiva-019",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries may use … … to hide the presence of user accounts they create or modify.\"",
+  "oro": [
+   "T1564.002"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1564.002"
+ },
+ {
+  "id": "descriptiva-020",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries may manipulate … … … … … prior to receipt by a final consumer for the purpose of data or system ….\"",
+  "oro": [
+   "T1195.001"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1195.001"
+ },
+ {
+  "id": "descriptiva-021",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries may set up … … rules to collect sensitive information.\"",
+  "oro": [
+   "T1114.003"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1114.003"
+ },
+ {
+  "id": "descriptiva-022",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries with SYSTEM access to a host may attempt to access Local Security Authority (…) …, which can contain a variety of different credential materials, such as credentials for service accounts.\"",
+  "oro": [
+   "T1003.004"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1003.004"
+ },
+ {
+  "id": "descriptiva-023",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries may search for information about Wi-Fi networks, such as network names and passwords, on compromised systems.\"",
+  "oro": [
+   "T1016.002"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1016.002"
+ },
+ {
+  "id": "descriptiva-024",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries may exploit vulnerabilities in security software, infrastructure, or defensive components to degrade, disable, or otherwise continue to impair their ability to prevent, detect, or respond to malicious activity.\"",
+  "oro": [
+   "T1687"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1687"
+ },
+ {
+  "id": "descriptiva-025",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries may inject … executables (PE) into processes in order to evade process-based defenses as well as possibly elevate privileges.\"",
+  "oro": [
+   "T1055.002"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1055.002"
+ },
+ {
+  "id": "descriptiva-026",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries may abuse …-… … (IPC) mechanisms for local code or command execution.\"",
+  "oro": [
+   "T1559"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1559"
+ },
+ {
+  "id": "descriptiva-027",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries may abuse Microsoft … templates to obtain persistence on a compromised system.\"",
+  "oro": [
+   "T1137.001"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1137.001"
+ },
+ {
+  "id": "descriptiva-028",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries may attempt to get a listing of … … or configurations that are installed on a system.\"",
+  "oro": [
+   "T1518.002"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1518.002"
+ },
+ {
+  "id": "descriptiva-029",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries may … credential materials that can be used to gain access to … applications or Internet services.\"",
+  "oro": [
+   "T1606"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1606"
+ },
+ {
+  "id": "descriptiva-030",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries may attempt to find …-level … and permission settings.\"",
+  "oro": [
+   "T1069.002"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1069.002"
+ },
+ {
+  "id": "descriptiva-031",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries may inject malicious code into processes via … (process trace) … … in order to evade process-based defenses as well as possibly elevate privileges.\"",
+  "oro": [
+   "T1055.008"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1055.008"
+ },
+ {
+  "id": "descriptiva-032",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries may gain initial access to target systems by connecting to wireless ….\"",
+  "oro": [
+   "T1669"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1669"
+ },
+ {
+  "id": "descriptiva-033",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries may achieve persistence by adding a program to a … … or referencing it with a … … key.\"",
+  "oro": [
+   "T1547.001"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1547.001"
+ },
+ {
+  "id": "descriptiva-034",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries may modify file time attributes to hide new files or changes to existing files.\"",
+  "oro": [
+   "T1070.006"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1070.006"
+ },
+ {
+  "id": "descriptiva-035",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries may interact with the Windows … to gather information about the system, configuration, and installed software.\"",
+  "oro": [
+   "T1012"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1012"
+ },
+ {
+  "id": "descriptiva-036",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries may use … … scripts automatically executed at … initialization to establish persistence.\"",
+  "oro": [
+   "T1037.001"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1037.001"
+ },
+ {
+  "id": "descriptiva-037",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries may steal data by exfiltrating it … a symmetrically … network … other than that of the existing command and control channel.\"",
+  "oro": [
+   "T1048.001"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1048.001"
+ },
+ {
+  "id": "descriptiva-038",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"An adversary may exfiltrate … in fixed … chunks instead of whole files or limit packet sizes below certain thresholds.\"",
+  "oro": [
+   "T1030"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1030"
+ },
+ {
+  "id": "descriptiva-039",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries may search content delivery network (CDN) data about victims that can be used during targeting.\"",
+  "oro": [
+   "T1596.004"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1596.004"
+ },
+ {
+  "id": "descriptiva-040",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"An adversary may attempt to evade … tree-based analysis by modifying executed malware's parent … ID (PPID).\"",
+  "oro": [
+   "T1036.009"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1036.009"
+ },
+ {
+  "id": "descriptiva-041",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries may execute their own malicious payloads by hijacking the binaries used by ….\"",
+  "oro": [
+   "T1574.010"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1574.010"
+ },
+ {
+  "id": "descriptiva-042",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries may gather credential material by invoking or forcing a user to automatically provide … information through a mechanism in which they can intercept that information.\"",
+  "oro": [
+   "T1187"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1187"
+ },
+ {
+  "id": "descriptiva-043",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries can … … … tokens as a means of acquiring credentials to … remote systems and resources.\"",
+  "oro": [
+   "T1528"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1528"
+ },
+ {
+  "id": "descriptiva-044",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries may inject malicious code into a process via … … … (EWM) in order to evade process-based defenses as well as possibly elevate privileges.\"",
+  "oro": [
+   "T1055.011"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1055.011"
+ },
+ {
+  "id": "descriptiva-045",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries may gather … … that can be used during targeting.\"",
+  "oro": [
+   "T1589.002"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1589.002"
+ },
+ {
+  "id": "descriptiva-046",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries may abuse ….exe to proxy execution of malicious code.\"",
+  "oro": [
+   "T1218.013"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1218.013"
+ },
+ {
+  "id": "descriptiva-047",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries may abuse … … … (VIBs) to establish persistent access to ESXi hypervisors.\"",
+  "oro": [
+   "T1505.006"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1505.006"
+ },
+ {
+  "id": "descriptiva-048",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries may exfiltrate data to a … … service rather than over their primary command and control channel.\"",
+  "oro": [
+   "T1567.002"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1567.002"
+ },
+ {
+  "id": "descriptiva-049",
+  "tipo": "descriptiva",
+  "pregunta": "Which ATT&CK technique matches this description: \"Adversaries may attempt to get a listing of services running on remote hosts and local … infrastructure devices, including those that may be vulnerable to remote software exploitation.\"",
+  "oro": [
+   "T1046"
+  ],
+  "plan": [
+   "buscar_nombre"
+  ],
+  "alias": false,
+  "ancla": "T1046"
+ }
+]
