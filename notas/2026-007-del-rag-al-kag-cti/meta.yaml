@@ -3,7 +3,7 @@ titulo: "Del RAG al KAG en inteligencia de amenazas: qué preguntas responde un 
 titulo_en: "From RAG to KAG in threat intelligence: which questions a graph answers that passage retrieval does not"
 version: "0.1"
 fecha: "2026-12-15"
-estado: borrador
+estado: revisada
 autores:
   - nombre: "Javier Díaz Evans"
     orcid: "https://orcid.org/0009-0009-1798-947X"
@@ -26,6 +26,6 @@ datos:
     url: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
     descarga: "2026-12-15"
 revision:
-  filtro_automatico: pendiente
-  revisor_humano: ""
-  fecha_revision: ""
+  filtro_automatico: verde (2026-12-15, 46 términos)
+  revisor_humano: "Javier Díaz Evans (autor; checklist completa)"
+  fecha_revision: "2026-12-15"
