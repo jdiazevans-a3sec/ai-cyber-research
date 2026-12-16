@@ -157,6 +157,8 @@ Con los objetivos acordados y los umbrales fijados, el intervalo de la métrica 
 | 9 Visibilidad | 0,00 a 0,69 |
 | 5 Resolución sin humano | 0,00 a 0,49 |
 
+En el ODM 5 el umbral de L3 es 0,40, pero la banda llega a 0,49 porque L3 exige además una reversión ≤ 5 %, que en la simulación solo se cumple desde *q* = 0,5.
+
 Una organización con el 0 % de sus activos críticos protegidos y otra con el 89 % aportan los mismos 25 puntos. Sin acuerdo, todo el intervalo de 0 a 1 es L2 en los 12 ODM que lo necesitan.
 
 ## 5.4 El índice premia medir menos

@@ -159,6 +159,8 @@ With targets agreed and thresholds set, the interval of the primary metric that 
 | 9 Visibility | 0.00 to 0.69 |
 | 5 Resolution without a human | 0.00 to 0.49 |
 
+For ODM 5 the L3 threshold is 0.40, but the band reaches 0.49 because L3 also requires a reversal rate ≤ 5%, which in the simulation only holds from *q* = 0.5.
+
 An organization with 0% of its critical assets protected and another with 89% contribute the same 25 points. Without agreement, the whole 0-1 interval is L2 for the 12 ODMs that need one.
 
 ## 5.4 The index rewards measuring less

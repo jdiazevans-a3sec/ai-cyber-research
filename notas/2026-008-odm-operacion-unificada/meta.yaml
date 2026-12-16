@@ -3,7 +3,7 @@ titulo: "¿Miden trece métricas de resultado una operación de ciberseguridad u
 titulo_en: "Do thirteen outcome metrics measure a unified cybersecurity operation? Content and behavioral validity of a composite index for transforming a SOC"
 version: "0.1"
 fecha: "2026-12-15"
-estado: borrador
+estado: revisada
 autores:
   - nombre: "Javier Díaz Evans"
     orcid: "https://orcid.org/0009-0009-1798-947X"
@@ -20,6 +20,6 @@ datos:
     url: https://doi.org/10.6028/NIST.CSWP.29
     descarga: "2026-12-15"
 revision:
-  filtro_automatico: pendiente
-  revisor_humano: ""
-  fecha_revision: ""
+  filtro_automatico: verde (2026-12-16, 46 términos)
+  revisor_humano: "Javier Díaz Evans (autor; checklist completa)"
+  fecha_revision: "2026-12-16"
