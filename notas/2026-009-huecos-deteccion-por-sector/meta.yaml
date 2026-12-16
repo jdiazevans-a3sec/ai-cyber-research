@@ -1,0 +1,31 @@
+id: "2026-009"
+titulo: "¿Tiene cada sector sus propios huecos de detección? Cobertura de 7.028 reglas públicas sobre las técnicas de los grupos de ATT&CK que atacan cada sector"
+titulo_en: "Does each sector have its own detection gaps? Coverage of 7,028 public rules over the techniques of the ATT&CK groups that target each sector"
+version: "0.1"
+fecha: "2026-12-16"
+estado: borrador
+autores:
+  - nombre: "Javier Díaz Evans"
+    orcid: "https://orcid.org/0009-0009-1798-947X"
+palabras_clave: [detection engineering, detection coverage, MITRE ATT&CK, Sigma, Splunk ESCU, Elastic detection rules, threat-informed defense, sector threat profiling]
+acm_ccs: ["Security and privacy → Intrusion/anomaly detection and malware mitigation", "Security and privacy → Systems security", "General and reference → Measurement"]
+idiomas: [es, en]   # nota.md (original) y nota.en.md
+arxiv_categoria: cs.CR
+doi: ""
+datos:
+  - nombre: MITRE ATT&CK Enterprise 20.1 (STIX 2.1)
+    url: https://github.com/mitre-attack/attack-stix-data
+    descarga: "2026-12-16"
+  - nombre: SigmaHQ release r2026-07-01 (commit 552f3fe)
+    url: https://github.com/SigmaHQ/sigma
+    descarga: "2026-12-16"
+  - nombre: Splunk Security Content (ESCU) v6.12.0 (commit e8453b2)
+    url: https://github.com/splunk/security_content
+    descarga: "2026-12-16"
+  - nombre: Elastic detection-rules, rama main (commit 3588ec2)
+    url: https://github.com/elastic/detection-rules
+    descarga: "2026-12-16"
+revision:
+  filtro_automatico: pendiente
+  revisor_humano: ""
+  fecha_revision: ""

@@ -1,0 +1,1153 @@
+{
+ "G0082": {
+  "nombre": "APT38",
+  "sectores": [
+   "financiero",
+   "retail_hosteleria"
+  ]
+ },
+ "G0119": {
+  "nombre": "Indrik Spider",
+  "sectores": [
+   "financiero"
+  ]
+ },
+ "G0055": {
+  "nombre": "NEODYMIUM",
+  "sectores": []
+ },
+ "G1043": {
+  "nombre": "BlackByte",
+  "sectores": []
+ },
+ "G0066": {
+  "nombre": "Elderwood",
+  "sectores": [
+   "defensa",
+   "manufactura",
+   "tecnologia"
+  ]
+ },
+ "G1008": {
+  "nombre": "SideCopy",
+  "sectores": [
+   "gobierno"
+  ]
+ },
+ "G0093": {
+  "nombre": "GALLIUM",
+  "sectores": [
+   "financiero",
+   "gobierno",
+   "telco"
+  ]
+ },
+ "G0025": {
+  "nombre": "APT17",
+  "sectores": [
+   "defensa",
+   "gobierno",
+   "tecnologia"
+  ]
+ },
+ "G0022": {
+  "nombre": "APT3",
+  "sectores": []
+ },
+ "G1020": {
+  "nombre": "Mustard Tempest",
+  "sectores": []
+ },
+ "G0036": {
+  "nombre": "GCMAN",
+  "sectores": [
+   "financiero"
+  ]
+ },
+ "G0094": {
+  "nombre": "Kimsuky",
+  "sectores": [
+   "educacion",
+   "energia",
+   "gobierno",
+   "manufactura"
+  ]
+ },
+ "G1011": {
+  "nombre": "EXOTIC LILY",
+  "sectores": [
+   "salud"
+  ]
+ },
+ "G1037": {
+  "nombre": "TA577",
+  "sectores": []
+ },
+ "G1049": {
+  "nombre": "AppleJeus",
+  "sectores": [
+   "financiero",
+   "gobierno",
+   "tecnologia"
+  ]
+ },
+ "G0018": {
+  "nombre": "admin@338",
+  "sectores": [
+   "medios"
+  ]
+ },
+ "G1017": {
+  "nombre": "Volt Typhoon",
+  "sectores": []
+ },
+ "G0040": {
+  "nombre": "Patchwork",
+  "sectores": [
+   "educacion",
+   "gobierno"
+  ]
+ },
+ "G0096": {
+  "nombre": "APT41",
+  "sectores": [
+   "educacion",
+   "retail_hosteleria",
+   "salud",
+   "tecnologia",
+   "telco"
+  ]
+ },
+ "G1045": {
+  "nombre": "Salt Typhoon",
+  "sectores": [
+   "telco"
+  ]
+ },
+ "G0035": {
+  "nombre": "Dragonfly",
+  "sectores": [
+   "defensa",
+   "gobierno",
+   "manufactura",
+   "transporte"
+  ]
+ },
+ "G0120": {
+  "nombre": "Evilnum",
+  "sectores": []
+ },
+ "G0078": {
+  "nombre": "Gorgon Group",
+  "sectores": [
+   "gobierno"
+  ]
+ },
+ "G0045": {
+  "nombre": "menuPass",
+  "sectores": [
+   "defensa",
+   "educacion",
+   "energia",
+   "gobierno",
+   "manufactura",
+   "salud",
+   "tecnologia",
+   "transporte"
+  ]
+ },
+ "G0050": {
+  "nombre": "APT32",
+  "sectores": [
+   "gobierno",
+   "medios"
+  ]
+ },
+ "G0125": {
+  "nombre": "HAFNIUM",
+  "sectores": [
+   "defensa",
+   "educacion",
+   "tecnologia"
+  ]
+ },
+ "G0069": {
+  "nombre": "MuddyWater",
+  "sectores": [
+   "defensa",
+   "energia",
+   "gobierno",
+   "telco"
+  ]
+ },
+ "G0041": {
+  "nombre": "Strider",
+  "sectores": []
+ },
+ "G0019": {
+  "nombre": "Naikon",
+  "sectores": [
+   "defensa",
+   "gobierno"
+  ]
+ },
+ "G0037": {
+  "nombre": "FIN6",
+  "sectores": [
+   "financiero",
+   "retail_hosteleria"
+  ]
+ },
+ "G1042": {
+  "nombre": "RedEcho",
+  "sectores": []
+ },
+ "G0047": {
+  "nombre": "Gamaredon Group",
+  "sectores": [
+   "defensa",
+   "gobierno"
+  ]
+ },
+ "G0002": {
+  "nombre": "Moafee",
+  "sectores": []
+ },
+ "G0084": {
+  "nombre": "Gallmaker",
+  "sectores": [
+   "defensa",
+   "gobierno"
+  ]
+ },
+ "G1046": {
+  "nombre": "Storm-1811",
+  "sectores": []
+ },
+ "G0077": {
+  "nombre": "Leafminer",
+  "sectores": [
+   "gobierno"
+  ]
+ },
+ "G0139": {
+  "nombre": "TeamTNT",
+  "sectores": [
+   "financiero"
+  ]
+ },
+ "G0046": {
+  "nombre": "FIN7",
+  "sectores": [
+   "energia",
+   "financiero",
+   "medios",
+   "retail_hosteleria",
+   "salud",
+   "tecnologia",
+   "transporte"
+  ]
+ },
+ "G0034": {
+  "nombre": "Sandworm Team",
+  "sectores": [
+   "defensa",
+   "energia",
+   "gobierno"
+  ]
+ },
+ "G0095": {
+  "nombre": "Machete",
+  "sectores": [
+   "defensa",
+   "gobierno",
+   "telco"
+  ]
+ },
+ "G0026": {
+  "nombre": "APT18",
+  "sectores": [
+   "gobierno",
+   "manufactura",
+   "salud",
+   "tecnologia"
+  ]
+ },
+ "G0138": {
+  "nombre": "Andariel",
+  "sectores": [
+   "defensa",
+   "financiero",
+   "gobierno"
+  ]
+ },
+ "G1012": {
+  "nombre": "CURIUM",
+  "sectores": [
+   "medios",
+   "tecnologia"
+  ]
+ },
+ "G0121": {
+  "nombre": "Sidewinder",
+  "sectores": [
+   "defensa",
+   "gobierno"
+  ]
+ },
+ "G0129": {
+  "nombre": "Mustang Panda",
+  "sectores": [
+   "educacion",
+   "gobierno"
+  ]
+ },
+ "G0128": {
+  "nombre": "ZIRCONIUM",
+  "sectores": []
+ },
+ "G0106": {
+  "nombre": "Rocke",
+  "sectores": [
+   "financiero"
+  ]
+ },
+ "G1015": {
+  "nombre": "Scattered Spider",
+  "sectores": [
+   "defensa",
+   "financiero",
+   "manufactura",
+   "retail_hosteleria",
+   "tecnologia",
+   "telco"
+  ]
+ },
+ "G0087": {
+  "nombre": "APT39",
+  "sectores": [
+   "educacion",
+   "retail_hosteleria",
+   "telco"
+  ]
+ },
+ "G1048": {
+  "nombre": "UNC3886",
+  "sectores": [
+   "defensa",
+   "energia",
+   "tecnologia",
+   "telco"
+  ]
+ },
+ "G1052": {
+  "nombre": "Contagious Interview",
+  "sectores": [
+   "financiero",
+   "tecnologia"
+  ]
+ },
+ "G1018": {
+  "nombre": "TA2541",
+  "sectores": [
+   "defensa",
+   "manufactura",
+   "transporte"
+  ]
+ },
+ "G1024": {
+  "nombre": "Akira",
+  "sectores": []
+ },
+ "G0067": {
+  "nombre": "APT37",
+  "sectores": []
+ },
+ "G1009": {
+  "nombre": "Moses Staff",
+  "sectores": [
+   "energia",
+   "gobierno",
+   "manufactura"
+  ]
+ },
+ "G0049": {
+  "nombre": "OilRig",
+  "sectores": [
+   "energia",
+   "gobierno",
+   "telco"
+  ]
+ },
+ "G0124": {
+  "nombre": "Windigo",
+  "sectores": []
+ },
+ "G0126": {
+  "nombre": "Higaisa",
+  "sectores": [
+   "gobierno"
+  ]
+ },
+ "G0008": {
+  "nombre": "Carbanak",
+  "sectores": [
+   "financiero"
+  ]
+ },
+ "G0081": {
+  "nombre": "Tropic Trooper",
+  "sectores": [
+   "gobierno",
+   "salud",
+   "transporte"
+  ]
+ },
+ "G0071": {
+  "nombre": "Orangeworm",
+  "sectores": [
+   "salud"
+  ]
+ },
+ "G1041": {
+  "nombre": "Sea Turtle",
+  "sectores": []
+ },
+ "G0039": {
+  "nombre": "Suckfly",
+  "sectores": []
+ },
+ "G0024": {
+  "nombre": "Putter Panda",
+  "sectores": []
+ },
+ "G1005": {
+  "nombre": "POLONIUM",
+  "sectores": [
+   "defensa",
+   "manufactura",
+   "tecnologia"
+  ]
+ },
+ "G0062": {
+  "nombre": "TA459",
+  "sectores": []
+ },
+ "G0143": {
+  "nombre": "Aquatic Panda",
+  "sectores": [
+   "gobierno",
+   "manufactura",
+   "tecnologia",
+   "telco"
+  ]
+ },
+ "G1007": {
+  "nombre": "Aoqin Dragon",
+  "sectores": [
+   "educacion",
+   "gobierno",
+   "telco"
+  ]
+ },
+ "G0137": {
+  "nombre": "Ferocious Kitten",
+  "sectores": []
+ },
+ "G0089": {
+  "nombre": "The White Company",
+  "sectores": [
+   "defensa",
+   "gobierno"
+  ]
+ },
+ "G0004": {
+  "nombre": "Ke3chang",
+  "sectores": [
+   "defensa",
+   "energia",
+   "gobierno"
+  ]
+ },
+ "G1031": {
+  "nombre": "Saint Bear",
+  "sectores": [
+   "gobierno"
+  ]
+ },
+ "G0006": {
+  "nombre": "APT1",
+  "sectores": [
+   "defensa"
+  ]
+ },
+ "G0079": {
+  "nombre": "DarkHydrus",
+  "sectores": [
+   "educacion",
+   "gobierno"
+  ]
+ },
+ "G0142": {
+  "nombre": "Confucius",
+  "sectores": [
+   "defensa",
+   "gobierno"
+  ]
+ },
+ "G0098": {
+  "nombre": "BlackTech",
+  "sectores": [
+   "manufactura",
+   "medios"
+  ]
+ },
+ "G0065": {
+  "nombre": "Leviathan",
+  "sectores": [
+   "defensa",
+   "educacion",
+   "gobierno",
+   "manufactura",
+   "salud",
+   "transporte"
+  ]
+ },
+ "G1019": {
+  "nombre": "MoustachedBouncer",
+  "sectores": [
+   "gobierno"
+  ]
+ },
+ "G0043": {
+  "nombre": "Group5",
+  "sectores": []
+ },
+ "G0108": {
+  "nombre": "Blue Mockingbird",
+  "sectores": [
+   "financiero"
+  ]
+ },
+ "G1035": {
+  "nombre": "Winter Vivern",
+  "sectores": [
+   "gobierno"
+  ]
+ },
+ "G0083": {
+  "nombre": "SilverTerrier",
+  "sectores": [
+   "educacion",
+   "manufactura",
+   "tecnologia"
+  ]
+ },
+ "G0010": {
+  "nombre": "Turla",
+  "sectores": [
+   "defensa",
+   "educacion",
+   "gobierno",
+   "salud"
+  ]
+ },
+ "G1053": {
+  "nombre": "Storm-0501",
+  "sectores": []
+ },
+ "G0033": {
+  "nombre": "Poseidon Group",
+  "sectores": []
+ },
+ "G0092": {
+  "nombre": "TA505",
+  "sectores": []
+ },
+ "G1002": {
+  "nombre": "BITTER",
+  "sectores": [
+   "energia",
+   "gobierno",
+   "manufactura"
+  ]
+ },
+ "G0105": {
+  "nombre": "DarkVishnya",
+  "sectores": [
+   "financiero"
+  ]
+ },
+ "G1039": {
+  "nombre": "RedCurl",
+  "sectores": [
+   "financiero"
+  ]
+ },
+ "G1028": {
+  "nombre": "APT-C-23",
+  "sectores": [
+   "defensa"
+  ]
+ },
+ "G0053": {
+  "nombre": "FIN5",
+  "sectores": [
+   "financiero",
+   "retail_hosteleria"
+  ]
+ },
+ "G0103": {
+  "nombre": "Mofang",
+  "sectores": [
+   "defensa",
+   "gobierno"
+  ]
+ },
+ "G0030": {
+  "nombre": "Lotus Blossom",
+  "sectores": [
+   "gobierno"
+  ]
+ },
+ "G0038": {
+  "nombre": "Stealth Falcon",
+  "sectores": [
+   "gobierno",
+   "medios"
+  ]
+ },
+ "G0016": {
+  "nombre": "APT29",
+  "sectores": [
+   "educacion",
+   "gobierno"
+  ]
+ },
+ "G0070": {
+  "nombre": "Dark Caracal",
+  "sectores": []
+ },
+ "G1021": {
+  "nombre": "Cinnamon Tempest",
+  "sectores": []
+ },
+ "G0114": {
+  "nombre": "Chimera",
+  "sectores": [
+   "manufactura",
+   "transporte"
+  ]
+ },
+ "G1054": {
+  "nombre": "MirrorFace",
+  "sectores": [
+   "defensa",
+   "educacion",
+   "gobierno",
+   "manufactura",
+   "medios"
+  ]
+ },
+ "G0003": {
+  "nombre": "Cleaver",
+  "sectores": []
+ },
+ "G0122": {
+  "nombre": "Silent Librarian",
+  "sectores": [
+   "educacion",
+   "gobierno"
+  ]
+ },
+ "G1051": {
+  "nombre": "Medusa Group",
+  "sectores": [
+   "tecnologia"
+  ]
+ },
+ "G0060": {
+  "nombre": "BRONZE BUTLER",
+  "sectores": [
+   "gobierno",
+   "manufactura",
+   "salud"
+  ]
+ },
+ "G0127": {
+  "nombre": "TA551",
+  "sectores": []
+ },
+ "G0088": {
+  "nombre": "TEMP.Veles",
+  "sectores": [
+   "manufactura"
+  ]
+ },
+ "G0020": {
+  "nombre": "Equation",
+  "sectores": []
+ },
+ "G0135": {
+  "nombre": "BackdoorDiplomacy",
+  "sectores": [
+   "gobierno",
+   "telco"
+  ]
+ },
+ "G1033": {
+  "nombre": "Star Blizzard",
+  "sectores": [
+   "defensa",
+   "educacion",
+   "gobierno"
+  ]
+ },
+ "G0012": {
+  "nombre": "Darkhotel",
+  "sectores": [
+   "retail_hosteleria"
+  ]
+ },
+ "G0001": {
+  "nombre": "Axiom",
+  "sectores": [
+   "defensa",
+   "gobierno",
+   "manufactura",
+   "medios"
+  ]
+ },
+ "G1038": {
+  "nombre": "TA578",
+  "sectores": []
+ },
+ "G0009": {
+  "nombre": "Deep Panda",
+  "sectores": [
+   "defensa",
+   "gobierno",
+   "salud",
+   "telco"
+  ]
+ },
+ "G1003": {
+  "nombre": "Ember Bear",
+  "sectores": [
+   "gobierno",
+   "telco"
+  ]
+ },
+ "G0140": {
+  "nombre": "LazyScripter",
+  "sectores": [
+   "transporte"
+  ]
+ },
+ "G0112": {
+  "nombre": "Windshift",
+  "sectores": [
+   "gobierno"
+  ]
+ },
+ "G0123": {
+  "nombre": "Volatile Cedar",
+  "sectores": []
+ },
+ "G1022": {
+  "nombre": "ToddyCat",
+  "sectores": [
+   "defensa",
+   "gobierno"
+  ]
+ },
+ "G0107": {
+  "nombre": "Whitefly",
+  "sectores": []
+ },
+ "G1014": {
+  "nombre": "LuminousMoth",
+  "sectores": [
+   "gobierno"
+  ]
+ },
+ "G1030": {
+  "nombre": "Agrius",
+  "sectores": []
+ },
+ "G1050": {
+  "nombre": "Water Galura",
+  "sectores": [
+   "financiero"
+  ]
+ },
+ "G0007": {
+  "nombre": "APT28",
+  "sectores": [
+   "defensa",
+   "energia"
+  ]
+ },
+ "G1026": {
+  "nombre": "Malteiro",
+  "sectores": [
+   "financiero"
+  ]
+ },
+ "G1013": {
+  "nombre": "Metador",
+  "sectores": [
+   "educacion",
+   "telco"
+  ]
+ },
+ "G1044": {
+  "nombre": "APT42",
+  "sectores": [
+   "tecnologia"
+  ]
+ },
+ "G1023": {
+  "nombre": "APT5",
+  "sectores": [
+   "defensa",
+   "telco"
+  ]
+ },
+ "G0117": {
+  "nombre": "Fox Kitten",
+  "sectores": [
+   "defensa",
+   "energia",
+   "gobierno",
+   "manufactura",
+   "salud",
+   "tecnologia"
+  ]
+ },
+ "G0048": {
+  "nombre": "RTM",
+  "sectores": [
+   "financiero"
+  ]
+ },
+ "G0005": {
+  "nombre": "APT12",
+  "sectores": [
+   "gobierno",
+   "medios"
+  ]
+ },
+ "G0099": {
+  "nombre": "APT-C-36",
+  "sectores": [
+   "energia",
+   "gobierno",
+   "manufactura"
+  ]
+ },
+ "G0029": {
+  "nombre": "Scarlet Mimic",
+  "sectores": [
+   "gobierno"
+  ]
+ },
+ "G0044": {
+  "nombre": "Winnti Group",
+  "sectores": [
+   "retail_hosteleria"
+  ]
+ },
+ "G0131": {
+  "nombre": "Tonto Team",
+  "sectores": [
+   "defensa",
+   "educacion",
+   "energia",
+   "gobierno",
+   "salud",
+   "tecnologia"
+  ]
+ },
+ "G0115": {
+  "nombre": "GOLD SOUTHFIELD",
+  "sectores": []
+ },
+ "G0032": {
+  "nombre": "Lazarus Group",
+  "sectores": [
+   "medios"
+  ]
+ },
+ "G1032": {
+  "nombre": "INC Ransom",
+  "sectores": [
+   "educacion",
+   "manufactura",
+   "salud"
+  ]
+ },
+ "G1006": {
+  "nombre": "Earth Lusca",
+  "sectores": [
+   "educacion",
+   "financiero",
+   "gobierno",
+   "medios",
+   "telco"
+  ]
+ },
+ "G0085": {
+  "nombre": "FIN4",
+  "sectores": [
+   "salud"
+  ]
+ },
+ "G0091": {
+  "nombre": "Silence",
+  "sectores": [
+   "financiero"
+  ]
+ },
+ "G0054": {
+  "nombre": "Sowbug",
+  "sectores": [
+   "gobierno"
+  ]
+ },
+ "G0028": {
+  "nombre": "Threat Group-1314",
+  "sectores": []
+ },
+ "G0076": {
+  "nombre": "Thrip",
+  "sectores": [
+   "defensa",
+   "telco"
+  ]
+ },
+ "G0023": {
+  "nombre": "APT16",
+  "sectores": []
+ },
+ "G1004": {
+  "nombre": "LAPSUS$",
+  "sectores": [
+   "educacion",
+   "energia",
+   "gobierno",
+   "manufactura",
+   "medios",
+   "salud",
+   "tecnologia",
+   "telco"
+  ]
+ },
+ "G0063": {
+  "nombre": "BlackOasis",
+  "sectores": [
+   "educacion",
+   "medios"
+  ]
+ },
+ "G0080": {
+  "nombre": "Cobalt Group",
+  "sectores": [
+   "financiero"
+  ]
+ },
+ "G0052": {
+  "nombre": "CopyKittens",
+  "sectores": []
+ },
+ "G0102": {
+  "nombre": "Wizard Spider",
+  "sectores": [
+   "salud"
+  ]
+ },
+ "G0021": {
+  "nombre": "Molerats",
+  "sectores": []
+ },
+ "G1047": {
+  "nombre": "Velvet Ant",
+  "sectores": []
+ },
+ "G0134": {
+  "nombre": "Transparent Tribe",
+  "sectores": [
+   "defensa",
+   "gobierno"
+  ]
+ },
+ "G0136": {
+  "nombre": "IndigoZebra",
+  "sectores": [
+   "gobierno"
+  ]
+ },
+ "G1036": {
+  "nombre": "Moonstone Sleet",
+  "sectores": []
+ },
+ "G0100": {
+  "nombre": "Inception",
+  "sectores": [
+   "gobierno"
+  ]
+ },
+ "G1055": {
+  "nombre": "VOID MANTICORE",
+  "sectores": [
+   "gobierno"
+  ]
+ },
+ "G1040": {
+  "nombre": "Play",
+  "sectores": [
+   "gobierno",
+   "medios",
+   "salud"
+  ]
+ },
+ "G0056": {
+  "nombre": "PROMETHIUM",
+  "sectores": []
+ },
+ "G0013": {
+  "nombre": "APT30",
+  "sectores": []
+ },
+ "G1001": {
+  "nombre": "HEXANE",
+  "sectores": [
+   "energia",
+   "telco",
+   "transporte"
+  ]
+ },
+ "G0017": {
+  "nombre": "DragonOK",
+  "sectores": []
+ },
+ "G1034": {
+  "nombre": "Daggerfly",
+  "sectores": [
+   "gobierno",
+   "telco"
+  ]
+ },
+ "G0075": {
+  "nombre": "Rancor",
+  "sectores": []
+ },
+ "G0090": {
+  "nombre": "WIRTE",
+  "sectores": [
+   "defensa",
+   "gobierno",
+   "tecnologia"
+  ]
+ },
+ "G0068": {
+  "nombre": "PLATINUM",
+  "sectores": []
+ },
+ "G0059": {
+  "nombre": "Magic Hound",
+  "sectores": [
+   "defensa",
+   "educacion",
+   "gobierno",
+   "medios"
+  ]
+ },
+ "G0130": {
+  "nombre": "Ajax Security Team",
+  "sectores": [
+   "defensa"
+  ]
+ },
+ "G0027": {
+  "nombre": "Threat Group-3390",
+  "sectores": [
+   "defensa",
+   "energia",
+   "gobierno",
+   "manufactura",
+   "tecnologia"
+  ]
+ },
+ "G0064": {
+  "nombre": "APT33",
+  "sectores": [
+   "energia",
+   "transporte"
+  ]
+ },
+ "G0051": {
+  "nombre": "FIN10",
+  "sectores": []
+ },
+ "G0061": {
+  "nombre": "FIN8",
+  "sectores": [
+   "financiero",
+   "medios",
+   "retail_hosteleria",
+   "tecnologia"
+  ]
+ },
+ "G1016": {
+  "nombre": "FIN13",
+  "sectores": [
+   "retail_hosteleria"
+  ]
+ },
+ "G0073": {
+  "nombre": "APT19",
+  "sectores": [
+   "defensa",
+   "educacion",
+   "energia",
+   "financiero",
+   "manufactura",
+   "salud",
+   "telco"
+  ]
+ },
+ "G0011": {
+  "nombre": "PittyTiger",
+  "sectores": []
+ },
+ "G0133": {
+  "nombre": "Nomadic Octopus",
+  "sectores": [
+   "gobierno"
+  ]
+ },
+ "G1056": {
+  "nombre": "TeamPCP",
+  "sectores": [
+   "financiero"
+  ]
+ },
+ "G1057": {
+  "nombre": "ShinyHunters",
+  "sectores": []
+ },
+ "G1058": {
+  "nombre": "The Gentlemen",
+  "sectores": []
+ },
+ "G1059": {
+  "nombre": "NIMBUS MANTICORE",
+  "sectores": [
+   "defensa",
+   "tecnologia",
+   "telco",
+   "transporte"
+  ]
+ }
+}
