@@ -10,7 +10,7 @@ Autor: Javier Díaz Evans · ORCID: [0009-0009-1798-947X](https://orcid.org/0009
 
 ## Cómo citar
 
-Díaz Evans, J. (2026). *Notas de investigación: IA aplicada a la ciberseguridad* (v0.1.5). Zenodo. https://doi.org/10.5281/zenodo.25232933
+Díaz Evans, J. (2026). *Notas de investigación: IA aplicada a la ciberseguridad* (v0.1.6). Zenodo. https://doi.org/10.5281/zenodo.25285643
 
 Para citar siempre la última versión, usa el DOI del conjunto: https://doi.org/10.5281/zenodo.25042356. GitHub ofrece también la cita en «Cite this repository» a partir de `CITATION.cff`.
 
@@ -31,7 +31,7 @@ Para citar siempre la última versión, usa el DOI del conjunto: https://doi.org
 | [2026-005](notas/2026-005-inventario-criptografico-pqc/nota.md) | Inventario criptográfico para migrar a poscuántica: qué ve la búsqueda de texto, qué ve el AST y qué no ve ninguno | [Cryptographic inventory for the post-quantum migration: what text search sees, what the AST sees, and what neither sees](notas/2026-005-inventario-criptografico-pqc/nota.en.md) | revisada | [10.5281/zenodo.25042357](https://doi.org/10.5281/zenodo.25042357) |
 | [2026-006](notas/2026-006-modelado-amenazas-mcp/nota.md) | Modelado de amenazas para servidores MCP: lo que un cliente puede saber de un servidor antes de usarlo | [Threat modeling MCP servers: what a client can know about a server before using it](notas/2026-006-modelado-amenazas-mcp/nota.en.md) | revisada | [10.5281/zenodo.25190359](https://doi.org/10.5281/zenodo.25190359) |
 | [2026-007](notas/2026-007-del-rag-al-kag-cti/nota.md) | Del RAG al KAG en inteligencia de amenazas: qué preguntas responde un grafo que no responde la búsqueda de pasajes | [From RAG to KAG in threat intelligence: which questions a graph answers that passage retrieval does not](notas/2026-007-del-rag-al-kag-cti/nota.en.md) | revisada | [10.5281/zenodo.25232933](https://doi.org/10.5281/zenodo.25232933) |
-| [2026-008](notas/2026-008-odm-operacion-unificada/nota.md) | ¿Miden trece métricas de resultado una operación de ciberseguridad unificada? Validez de contenido y de comportamiento de un índice compuesto para transformar un SOC | [Do thirteen outcome metrics measure a unified cybersecurity operation? Content and behavioral validity of a composite index for transforming a SOC](notas/2026-008-odm-operacion-unificada/nota.en.md) | revisada | — |
+| [2026-008](notas/2026-008-odm-operacion-unificada/nota.md) | ¿Miden trece métricas de resultado una operación de ciberseguridad unificada? Validez de contenido y de comportamiento de un índice compuesto para transformar un SOC | [Do thirteen outcome metrics measure a unified cybersecurity operation? Content and behavioral validity of a composite index for transforming a SOC](notas/2026-008-odm-operacion-unificada/nota.en.md) | revisada | [10.5281/zenodo.25285643](https://doi.org/10.5281/zenodo.25285643) |
 
 ## Licencias
 

@@ -11,7 +11,7 @@ palabras_clave: [outcome-driven metrics, security metrics, composite indicators,
 acm_ccs: ["Security and privacy → Systems security", "General and reference → Measurement", "General and reference → Metrics"]
 idiomas: [es, en]   # nota.md (original) y nota.en.md
 arxiv_categoria: cs.CR
-doi: ""
+doi: "10.5281/zenodo.25285643"
 datos:
   - nombre: Simulación sintética (semilla 20261215); sin datos de ninguna organización
     url: ""
