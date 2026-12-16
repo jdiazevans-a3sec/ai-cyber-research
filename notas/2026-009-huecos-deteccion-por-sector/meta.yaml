@@ -3,7 +3,7 @@ titulo: "¿Tiene cada sector sus propios huecos de detección? Cobertura de 7.02
 titulo_en: "Does each sector have its own detection gaps? Coverage of 7,028 public rules over the techniques of the ATT&CK groups that target each sector"
 version: "0.1"
 fecha: "2026-12-16"
-estado: borrador
+estado: revisada
 autores:
   - nombre: "Javier Díaz Evans"
     orcid: "https://orcid.org/0009-0009-1798-947X"
@@ -26,6 +26,6 @@ datos:
     url: https://github.com/elastic/detection-rules
     descarga: "2026-12-16"
 revision:
-  filtro_automatico: pendiente
-  revisor_humano: ""
-  fecha_revision: ""
+  filtro_automatico: verde (2026-12-16, 46 términos)
+  revisor_humano: "Javier Díaz Evans (autor; checklist completa)"
+  fecha_revision: "2026-12-16"

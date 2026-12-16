@@ -46,7 +46,7 @@ Para cada grupo vigente tomamos las técnicas que ATT&CK le asocia con una relac
 
 ATT&CK no tiene un campo de sector. Lo extraemos de la descripción de cada grupo con un diccionario de palabras clave para 12 sectores: financiero, telecomunicaciones, salud, gobierno, defensa, energía, educación e investigación, industria, tecnología, transporte, comercio y hostelería, y medios. Antes de buscar, quitamos frases que nombran a quien ataca o a una técnica y no a la víctima, como «patrocinado por el gobierno de», «Ministerio de Seguridad del Estado», «ingeniería social» o «tecnología operacional».
 
-El diccionario y las frases excluidas se ajustaron sobre una primera muestra de 40 pares (grupo, sector), en la que 33 eran correctos. Después lo comprobamos sobre una muestra nueva de 40 pares, con otra semilla: 38 correctos, una precisión del 95 % (IC 95 %, Wilson: 83–99 %). Los dos errores asignan un sector a partir de lo que el grupo roba o del vector que usa, no de a quién ataca. La muestra está en `experimento/muestra_sectores.csv`. El juicio de cada par lo hizo el asistente de IA; el autor lo revisa antes de pasar la nota a revisada. No medimos la exhaustividad: 49 de los 178 grupos (28 %) quedan sin sector porque su descripción no lo nombra.
+El diccionario y las frases excluidas se ajustaron sobre una primera muestra de 40 pares (grupo, sector), en la que 33 eran correctos. Después lo comprobamos sobre una muestra nueva de 40 pares, con otra semilla: 38 correctos, una precisión del 95 % (IC 95 %, Wilson: 83–99 %). Los dos errores asignan un sector a partir de lo que el grupo roba o del vector que usa, no de a quién ataca. La muestra está en `experimento/muestra_sectores.csv`. El juicio de cada par lo hizo el asistente de IA y el autor lo aceptó. No medimos la exhaustividad: 49 de los 178 grupos (28 %) quedan sin sector porque su descripción no lo nombra.
 
 ## 4.3 Cobertura
 
@@ -173,7 +173,7 @@ Con reglas públicas y ATT&CK 20.1, el sector no explica los huecos de detecció
 
 # Uso de IA
 
-El código del experimento y el borrador de la nota se escribieron con ayuda de un asistente de IA (Claude). El asistente juzgó la muestra de sectores. El autor revisa ese juicio, el método, las cifras y el texto antes de pasar la nota a revisada, y es responsable del contenido.
+El código del experimento y el borrador de la nota se escribieron con ayuda de un asistente de IA (Claude). El asistente juzgó la muestra de sectores y el autor aceptó ese juicio. El autor revisó el método, las cifras y el texto, y es responsable del contenido.
 
 # Referencias
 

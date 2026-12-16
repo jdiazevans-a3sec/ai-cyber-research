@@ -1,6 +1,6 @@
 """Muestra de 40 pares (grupo, sector) para comprobar a mano la extracción de sectores. Semilla 7, posterior al ajuste.
 
-El juicio (columna «correcto») lo hizo el asistente de IA leyendo el contexto; el autor lo revisa. Solo dos pares
+El juicio (columna «correcto») lo hizo el asistente de IA leyendo el contexto y el autor lo aceptó. Solo dos pares
 se juzgaron incorrectos: el sector sale de una frase que no describe a la víctima.
 """
 import csv, json, random, re, sys, importlib.util

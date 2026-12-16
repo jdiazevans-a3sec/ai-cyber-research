@@ -46,7 +46,7 @@ For each current group we take the techniques that ATT&CK links to it with a dir
 
 ATT&CK has no sector field. We extract it from each group's description with a keyword dictionary for 12 sectors: financial, telecommunications, healthcare, government, defense, energy, education and research, manufacturing, technology, transportation, retail and hospitality, and media. Before searching, we remove phrases that name the attacker or a technique and not the victim, such as "sponsored by the government of", "Ministry of State Security", "social engineering" or "operational technology".
 
-The dictionary and the excluded phrases were tuned on a first sample of 40 (group, sector) pairs, of which 33 were correct. We then checked it on a new sample of 40 pairs, with another seed: 38 correct, a precision of 95% (95% CI, Wilson: 83–99%). The two errors assign a sector from what the group steals or from the vector it uses, not from whom it targets. The sample is in `experimento/muestra_sectores.csv`. The AI assistant judged each pair; the author reviews those judgments before the note moves to reviewed. We did not measure recall: 49 of the 178 groups (28%) get no sector because their description does not name one.
+The dictionary and the excluded phrases were tuned on a first sample of 40 (group, sector) pairs, of which 33 were correct. We then checked it on a new sample of 40 pairs, with another seed: 38 correct, a precision of 95% (95% CI, Wilson: 83–99%). The two errors assign a sector from what the group steals or from the vector it uses, not from whom it targets. The sample is in `experimento/muestra_sectores.csv`. The AI assistant judged each pair and the author accepted those judgments. We did not measure recall: 49 of the 178 groups (28%) get no sector because their description does not name one.
 
 ## 4.3 Coverage
 
@@ -173,7 +173,7 @@ With public rules and ATT&CK 20.1, the sector does not explain detection gaps: t
 
 # Use of AI
 
-The experiment code and the draft of the note were written with the help of an AI assistant (Claude). The assistant judged the sector sample. The author reviews that judgment, the method, the figures and the text before the note moves to reviewed, and is responsible for the content.
+The experiment code and the draft of the note were written with the help of an AI assistant (Claude). The assistant judged the sector sample and the author accepted that judgment. The author reviewed the method, the figures and the text, and is responsible for the content.
 
 # References
 
