@@ -11,7 +11,7 @@ palabras_clave: [detection engineering, detection coverage, MITRE ATT&CK, Sigma,
 acm_ccs: ["Security and privacy → Intrusion/anomaly detection and malware mitigation", "Security and privacy → Systems security", "General and reference → Measurement"]
 idiomas: [es, en]   # nota.md (original) y nota.en.md
 arxiv_categoria: cs.CR
-doi: ""
+doi: "10.5281/zenodo.25287488"
 datos:
   - nombre: MITRE ATT&CK Enterprise 20.1 (STIX 2.1)
     url: https://github.com/mitre-attack/attack-stix-data
