@@ -1,0 +1,22 @@
+id: "2026-010"
+titulo: "Autonomía verificable: cuántos casos y qué prueba hacen falta para dar (y quitar) autonomía a un agente de seguridad"
+titulo_en: "Verifiable autonomy: how many cases and which test it takes to grant (and revoke) autonomy to a security agent"
+version: "0.1"
+fecha: "2026-12-17"
+estado: borrador
+autores:
+  - nombre: "Javier Díaz Evans"
+    orcid: "https://orcid.org/0009-0009-1798-947X"
+palabras_clave: [AI agents, autonomy, sequential testing, anytime-valid inference, SPRT, CUSUM, security operations, human oversight]
+acm_ccs: ["Security and privacy → Systems security", "Computing methodologies → Artificial intelligence", "Mathematics of computing → Hypothesis testing and confidence interval computation"]
+idiomas: [es, en]   # nota.md (original) y nota.en.md
+arxiv_categoria: cs.CR
+doi: ""
+datos:
+  - nombre: Simulación sintética (semilla 20261217); sin datos de ninguna organización
+    url: ""
+    descarga: ""
+revision:
+  filtro_automatico: pendiente
+  revisor_humano: ""
+  fecha_revision: ""
