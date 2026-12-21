@@ -3,7 +3,7 @@ titulo: "Autonomía verificable: cuántos casos y qué prueba hacen falta para d
 titulo_en: "Verifiable autonomy: how many cases and which test it takes to grant (and revoke) autonomy to a security agent"
 version: "0.1"
 fecha: "2026-12-17"
-estado: borrador
+estado: revisada
 autores:
   - nombre: "Javier Díaz Evans"
     orcid: "https://orcid.org/0009-0009-1798-947X"
@@ -17,6 +17,6 @@ datos:
     url: ""
     descarga: ""
 revision:
-  filtro_automatico: pendiente
-  revisor_humano: ""
-  fecha_revision: ""
+  filtro_automatico: verde (2026-12-21, 46 términos)
+  revisor_humano: "Javier Díaz Evans (autor; checklist completa)"
+  fecha_revision: "2026-12-21"
