@@ -11,7 +11,7 @@ palabras_clave: [AI agents, autonomy, sequential testing, anytime-valid inferenc
 acm_ccs: ["Security and privacy → Systems security", "Computing methodologies → Artificial intelligence", "Mathematics of computing → Hypothesis testing and confidence interval computation"]
 idiomas: [es, en]   # nota.md (original) y nota.en.md
 arxiv_categoria: cs.CR
-doi: ""
+doi: "10.5281/zenodo.25480035"
 datos:
   - nombre: Simulación sintética (semilla 20261217); sin datos de ninguna organización
     url: ""

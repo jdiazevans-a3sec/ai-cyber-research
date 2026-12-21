@@ -10,7 +10,7 @@ Autor: Javier Díaz Evans · ORCID: [0009-0009-1798-947X](https://orcid.org/0009
 
 ## Cómo citar
 
-Díaz Evans, J. (2026). *Notas de investigación: IA aplicada a la ciberseguridad* (v0.1.7). Zenodo. https://doi.org/10.5281/zenodo.25287488
+Díaz Evans, J. (2026). *Notas de investigación: IA aplicada a la ciberseguridad* (v0.1.8). Zenodo. https://doi.org/10.5281/zenodo.25480035
 
 Para citar siempre la última versión, usa el DOI del conjunto: https://doi.org/10.5281/zenodo.25042356. GitHub ofrece también la cita en «Cite this repository» a partir de `CITATION.cff`.
 
@@ -33,7 +33,7 @@ Para citar siempre la última versión, usa el DOI del conjunto: https://doi.org
 | [2026-007](notas/2026-007-del-rag-al-kag-cti/nota.md) | Del RAG al KAG en inteligencia de amenazas: qué preguntas responde un grafo que no responde la búsqueda de pasajes | [From RAG to KAG in threat intelligence: which questions a graph answers that passage retrieval does not](notas/2026-007-del-rag-al-kag-cti/nota.en.md) | revisada | [10.5281/zenodo.25232933](https://doi.org/10.5281/zenodo.25232933) |
 | [2026-008](notas/2026-008-odm-operacion-unificada/nota.md) | ¿Miden trece métricas de resultado una operación de ciberseguridad unificada? Validez de contenido y de comportamiento de un índice compuesto para transformar un SOC | [Do thirteen outcome metrics measure a unified cybersecurity operation? Content and behavioral validity of a composite index for transforming a SOC](notas/2026-008-odm-operacion-unificada/nota.en.md) | revisada | [10.5281/zenodo.25285643](https://doi.org/10.5281/zenodo.25285643) |
 | [2026-009](notas/2026-009-huecos-deteccion-por-sector/nota.md) | ¿Tiene cada sector sus propios huecos de detección? Cobertura de 7.028 reglas públicas sobre las técnicas de los grupos de ATT&CK que atacan cada sector | [Does each sector have its own detection gaps? Coverage of 7,028 public rules over the techniques of the ATT&CK groups that target each sector](notas/2026-009-huecos-deteccion-por-sector/nota.en.md) | revisada | [10.5281/zenodo.25287488](https://doi.org/10.5281/zenodo.25287488) |
-| [2026-010](notas/2026-010-autonomia-verificable/nota.md) | Autonomía verificable: cuántos casos y qué prueba hacen falta para dar (y quitar) autonomía a un agente de seguridad | [Verifiable autonomy: how many cases and which test it takes to grant (and revoke) autonomy to a security agent](notas/2026-010-autonomia-verificable/nota.en.md) | revisada | — |
+| [2026-010](notas/2026-010-autonomia-verificable/nota.md) | Autonomía verificable: cuántos casos y qué prueba hacen falta para dar (y quitar) autonomía a un agente de seguridad | [Verifiable autonomy: how many cases and which test it takes to grant (and revoke) autonomy to a security agent](notas/2026-010-autonomia-verificable/nota.en.md) | revisada | [10.5281/zenodo.25480035](https://doi.org/10.5281/zenodo.25480035) |
 
 ## Licencias
 
