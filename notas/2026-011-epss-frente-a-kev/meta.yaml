@@ -3,7 +3,7 @@ titulo: "EPSS frente a KEV: ¿avisa la probabilidad de explotación antes de que
 titulo_en: "EPSS versus KEV: does the exploitation probability warn before a vulnerability enters the catalog of exploited ones?"
 version: "0.1"
 fecha: "2026-12-22"
-estado: borrador
+estado: revisada
 autores:
   - nombre: "Javier Díaz Evans"
     orcid: "https://orcid.org/0009-0009-1798-947X"
@@ -20,6 +20,6 @@ datos:
     url: https://www.first.org/epss/data_stats
     descarga: "2026-12-22"
 revision:
-  filtro_automatico: ""
-  revisor_humano: ""
-  fecha_revision: ""
+  filtro_automatico: verde (2026-12-22, 46 términos)
+  revisor_humano: "Javier Díaz Evans (autor; checklist completa)"
+  fecha_revision: "2026-12-22"
