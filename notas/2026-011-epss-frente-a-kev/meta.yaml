@@ -11,7 +11,7 @@ palabras_clave: [EPSS, CISA KEV, vulnerability prioritization, exploit predictio
 acm_ccs: ["Security and privacy → Vulnerability management", "Security and privacy → Systems security", "Computing methodologies → Machine learning"]
 idiomas: [es, en]   # nota.md (original) y nota.en.md
 arxiv_categoria: cs.CR
-doi: ""
+doi: "10.5281/zenodo.25528782"
 datos:
   - nombre: CISA Known Exploited Vulnerabilities, catálogo 2026.12.18 (cisagov/kev-data, commit b1ef003)
     url: https://github.com/cisagov/kev-data
