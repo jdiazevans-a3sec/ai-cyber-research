@@ -1,0 +1,25 @@
+id: "2026-011"
+titulo: "EPSS frente a KEV: ¿avisa la probabilidad de explotación antes de que una vulnerabilidad entre en el catálogo de explotadas?"
+titulo_en: "EPSS versus KEV: does the exploitation probability warn before a vulnerability enters the catalog of exploited ones?"
+version: "0.1"
+fecha: "2026-12-22"
+estado: borrador
+autores:
+  - nombre: "Javier Díaz Evans"
+    orcid: "https://orcid.org/0009-0009-1798-947X"
+palabras_clave: [EPSS, CISA KEV, vulnerability prioritization, exploit prediction, exposure management, data leakage, evaluation]
+acm_ccs: ["Security and privacy → Vulnerability management", "Security and privacy → Systems security", "Computing methodologies → Machine learning"]
+idiomas: [es, en]   # nota.md (original) y nota.en.md
+arxiv_categoria: cs.CR
+doi: ""
+datos:
+  - nombre: CISA Known Exploited Vulnerabilities, catálogo 2026.12.18 (cisagov/kev-data, commit b1ef003)
+    url: https://github.com/cisagov/kev-data
+    descarga: "2026-12-22"
+  - nombre: FIRST EPSS, ficheros diarios (198 martes 2023-03-07…2026-12-15 y 440 vísperas de alta en KEV)
+    url: https://www.first.org/epss/data_stats
+    descarga: "2026-12-22"
+revision:
+  filtro_automatico: ""
+  revisor_humano: ""
+  fecha_revision: ""
