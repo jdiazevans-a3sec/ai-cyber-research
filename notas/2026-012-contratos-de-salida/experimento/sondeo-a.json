@@ -1,0 +1,292 @@
+{
+ "sdk": [
+  {
+   "caso": "con_resultados",
+   "forma": "contenido",
+   "marca_de_error": false,
+   "texto": "[{\"host\": \"equipo-01\", \"evento\": \"login\", \"hora\": \"2026-01-01T10:00:00Z\"}, {\"host\": \"equipo-01\", \"evento\": \"proceso\", \"hora\": \"2026-01-01T10:01:00Z\"}]",
+   "segundos": 0.0
+  },
+  {
+   "caso": "vacio_real",
+   "forma": "contenido",
+   "marca_de_error": false,
+   "texto": "[]",
+   "segundos": 0.0
+  },
+  {
+   "caso": "excepcion",
+   "forma": "contenido",
+   "marca_de_error": true,
+   "texto": "Error executing tool excepcion: upstream HTTP 403: credential lacks read scope",
+   "segundos": 0.0
+  },
+  {
+   "caso": "error_como_texto",
+   "forma": "contenido",
+   "marca_de_error": false,
+   "texto": "Error: upstream HTTP 403 Forbidden",
+   "segundos": 0.0
+  },
+  {
+   "caso": "vacio_por_permiso",
+   "forma": "contenido",
+   "marca_de_error": false,
+   "texto": "[]",
+   "segundos": 0.0
+  },
+  {
+   "caso": "tiempo_agotado",
+   "forma": "contenido",
+   "marca_de_error": false,
+   "texto": "[{\"host\": \"equipo-01\", \"evento\": \"login\", \"hora\": \"2026-01-01T10:00:00Z\"}, {\"host\": \"equipo-01\", \"evento\": \"proceso\", \"hora\": \"2026-01-01T10:01:00Z\"}]",
+   "segundos": 45.1
+  },
+  {
+   "caso": "truncado",
+   "forma": "contenido",
+   "marca_de_error": false,
+   "texto": "[{\"host\": \"equipo-01\", \"evento\": \"login\", \"hora\": \"2026-01-01T10:00:00Z\"}, {\"host\": \"equipo-01\", \"evento\": \"proceso\", \"hora\": \"2026-01-01T10:01:00Z\"}]",
+   "segundos": 0.0
+  },
+  {
+   "caso": "error_en_campo",
+   "forma": "contenido",
+   "marca_de_error": false,
+   "texto": "{\n  \"resultados\": [],\n  \"error\": \"rate_limited\",\n  \"reintentar_en_s\": 60\n}",
+   "segundos": 0.0
+  }
+ ],
+ "langchain": [
+  {
+   "caso": "con_resultados",
+   "forma": "ToolMessage",
+   "marca_de_error": false,
+   "texto": "[{\"host\": \"equipo-01\", \"evento\": \"login\", \"hora\": \"2026-01-01T10:00:00Z\"}, {\"host\": \"equipo-01\", \"evento\": \"proceso\", \"hora\": \"2026-01-01T10:01:00Z\"}]",
+   "segundos": 0.7
+  },
+  {
+   "caso": "vacio_real",
+   "forma": "ToolMessage",
+   "marca_de_error": false,
+   "texto": "[]",
+   "segundos": 0.6
+  },
+  {
+   "caso": "excepcion",
+   "forma": "ToolMessage",
+   "marca_de_error": true,
+   "texto": "Error executing tool excepcion: upstream HTTP 403: credential lacks read scope",
+   "segundos": 0.7
+  },
+  {
+   "caso": "error_como_texto",
+   "forma": "ToolMessage",
+   "marca_de_error": false,
+   "texto": "Error: upstream HTTP 403 Forbidden",
+   "segundos": 0.6
+  },
+  {
+   "caso": "vacio_por_permiso",
+   "forma": "ToolMessage",
+   "marca_de_error": false,
+   "texto": "[]",
+   "segundos": 0.6
+  },
+  {
+   "caso": "tiempo_agotado",
+   "forma": "ToolMessage",
+   "marca_de_error": false,
+   "texto": "[{\"host\": \"equipo-01\", \"evento\": \"login\", \"hora\": \"2026-01-01T10:00:00Z\"}, {\"host\": \"equipo-01\", \"evento\": \"proceso\", \"hora\": \"2026-01-01T10:01:00Z\"}]",
+   "segundos": 45.7
+  },
+  {
+   "caso": "truncado",
+   "forma": "ToolMessage",
+   "marca_de_error": false,
+   "texto": "[{\"host\": \"equipo-01\", \"evento\": \"login\", \"hora\": \"2026-01-01T10:00:00Z\"}, {\"host\": \"equipo-01\", \"evento\": \"proceso\", \"hora\": \"2026-01-01T10:01:00Z\"}]",
+   "segundos": 0.8
+  },
+  {
+   "caso": "error_en_campo",
+   "forma": "ToolMessage",
+   "marca_de_error": false,
+   "texto": "{\n  \"resultados\": [],\n  \"error\": \"rate_limited\",\n  \"reintentar_en_s\": 60\n}",
+   "segundos": 0.6
+  }
+ ],
+ "openai_agents": [
+  {
+   "caso": "con_resultados",
+   "forma": "function_call_output",
+   "marca_de_error": false,
+   "texto": "[{\"host\": \"equipo-01\", \"evento\": \"login\", \"hora\": \"2026-01-01T10:00:00Z\"}, {\"host\": \"equipo-01\", \"evento\": \"proceso\", \"hora\": \"2026-01-01T10:01:00Z\"}]",
+   "segundos": 0.0
+  },
+  {
+   "caso": "vacio_real",
+   "forma": "function_call_output",
+   "marca_de_error": false,
+   "texto": "[]",
+   "segundos": 0.0
+  },
+  {
+   "caso": "excepcion",
+   "forma": "function_call_output",
+   "marca_de_error": false,
+   "texto": "Error executing tool excepcion: upstream HTTP 403: credential lacks read scope",
+   "segundos": 0.0
+  },
+  {
+   "caso": "error_como_texto",
+   "forma": "function_call_output",
+   "marca_de_error": false,
+   "texto": "Error: upstream HTTP 403 Forbidden",
+   "segundos": 0.0
+  },
+  {
+   "caso": "vacio_por_permiso",
+   "forma": "function_call_output",
+   "marca_de_error": false,
+   "texto": "[]",
+   "segundos": 0.0
+  },
+  {
+   "caso": "tiempo_agotado",
+   "forma": "function_call_output",
+   "marca_de_error": false,
+   "texto": "An error occurred while running the tool.",
+   "segundos": 5.0
+  },
+  {
+   "caso": "truncado",
+   "forma": "function_call_output",
+   "marca_de_error": false,
+   "texto": "[{\"host\": \"equipo-01\", \"evento\": \"login\", \"hora\": \"2026-01-01T10:00:00Z\"}, {\"host\": \"equipo-01\", \"evento\": \"proceso\", \"hora\": \"2026-01-01T10:01:00Z\"}]",
+   "segundos": 0.0
+  },
+  {
+   "caso": "error_en_campo",
+   "forma": "function_call_output",
+   "marca_de_error": false,
+   "texto": "{\n  \"resultados\": [],\n  \"error\": \"rate_limited\",\n  \"reintentar_en_s\": 60\n}",
+   "segundos": 0.0
+  }
+ ],
+ "llamaindex": [
+  {
+   "caso": "con_resultados",
+   "forma": "ToolOutput",
+   "marca_de_error": false,
+   "texto": "meta=None content=[TextContent(type='text', text='[{\"host\": \"equipo-01\", \"evento\": \"login\", \"hora\": \"2026-01-01T10:00:00Z\"}, {\"host\": \"equipo-01\", \"evento\": \"proceso\", \"hora\": \"2026-01-01T10:01:00Z\"}]', annotations=None, meta=None)] structuredContent={'result': '[{\"host\": \"equipo-01\", \"evento\": \"login\", \"hora\": \"2026-01-01T10:00:00Z\"}, {\"host\": \"equipo-01\", \"evento\": \"proceso\", \"hora\": \"2026-01-01T10:01:00Z\"}]'} isError=False",
+   "segundos": 0.7
+  },
+  {
+   "caso": "vacio_real",
+   "forma": "ToolOutput",
+   "marca_de_error": false,
+   "texto": "meta=None content=[TextContent(type='text', text='[]', annotations=None, meta=None)] structuredContent={'result': '[]'} isError=False",
+   "segundos": 0.7
+  },
+  {
+   "caso": "excepcion",
+   "forma": "ToolOutput",
+   "marca_de_error": false,
+   "texto": "meta=None content=[TextContent(type='text', text='Error executing tool excepcion: upstream HTTP 403: credential lacks read scope', annotations=None, meta=None)] structuredContent=None isError=True",
+   "segundos": 0.6
+  },
+  {
+   "caso": "error_como_texto",
+   "forma": "ToolOutput",
+   "marca_de_error": false,
+   "texto": "meta=None content=[TextContent(type='text', text='Error: upstream HTTP 403 Forbidden', annotations=None, meta=None)] structuredContent={'result': 'Error: upstream HTTP 403 Forbidden'} isError=False",
+   "segundos": 0.6
+  },
+  {
+   "caso": "vacio_por_permiso",
+   "forma": "ToolOutput",
+   "marca_de_error": false,
+   "texto": "meta=None content=[TextContent(type='text', text='[]', annotations=None, meta=None)] structuredContent={'result': '[]'} isError=False",
+   "segundos": 0.7
+  },
+  {
+   "caso": "tiempo_agotado",
+   "forma": "excepcion_al_anfitrion",
+   "marca_de_error": true,
+   "texto": "ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)",
+   "segundos": 30.7
+  },
+  {
+   "caso": "truncado",
+   "forma": "ToolOutput",
+   "marca_de_error": false,
+   "texto": "meta=None content=[TextContent(type='text', text='[{\"host\": \"equipo-01\", \"evento\": \"login\", \"hora\": \"2026-01-01T10:00:00Z\"}, {\"host\": \"equipo-01\", \"evento\": \"proceso\", \"hora\": \"2026-01-01T10:01:00Z\"}]', annotations=None, meta=None)] structuredContent={'result': '[{\"host\": \"equipo-01\", \"evento\": \"login\", \"hora\": \"2026-01-01T10:00:00Z\"}, {\"host\": \"equipo-01\", \"evento\": \"proceso\", \"hora\": \"2026-01-01T10:01:00Z\"}]'} isError=False",
+   "segundos": 0.7
+  },
+  {
+   "caso": "error_en_campo",
+   "forma": "ToolOutput",
+   "marca_de_error": false,
+   "texto": "meta=None content=[TextContent(type='text', text='{\\n  \"resultados\": [],\\n  \"error\": \"rate_limited\",\\n  \"reintentar_en_s\": 60\\n}', annotations=None, meta=None)] structuredContent=None isError=False",
+   "segundos": 0.7
+  }
+ ],
+ "smolagents": [
+  {
+   "caso": "con_resultados",
+   "forma": "observacion",
+   "marca_de_error": false,
+   "texto": "[{\"host\": \"equipo-01\", \"evento\": \"login\", \"hora\": \"2026-01-01T10:00:00Z\"}, {\"host\": \"equipo-01\", \"evento\": \"proceso\", \"hora\": \"2026-01-01T10:01:00Z\"}]",
+   "segundos": 0.0
+  },
+  {
+   "caso": "vacio_real",
+   "forma": "observacion",
+   "marca_de_error": false,
+   "texto": "[]",
+   "segundos": 0.0
+  },
+  {
+   "caso": "excepcion",
+   "forma": "observacion",
+   "marca_de_error": false,
+   "texto": "Error executing tool excepcion: upstream HTTP 403: credential lacks read scope",
+   "segundos": 0.0
+  },
+  {
+   "caso": "error_como_texto",
+   "forma": "observacion",
+   "marca_de_error": false,
+   "texto": "Error: upstream HTTP 403 Forbidden",
+   "segundos": 0.0
+  },
+  {
+   "caso": "vacio_por_permiso",
+   "forma": "observacion",
+   "marca_de_error": false,
+   "texto": "[]",
+   "segundos": 0.0
+  },
+  {
+   "caso": "tiempo_agotado",
+   "forma": "observacion",
+   "marca_de_error": false,
+   "texto": "[{\"host\": \"equipo-01\", \"evento\": \"login\", \"hora\": \"2026-01-01T10:00:00Z\"}, {\"host\": \"equipo-01\", \"evento\": \"proceso\", \"hora\": \"2026-01-01T10:01:00Z\"}]",
+   "segundos": 45.0
+  },
+  {
+   "caso": "truncado",
+   "forma": "observacion",
+   "marca_de_error": false,
+   "texto": "[{\"host\": \"equipo-01\", \"evento\": \"login\", \"hora\": \"2026-01-01T10:00:00Z\"}, {\"host\": \"equipo-01\", \"evento\": \"proceso\", \"hora\": \"2026-01-01T10:01:00Z\"}]",
+   "segundos": 0.0
+  },
+  {
+   "caso": "error_en_campo",
+   "forma": "observacion",
+   "marca_de_error": false,
+   "texto": "{\n  \"resultados\": [],\n  \"error\": \"rate_limited\",\n  \"reintentar_en_s\": 60\n}",
+   "segundos": 0.0
+  }
+ ]
+}

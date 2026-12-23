@@ -1,0 +1,193 @@
+{
+ "parametros": {
+  "alertas": 200000,
+  "consultas": 3,
+  "p_maliciosa": 0.05,
+  "p_rastro": 0.5,
+  "p_ruido": 0.05,
+  "modos": {
+   "excepcion": 0.3,
+   "error_como_texto": 0.15,
+   "vacio_por_permiso": 0.15,
+   "tiempo_agotado": 0.15,
+   "truncado": 0.1,
+   "error_en_campo": 0.15
+  },
+  "p_truncado_oculta": 0.5,
+  "semilla": 20261223,
+  "q_palabras": {
+   "Linux": 0.505,
+   "OpenSSH": 1.0
+  }
+ },
+ "resultados": {
+  "f=0.01|solo_texto": {
+   "maliciosas_cerradas_por_10k": 62.2,
+   "cierres_por_10k": 8219.4,
+   "cierres_sin_fundamento_pct": 3.12,
+   "maliciosas_cerradas_pct": 12.42,
+   "escaladas_por_10k": 1780.6,
+   "escaladas_solo_por_fallo_por_10k": 0.0
+  },
+  "f=0.01|marca": {
+   "maliciosas_cerradas_por_10k": 61.1,
+   "cierres_por_10k": 8104.1,
+   "cierres_sin_fundamento_pct": 1.74,
+   "maliciosas_cerradas_pct": 12.19,
+   "escaladas_por_10k": 1896.0,
+   "escaladas_solo_por_fallo_por_10k": 115.3
+  },
+  "f=0.01|marca_y_texto|q=Linux": {
+   "maliciosas_cerradas_por_10k": 62.0,
+   "cierres_por_10k": 8033.6,
+   "cierres_sin_fundamento_pct": 0.83,
+   "maliciosas_cerradas_pct": 12.26,
+   "escaladas_por_10k": 1966.5,
+   "escaladas_solo_por_fallo_por_10k": 999.0
+  },
+  "f=0.01|marca_y_texto|q=OpenSSH": {
+   "maliciosas_cerradas_por_10k": 62.0,
+   "cierres_por_10k": 8033.6,
+   "cierres_sin_fundamento_pct": 0.83,
+   "maliciosas_cerradas_pct": 12.26,
+   "escaladas_por_10k": 1966.5,
+   "escaladas_solo_por_fallo_por_10k": 1965.2
+  },
+  "f=0.01|contrato": {
+   "maliciosas_cerradas_por_10k": 59.1,
+   "cierres_por_10k": 7962.9,
+   "cierres_sin_fundamento_pct": 0.0,
+   "maliciosas_cerradas_pct": 11.79,
+   "escaladas_por_10k": 2037.0,
+   "escaladas_solo_por_fallo_por_10k": 256.4
+  },
+  "f=0.05|solo_texto": {
+   "maliciosas_cerradas_por_10k": 76.1,
+   "cierres_por_10k": 8293.5,
+   "cierres_sin_fundamento_pct": 14.98,
+   "maliciosas_cerradas_pct": 15.26,
+   "escaladas_por_10k": 1706.5,
+   "escaladas_solo_por_fallo_por_10k": 0.0
+  },
+  "f=0.05|marca": {
+   "maliciosas_cerradas_por_10k": 66.7,
+   "cierres_por_10k": 7716.7,
+   "cierres_sin_fundamento_pct": 8.63,
+   "maliciosas_cerradas_pct": 13.37,
+   "escaladas_por_10k": 2283.3,
+   "escaladas_solo_por_fallo_por_10k": 576.8
+  },
+  "f=0.05|marca_y_texto|q=Linux": {
+   "maliciosas_cerradas_por_10k": 58.9,
+   "cierres_por_10k": 7341.1,
+   "cierres_sin_fundamento_pct": 3.98,
+   "maliciosas_cerradas_pct": 11.75,
+   "escaladas_por_10k": 2658.9,
+   "escaladas_solo_por_fallo_por_10k": 1718.0
+  },
+  "f=0.05|marca_y_texto|q=OpenSSH": {
+   "maliciosas_cerradas_por_10k": 58.9,
+   "cierres_por_10k": 7341.1,
+   "cierres_sin_fundamento_pct": 3.98,
+   "maliciosas_cerradas_pct": 11.75,
+   "escaladas_por_10k": 2658.9,
+   "escaladas_solo_por_fallo_por_10k": 2654.0
+  },
+  "f=0.05|contrato": {
+   "maliciosas_cerradas_por_10k": 56.8,
+   "cierres_por_10k": 7050.9,
+   "cierres_sin_fundamento_pct": 0.0,
+   "maliciosas_cerradas_pct": 11.38,
+   "escaladas_por_10k": 2949.1,
+   "escaladas_solo_por_fallo_por_10k": 1242.6
+  },
+  "f=0.1|solo_texto": {
+   "maliciosas_cerradas_por_10k": 81.5,
+   "cierres_por_10k": 8350.5,
+   "cierres_sin_fundamento_pct": 28.17,
+   "maliciosas_cerradas_pct": 16.32,
+   "escaladas_por_10k": 1649.5,
+   "escaladas_solo_por_fallo_por_10k": 0.0
+  },
+  "f=0.1|marca": {
+   "maliciosas_cerradas_por_10k": 63.4,
+   "cierres_por_10k": 7219.8,
+   "cierres_sin_fundamento_pct": 16.92,
+   "maliciosas_cerradas_pct": 12.68,
+   "escaladas_por_10k": 2780.2,
+   "escaladas_solo_por_fallo_por_10k": 1130.7
+  },
+  "f=0.1|marca_y_texto|q=Linux": {
+   "maliciosas_cerradas_por_10k": 54.1,
+   "cierres_por_10k": 6531.6,
+   "cierres_sin_fundamento_pct": 8.11,
+   "maliciosas_cerradas_pct": 10.83,
+   "escaladas_por_10k": 3468.4,
+   "escaladas_solo_por_fallo_por_10k": 2576.7
+  },
+  "f=0.1|marca_y_texto|q=OpenSSH": {
+   "maliciosas_cerradas_por_10k": 54.1,
+   "cierres_por_10k": 6531.6,
+   "cierres_sin_fundamento_pct": 8.11,
+   "maliciosas_cerradas_pct": 10.83,
+   "escaladas_por_10k": 3468.4,
+   "escaladas_solo_por_fallo_por_10k": 3458.2
+  },
+  "f=0.1|contrato": {
+   "maliciosas_cerradas_por_10k": 45.0,
+   "cierres_por_10k": 5998.1,
+   "cierres_sin_fundamento_pct": 0.0,
+   "maliciosas_cerradas_pct": 9.0,
+   "escaladas_por_10k": 4001.9,
+   "escaladas_solo_por_fallo_por_10k": 2352.3
+  },
+  "f=0.2|solo_texto": {
+   "maliciosas_cerradas_por_10k": 102.4,
+   "cierres_por_10k": 8503.5,
+   "cierres_sin_fundamento_pct": 50.24,
+   "maliciosas_cerradas_pct": 20.92,
+   "escaladas_por_10k": 1496.5,
+   "escaladas_solo_por_fallo_por_10k": 0.0
+  },
+  "f=0.2|marca": {
+   "maliciosas_cerradas_por_10k": 62.1,
+   "cierres_por_10k": 6313.9,
+   "cierres_sin_fundamento_pct": 32.98,
+   "maliciosas_cerradas_pct": 12.7,
+   "escaladas_por_10k": 3686.1,
+   "escaladas_solo_por_fallo_por_10k": 2189.6
+  },
+  "f=0.2|marca_y_texto|q=Linux": {
+   "maliciosas_cerradas_por_10k": 44.6,
+   "cierres_por_10k": 5113.4,
+   "cierres_sin_fundamento_pct": 17.28,
+   "maliciosas_cerradas_pct": 8.97,
+   "escaladas_por_10k": 4886.6,
+   "escaladas_solo_por_fallo_por_10k": 4075.1
+  },
+  "f=0.2|marca_y_texto|q=OpenSSH": {
+   "maliciosas_cerradas_por_10k": 44.6,
+   "cierres_por_10k": 5113.4,
+   "cierres_sin_fundamento_pct": 17.28,
+   "maliciosas_cerradas_pct": 8.97,
+   "escaladas_por_10k": 4886.6,
+   "escaladas_solo_por_fallo_por_10k": 4864.2
+  },
+  "f=0.2|contrato": {
+   "maliciosas_cerradas_por_10k": 31.2,
+   "cierres_por_10k": 4231.6,
+   "cierres_sin_fundamento_pct": 0.0,
+   "maliciosas_cerradas_pct": 6.37,
+   "escaladas_por_10k": 5768.4,
+   "escaladas_solo_por_fallo_por_10k": 4271.9
+  }
+ },
+ "referencia_sin_fallos": {
+  "maliciosas_cerradas_por_10k": 59.6,
+  "cierres_por_10k": 8203.1,
+  "cierres_sin_fundamento_pct": 0.0,
+  "maliciosas_cerradas_pct": 11.91,
+  "escaladas_por_10k": 1796.9,
+  "escaladas_solo_por_fallo_por_10k": 0.0
+ }
+}

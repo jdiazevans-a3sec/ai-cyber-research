@@ -1,0 +1,60 @@
+{
+ "pydantic_ai": [
+  {
+   "caso": "con_resultados",
+   "forma": "ToolReturnPart",
+   "marca_de_error": false,
+   "texto": "{\"contrato\": \"salida/1\", \"estado\": \"ok\", \"motivo\": null, \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 2, \"total\": 2}, \"resultados\": [{\"host\": \"equipo-01\", \"evento\": \"login\", \"hora\": \"2026-01-01T10:00:00Z\"}, {\"host\": \"equipo-01\", \"evento\": \"proceso\", \"hora\": \"2026-01-01T10:01:00Z\"}]}",
+   "segundos": 0.1
+  },
+  {
+   "caso": "vacio_real",
+   "forma": "ToolReturnPart",
+   "marca_de_error": false,
+   "texto": "{\"contrato\": \"salida/1\", \"estado\": \"vacio\", \"motivo\": null, \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 0, \"total\": 0}, \"resultados\": []}",
+   "segundos": 0.0
+  },
+  {
+   "caso": "excepcion",
+   "forma": "ToolReturnPart",
+   "marca_de_error": false,
+   "texto": "{\"contrato\": \"salida/1\", \"estado\": \"error\", \"motivo\": \"proveedor\", \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 0, \"total\": 0}, \"resultados\": []}",
+   "segundos": 0.0
+  },
+  {
+   "caso": "error_como_texto",
+   "forma": "ToolReturnPart",
+   "marca_de_error": false,
+   "texto": "{\"contrato\": \"salida/1\", \"estado\": \"error\", \"motivo\": \"permiso\", \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 0, \"total\": 0}, \"resultados\": []}",
+   "segundos": 0.0
+  },
+  {
+   "caso": "vacio_por_permiso",
+   "forma": "ToolReturnPart",
+   "marca_de_error": false,
+   "texto": "{\"contrato\": \"salida/1\", \"estado\": \"no_medible\", \"motivo\": \"permiso\", \"cobertura\": {\"fuentes_consultadas\": [], \"fuentes_omitidas\": [\"siem\"], \"devueltos\": 0, \"total\": 0}, \"resultados\": []}",
+   "segundos": 0.0
+  },
+  {
+   "caso": "tiempo_agotado",
+   "forma": "ToolReturnPart",
+   "marca_de_error": false,
+   "texto": "{\"contrato\": \"salida/1\", \"estado\": \"error\", \"motivo\": \"tiempo_agotado\", \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 0, \"total\": 0}, \"resultados\": []}",
+   "segundos": 2.0
+  },
+  {
+   "caso": "truncado",
+   "forma": "ToolReturnPart",
+   "marca_de_error": false,
+   "texto": "{\"contrato\": \"salida/1\", \"estado\": \"parcial\", \"motivo\": \"limite\", \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 2, \"total\": 5000}, \"resultados\": [{\"host\": \"equipo-01\", \"evento\": \"login\", \"hora\": \"2026-01-01T10:00:00Z\"}, {\"host\": \"equipo-01\", \"evento\": \"proceso\", \"hora\": \"2026-01-01T10:01:00Z\"}]}",
+   "segundos": 0.0
+  },
+  {
+   "caso": "error_en_campo",
+   "forma": "ToolReturnPart",
+   "marca_de_error": false,
+   "texto": "{\"contrato\": \"salida/1\", \"estado\": \"error\", \"motivo\": \"cuota\", \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 0, \"total\": 0}, \"resultados\": []}",
+   "segundos": 0.0
+  }
+ ]
+}

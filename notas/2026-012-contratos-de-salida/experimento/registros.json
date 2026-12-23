@@ -1,0 +1,178 @@
+{
+ "Android": {
+  "n": 2000,
+  "amplio": {
+   "lineas": 0.0,
+   "paginas_10": 0.0
+  },
+  "al_inicio_del_mensaje": {
+   "lineas": 0.0,
+   "paginas_10": 0.0
+  }
+ },
+ "Apache": {
+  "n": 2000,
+  "amplio": {
+   "lineas": 0.2975,
+   "paginas_10": 0.95
+  },
+  "al_inicio_del_mensaje": {
+   "lineas": 0.0,
+   "paginas_10": 0.0
+  }
+ },
+ "BGL": {
+  "n": 2000,
+  "amplio": {
+   "lineas": 0.294,
+   "paginas_10": 0.6
+  },
+  "al_inicio_del_mensaje": {
+   "lineas": 0.044,
+   "paginas_10": 0.16
+  }
+ },
+ "HDFS": {
+  "n": 2000,
+  "amplio": {
+   "lineas": 0.04,
+   "paginas_10": 0.1
+  },
+  "al_inicio_del_mensaje": {
+   "lineas": 0.0,
+   "paginas_10": 0.0
+  }
+ },
+ "HPC": {
+  "n": 2000,
+  "amplio": {
+   "lineas": 0.2495,
+   "paginas_10": 0.265
+  },
+  "al_inicio_del_mensaje": {
+   "lineas": 0.0,
+   "paginas_10": 0.0
+  }
+ },
+ "Hadoop": {
+  "n": 2000,
+  "amplio": {
+   "lineas": 0.247,
+   "paginas_10": 0.585
+  },
+  "al_inicio_del_mensaje": {
+   "lineas": 0.2375,
+   "paginas_10": 0.57
+  }
+ },
+ "HealthApp": {
+  "n": 2000,
+  "amplio": {
+   "lineas": 0.002,
+   "paginas_10": 0.01
+  },
+  "al_inicio_del_mensaje": {
+   "lineas": 0.0,
+   "paginas_10": 0.0
+  }
+ },
+ "Linux": {
+  "n": 2000,
+  "amplio": {
+   "lineas": 0.2705,
+   "paginas_10": 0.505
+  },
+  "al_inicio_del_mensaje": {
+   "lineas": 0.0005,
+   "paginas_10": 0.005
+  }
+ },
+ "Mac": {
+  "n": 2000,
+  "amplio": {
+   "lineas": 0.144,
+   "paginas_10": 0.585
+  },
+  "al_inicio_del_mensaje": {
+   "lineas": 0.009,
+   "paginas_10": 0.075
+  }
+ },
+ "OpenSSH": {
+  "n": 2000,
+  "amplio": {
+   "lineas": 0.695,
+   "paginas_10": 1.0
+  },
+  "al_inicio_del_mensaje": {
+   "lineas": 0.2845,
+   "paginas_10": 0.995
+  }
+ },
+ "OpenStack": {
+  "n": 2000,
+  "amplio": {
+   "lineas": 0.0105,
+   "paginas_10": 0.105
+  },
+  "al_inicio_del_mensaje": {
+   "lineas": 0.0,
+   "paginas_10": 0.0
+  }
+ },
+ "Proxifier": {
+  "n": 2000,
+  "amplio": {
+   "lineas": 0.0485,
+   "paginas_10": 0.185
+  },
+  "al_inicio_del_mensaje": {
+   "lineas": 0.0,
+   "paginas_10": 0.0
+  }
+ },
+ "Spark": {
+  "n": 2000,
+  "amplio": {
+   "lineas": 0.0,
+   "paginas_10": 0.0
+  },
+  "al_inicio_del_mensaje": {
+   "lineas": 0.0,
+   "paginas_10": 0.0
+  }
+ },
+ "Thunderbird": {
+  "n": 2000,
+  "amplio": {
+   "lineas": 0.0275,
+   "paginas_10": 0.085
+  },
+  "al_inicio_del_mensaje": {
+   "lineas": 0.0005,
+   "paginas_10": 0.005
+  }
+ },
+ "Windows": {
+  "n": 2000,
+  "amplio": {
+   "lineas": 0.125,
+   "paginas_10": 0.42
+  },
+  "al_inicio_del_mensaje": {
+   "lineas": 0.002,
+   "paginas_10": 0.01
+  }
+ },
+ "Zookeeper": {
+  "n": 2000,
+  "amplio": {
+   "lineas": 0.236,
+   "paginas_10": 0.91
+  },
+  "al_inicio_del_mensaje": {
+   "lineas": 0.0,
+   "paginas_10": 0.0
+  }
+ }
+}

@@ -1,0 +1,28 @@
+id: "2026-012"
+titulo: "Cuando el fallo parece un «no hay nada»: qué recibe un agente si su herramienta falla, y un contrato de salida que lo distingue"
+titulo_en: "When failure looks like \"nothing found\": what an agent receives when its tool fails, and an output contract that tells them apart"
+version: "0.1"
+fecha: "2026-12-23"
+estado: borrador
+autores:
+  - nombre: "Javier Díaz Evans"
+    orcid: "https://orcid.org/0009-0009-1798-947X"
+palabras_clave: [AI agents, tool use, Model Context Protocol, error handling, output contracts, fail-safe defaults, security operations]
+acm_ccs: ["Security and privacy → Systems security", "Computing methodologies → Artificial intelligence", "Software and its engineering → Error handling and recovery"]
+idiomas: [es, en]   # nota.md (original) y nota.en.md
+arxiv_categoria: cs.CR
+doi: ""
+datos:
+  - nombre: Servidor MCP sintético (8 respuestas) y simulación de triaje (semilla 20261223); sin datos de ninguna organización
+    url: ""
+    descarga: ""
+  - nombre: Clientes MCP públicos con versiones fijadas (requisitos-a.txt, requisitos-b.txt)
+    url: https://pypi.org
+    descarga: "2026-12-23"
+  - nombre: Loghub, 16 muestras de 2.000 líneas (commit dd61d09); solo se publican recuentos
+    url: https://github.com/logpai/loghub
+    descarga: "2026-12-23"
+revision:
+  filtro_automatico: ""
+  revisor_humano: ""
+  fecha_revision: ""

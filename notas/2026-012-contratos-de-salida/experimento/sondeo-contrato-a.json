@@ -1,0 +1,292 @@
+{
+ "sdk": [
+  {
+   "caso": "con_resultados",
+   "forma": "contenido",
+   "marca_de_error": false,
+   "texto": "{\"contrato\": \"salida/1\", \"estado\": \"ok\", \"motivo\": null, \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 2, \"total\": 2}, \"resultados\": [{\"host\": \"equipo-01\", \"evento\": \"login\", \"hora\": \"2026-01-01T10:00:00Z\"}, {\"host\": \"equipo-01\", \"evento\": \"proceso\", \"hora\": \"2026-01-01T10:01:00Z\"}]}",
+   "segundos": 0.0
+  },
+  {
+   "caso": "vacio_real",
+   "forma": "contenido",
+   "marca_de_error": false,
+   "texto": "{\"contrato\": \"salida/1\", \"estado\": \"vacio\", \"motivo\": null, \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 0, \"total\": 0}, \"resultados\": []}",
+   "segundos": 0.0
+  },
+  {
+   "caso": "excepcion",
+   "forma": "contenido",
+   "marca_de_error": false,
+   "texto": "{\"contrato\": \"salida/1\", \"estado\": \"error\", \"motivo\": \"proveedor\", \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 0, \"total\": 0}, \"resultados\": []}",
+   "segundos": 0.0
+  },
+  {
+   "caso": "error_como_texto",
+   "forma": "contenido",
+   "marca_de_error": false,
+   "texto": "{\"contrato\": \"salida/1\", \"estado\": \"error\", \"motivo\": \"permiso\", \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 0, \"total\": 0}, \"resultados\": []}",
+   "segundos": 0.0
+  },
+  {
+   "caso": "vacio_por_permiso",
+   "forma": "contenido",
+   "marca_de_error": false,
+   "texto": "{\"contrato\": \"salida/1\", \"estado\": \"no_medible\", \"motivo\": \"permiso\", \"cobertura\": {\"fuentes_consultadas\": [], \"fuentes_omitidas\": [\"siem\"], \"devueltos\": 0, \"total\": 0}, \"resultados\": []}",
+   "segundos": 0.0
+  },
+  {
+   "caso": "tiempo_agotado",
+   "forma": "contenido",
+   "marca_de_error": false,
+   "texto": "{\"contrato\": \"salida/1\", \"estado\": \"error\", \"motivo\": \"tiempo_agotado\", \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 0, \"total\": 0}, \"resultados\": []}",
+   "segundos": 2.0
+  },
+  {
+   "caso": "truncado",
+   "forma": "contenido",
+   "marca_de_error": false,
+   "texto": "{\"contrato\": \"salida/1\", \"estado\": \"parcial\", \"motivo\": \"limite\", \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 2, \"total\": 5000}, \"resultados\": [{\"host\": \"equipo-01\", \"evento\": \"login\", \"hora\": \"2026-01-01T10:00:00Z\"}, {\"host\": \"equipo-01\", \"evento\": \"proceso\", \"hora\": \"2026-01-01T10:01:00Z\"}]}",
+   "segundos": 0.0
+  },
+  {
+   "caso": "error_en_campo",
+   "forma": "contenido",
+   "marca_de_error": false,
+   "texto": "{\"contrato\": \"salida/1\", \"estado\": \"error\", \"motivo\": \"cuota\", \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 0, \"total\": 0}, \"resultados\": []}",
+   "segundos": 0.0
+  }
+ ],
+ "langchain": [
+  {
+   "caso": "con_resultados",
+   "forma": "ToolMessage",
+   "marca_de_error": false,
+   "texto": "{\"contrato\": \"salida/1\", \"estado\": \"ok\", \"motivo\": null, \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 2, \"total\": 2}, \"resultados\": [{\"host\": \"equipo-01\", \"evento\": \"login\", \"hora\": \"2026-01-01T10:00:00Z\"}, {\"host\": \"equipo-01\", \"evento\": \"proceso\", \"hora\": \"2026-01-01T10:01:00Z\"}]}",
+   "segundos": 0.6
+  },
+  {
+   "caso": "vacio_real",
+   "forma": "ToolMessage",
+   "marca_de_error": false,
+   "texto": "{\"contrato\": \"salida/1\", \"estado\": \"vacio\", \"motivo\": null, \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 0, \"total\": 0}, \"resultados\": []}",
+   "segundos": 0.6
+  },
+  {
+   "caso": "excepcion",
+   "forma": "ToolMessage",
+   "marca_de_error": false,
+   "texto": "{\"contrato\": \"salida/1\", \"estado\": \"error\", \"motivo\": \"proveedor\", \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 0, \"total\": 0}, \"resultados\": []}",
+   "segundos": 0.5
+  },
+  {
+   "caso": "error_como_texto",
+   "forma": "ToolMessage",
+   "marca_de_error": false,
+   "texto": "{\"contrato\": \"salida/1\", \"estado\": \"error\", \"motivo\": \"permiso\", \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 0, \"total\": 0}, \"resultados\": []}",
+   "segundos": 0.6
+  },
+  {
+   "caso": "vacio_por_permiso",
+   "forma": "ToolMessage",
+   "marca_de_error": false,
+   "texto": "{\"contrato\": \"salida/1\", \"estado\": \"no_medible\", \"motivo\": \"permiso\", \"cobertura\": {\"fuentes_consultadas\": [], \"fuentes_omitidas\": [\"siem\"], \"devueltos\": 0, \"total\": 0}, \"resultados\": []}",
+   "segundos": 0.6
+  },
+  {
+   "caso": "tiempo_agotado",
+   "forma": "ToolMessage",
+   "marca_de_error": false,
+   "texto": "{\"contrato\": \"salida/1\", \"estado\": \"error\", \"motivo\": \"tiempo_agotado\", \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 0, \"total\": 0}, \"resultados\": []}",
+   "segundos": 2.7
+  },
+  {
+   "caso": "truncado",
+   "forma": "ToolMessage",
+   "marca_de_error": false,
+   "texto": "{\"contrato\": \"salida/1\", \"estado\": \"parcial\", \"motivo\": \"limite\", \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 2, \"total\": 5000}, \"resultados\": [{\"host\": \"equipo-01\", \"evento\": \"login\", \"hora\": \"2026-01-01T10:00:00Z\"}, {\"host\": \"equipo-01\", \"evento\": \"proceso\", \"hora\": \"2026-01-01T10:01:00Z\"}]}",
+   "segundos": 0.5
+  },
+  {
+   "caso": "error_en_campo",
+   "forma": "ToolMessage",
+   "marca_de_error": false,
+   "texto": "{\"contrato\": \"salida/1\", \"estado\": \"error\", \"motivo\": \"cuota\", \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 0, \"total\": 0}, \"resultados\": []}",
+   "segundos": 0.6
+  }
+ ],
+ "openai_agents": [
+  {
+   "caso": "con_resultados",
+   "forma": "function_call_output",
+   "marca_de_error": false,
+   "texto": "{\"contrato\": \"salida/1\", \"estado\": \"ok\", \"motivo\": null, \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 2, \"total\": 2}, \"resultados\": [{\"host\": \"equipo-01\", \"evento\": \"login\", \"hora\": \"2026-01-01T10:00:00Z\"}, {\"host\": \"equipo-01\", \"evento\": \"proceso\", \"hora\": \"2026-01-01T10:01:00Z\"}]}",
+   "segundos": 0.0
+  },
+  {
+   "caso": "vacio_real",
+   "forma": "function_call_output",
+   "marca_de_error": false,
+   "texto": "{\"contrato\": \"salida/1\", \"estado\": \"vacio\", \"motivo\": null, \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 0, \"total\": 0}, \"resultados\": []}",
+   "segundos": 0.0
+  },
+  {
+   "caso": "excepcion",
+   "forma": "function_call_output",
+   "marca_de_error": false,
+   "texto": "{\"contrato\": \"salida/1\", \"estado\": \"error\", \"motivo\": \"proveedor\", \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 0, \"total\": 0}, \"resultados\": []}",
+   "segundos": 0.0
+  },
+  {
+   "caso": "error_como_texto",
+   "forma": "function_call_output",
+   "marca_de_error": false,
+   "texto": "{\"contrato\": \"salida/1\", \"estado\": \"error\", \"motivo\": \"permiso\", \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 0, \"total\": 0}, \"resultados\": []}",
+   "segundos": 0.0
+  },
+  {
+   "caso": "vacio_por_permiso",
+   "forma": "function_call_output",
+   "marca_de_error": false,
+   "texto": "{\"contrato\": \"salida/1\", \"estado\": \"no_medible\", \"motivo\": \"permiso\", \"cobertura\": {\"fuentes_consultadas\": [], \"fuentes_omitidas\": [\"siem\"], \"devueltos\": 0, \"total\": 0}, \"resultados\": []}",
+   "segundos": 0.0
+  },
+  {
+   "caso": "tiempo_agotado",
+   "forma": "function_call_output",
+   "marca_de_error": false,
+   "texto": "{\"contrato\": \"salida/1\", \"estado\": \"error\", \"motivo\": \"tiempo_agotado\", \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 0, \"total\": 0}, \"resultados\": []}",
+   "segundos": 2.0
+  },
+  {
+   "caso": "truncado",
+   "forma": "function_call_output",
+   "marca_de_error": false,
+   "texto": "{\"contrato\": \"salida/1\", \"estado\": \"parcial\", \"motivo\": \"limite\", \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 2, \"total\": 5000}, \"resultados\": [{\"host\": \"equipo-01\", \"evento\": \"login\", \"hora\": \"2026-01-01T10:00:00Z\"}, {\"host\": \"equipo-01\", \"evento\": \"proceso\", \"hora\": \"2026-01-01T10:01:00Z\"}]}",
+   "segundos": 0.0
+  },
+  {
+   "caso": "error_en_campo",
+   "forma": "function_call_output",
+   "marca_de_error": false,
+   "texto": "{\"contrato\": \"salida/1\", \"estado\": \"error\", \"motivo\": \"cuota\", \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 0, \"total\": 0}, \"resultados\": []}",
+   "segundos": 0.0
+  }
+ ],
+ "llamaindex": [
+  {
+   "caso": "con_resultados",
+   "forma": "ToolOutput",
+   "marca_de_error": false,
+   "texto": "meta=None content=[TextContent(type='text', text='{\"contrato\": \"salida/1\", \"estado\": \"ok\", \"motivo\": null, \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 2, \"total\": 2}, \"resultados\": [{\"host\": \"equipo-01\", \"evento\": \"login\", \"hora\": \"2026-01-01T10:00:00Z\"}, {\"host\": \"equipo-01\", \"evento\": \"proceso\", \"hora\": \"2026-01-01T10:01:00Z\"}]}', annotations=None, meta=None)] structuredContent={'result': '{\"contrato\": \"salida/1\", \"estado\": \"ok\", \"motivo\": null, \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 2, \"total\": 2}, \"resultados\": [{\"host\": \"equipo-01\", \"evento\": \"login\", \"hora\": \"2026-01-01T10:00:00Z\"}, {\"host\": \"equipo-01\", \"evento\": \"proceso\", \"hora\": \"2026-01-01T10:01:00Z\"}]}'} isError=False",
+   "segundos": 0.7
+  },
+  {
+   "caso": "vacio_real",
+   "forma": "ToolOutput",
+   "marca_de_error": false,
+   "texto": "meta=None content=[TextContent(type='text', text='{\"contrato\": \"salida/1\", \"estado\": \"vacio\", \"motivo\": null, \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 0, \"total\": 0}, \"resultados\": []}', annotations=None, meta=None)] structuredContent={'result': '{\"contrato\": \"salida/1\", \"estado\": \"vacio\", \"motivo\": null, \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 0, \"total\": 0}, \"resultados\": []}'} isError=False",
+   "segundos": 0.7
+  },
+  {
+   "caso": "excepcion",
+   "forma": "ToolOutput",
+   "marca_de_error": false,
+   "texto": "meta=None content=[TextContent(type='text', text='{\"contrato\": \"salida/1\", \"estado\": \"error\", \"motivo\": \"proveedor\", \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 0, \"total\": 0}, \"resultados\": []}', annotations=None, meta=None)] structuredContent={'result': '{\"contrato\": \"salida/1\", \"estado\": \"error\", \"motivo\": \"proveedor\", \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 0, \"total\": 0}, \"resultados\": []}'} isError=False",
+   "segundos": 0.5
+  },
+  {
+   "caso": "error_como_texto",
+   "forma": "ToolOutput",
+   "marca_de_error": false,
+   "texto": "meta=None content=[TextContent(type='text', text='{\"contrato\": \"salida/1\", \"estado\": \"error\", \"motivo\": \"permiso\", \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 0, \"total\": 0}, \"resultados\": []}', annotations=None, meta=None)] structuredContent={'result': '{\"contrato\": \"salida/1\", \"estado\": \"error\", \"motivo\": \"permiso\", \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 0, \"total\": 0}, \"resultados\": []}'} isError=False",
+   "segundos": 0.7
+  },
+  {
+   "caso": "vacio_por_permiso",
+   "forma": "ToolOutput",
+   "marca_de_error": false,
+   "texto": "meta=None content=[TextContent(type='text', text='{\"contrato\": \"salida/1\", \"estado\": \"no_medible\", \"motivo\": \"permiso\", \"cobertura\": {\"fuentes_consultadas\": [], \"fuentes_omitidas\": [\"siem\"], \"devueltos\": 0, \"total\": 0}, \"resultados\": []}', annotations=None, meta=None)] structuredContent={'result': '{\"contrato\": \"salida/1\", \"estado\": \"no_medible\", \"motivo\": \"permiso\", \"cobertura\": {\"fuentes_consultadas\": [], \"fuentes_omitidas\": [\"siem\"], \"devueltos\": 0, \"total\": 0}, \"resultados\": []}'} isError=False",
+   "segundos": 0.7
+  },
+  {
+   "caso": "tiempo_agotado",
+   "forma": "ToolOutput",
+   "marca_de_error": false,
+   "texto": "meta=None content=[TextContent(type='text', text='{\"contrato\": \"salida/1\", \"estado\": \"error\", \"motivo\": \"tiempo_agotado\", \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 0, \"total\": 0}, \"resultados\": []}', annotations=None, meta=None)] structuredContent={'result': '{\"contrato\": \"salida/1\", \"estado\": \"error\", \"motivo\": \"tiempo_agotado\", \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 0, \"total\": 0}, \"resultados\": []}'} isError=False",
+   "segundos": 2.8
+  },
+  {
+   "caso": "truncado",
+   "forma": "ToolOutput",
+   "marca_de_error": false,
+   "texto": "meta=None content=[TextContent(type='text', text='{\"contrato\": \"salida/1\", \"estado\": \"parcial\", \"motivo\": \"limite\", \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 2, \"total\": 5000}, \"resultados\": [{\"host\": \"equipo-01\", \"evento\": \"login\", \"hora\": \"2026-01-01T10:00:00Z\"}, {\"host\": \"equipo-01\", \"evento\": \"proceso\", \"hora\": \"2026-01-01T10:01:00Z\"}]}', annotations=None, meta=None)] structuredContent={'result': '{\"contrato\": \"salida/1\", \"estado\": \"parcial\", \"motivo\": \"limite\", \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 2, \"total\": 5000}, \"resultados\": [{\"host\": \"equipo-01\", \"evento\": \"login\", \"hora\": \"2026-01-01T10:00:00Z\"}, {\"host\": \"equipo-01\", \"evento\": \"proceso\", \"hora\": \"2026-01-01T10:01:00Z\"}]}'} isError=False",
+   "segundos": 0.6
+  },
+  {
+   "caso": "error_en_campo",
+   "forma": "ToolOutput",
+   "marca_de_error": false,
+   "texto": "meta=None content=[TextContent(type='text', text='{\"contrato\": \"salida/1\", \"estado\": \"error\", \"motivo\": \"cuota\", \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 0, \"total\": 0}, \"resultados\": []}', annotations=None, meta=None)] structuredContent={'result': '{\"contrato\": \"salida/1\", \"estado\": \"error\", \"motivo\": \"cuota\", \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 0, \"total\": 0}, \"resultados\": []}'} isError=False",
+   "segundos": 0.8
+  }
+ ],
+ "smolagents": [
+  {
+   "caso": "con_resultados",
+   "forma": "observacion",
+   "marca_de_error": false,
+   "texto": "{\"contrato\": \"salida/1\", \"estado\": \"ok\", \"motivo\": null, \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 2, \"total\": 2}, \"resultados\": [{\"host\": \"equipo-01\", \"evento\": \"login\", \"hora\": \"2026-01-01T10:00:00Z\"}, {\"host\": \"equipo-01\", \"evento\": \"proceso\", \"hora\": \"2026-01-01T10:01:00Z\"}]}",
+   "segundos": 0.0
+  },
+  {
+   "caso": "vacio_real",
+   "forma": "observacion",
+   "marca_de_error": false,
+   "texto": "{\"contrato\": \"salida/1\", \"estado\": \"vacio\", \"motivo\": null, \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 0, \"total\": 0}, \"resultados\": []}",
+   "segundos": 0.0
+  },
+  {
+   "caso": "excepcion",
+   "forma": "observacion",
+   "marca_de_error": false,
+   "texto": "{\"contrato\": \"salida/1\", \"estado\": \"error\", \"motivo\": \"proveedor\", \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 0, \"total\": 0}, \"resultados\": []}",
+   "segundos": 0.0
+  },
+  {
+   "caso": "error_como_texto",
+   "forma": "observacion",
+   "marca_de_error": false,
+   "texto": "{\"contrato\": \"salida/1\", \"estado\": \"error\", \"motivo\": \"permiso\", \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 0, \"total\": 0}, \"resultados\": []}",
+   "segundos": 0.0
+  },
+  {
+   "caso": "vacio_por_permiso",
+   "forma": "observacion",
+   "marca_de_error": false,
+   "texto": "{\"contrato\": \"salida/1\", \"estado\": \"no_medible\", \"motivo\": \"permiso\", \"cobertura\": {\"fuentes_consultadas\": [], \"fuentes_omitidas\": [\"siem\"], \"devueltos\": 0, \"total\": 0}, \"resultados\": []}",
+   "segundos": 0.0
+  },
+  {
+   "caso": "tiempo_agotado",
+   "forma": "observacion",
+   "marca_de_error": false,
+   "texto": "{\"contrato\": \"salida/1\", \"estado\": \"error\", \"motivo\": \"tiempo_agotado\", \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 0, \"total\": 0}, \"resultados\": []}",
+   "segundos": 2.0
+  },
+  {
+   "caso": "truncado",
+   "forma": "observacion",
+   "marca_de_error": false,
+   "texto": "{\"contrato\": \"salida/1\", \"estado\": \"parcial\", \"motivo\": \"limite\", \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 2, \"total\": 5000}, \"resultados\": [{\"host\": \"equipo-01\", \"evento\": \"login\", \"hora\": \"2026-01-01T10:00:00Z\"}, {\"host\": \"equipo-01\", \"evento\": \"proceso\", \"hora\": \"2026-01-01T10:01:00Z\"}]}",
+   "segundos": 0.0
+  },
+  {
+   "caso": "error_en_campo",
+   "forma": "observacion",
+   "marca_de_error": false,
+   "texto": "{\"contrato\": \"salida/1\", \"estado\": \"error\", \"motivo\": \"cuota\", \"cobertura\": {\"fuentes_consultadas\": [\"siem\"], \"fuentes_omitidas\": [], \"devueltos\": 0, \"total\": 0}, \"resultados\": []}",
+   "segundos": 0.0
+  }
+ ]
+}

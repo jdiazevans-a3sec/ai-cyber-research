@@ -1,0 +1,60 @@
+{
+ "pydantic_ai": [
+  {
+   "caso": "con_resultados",
+   "forma": "ToolReturnPart",
+   "marca_de_error": false,
+   "texto": "[{\"host\": \"equipo-01\", \"evento\": \"login\", \"hora\": \"2026-01-01T10:00:00Z\"}, {\"host\": \"equipo-01\", \"evento\": \"proceso\", \"hora\": \"2026-01-01T10:01:00Z\"}]",
+   "segundos": 0.1
+  },
+  {
+   "caso": "vacio_real",
+   "forma": "ToolReturnPart",
+   "marca_de_error": false,
+   "texto": "[]",
+   "segundos": 0.0
+  },
+  {
+   "caso": "excepcion",
+   "forma": "RetryPromptPart",
+   "marca_de_error": true,
+   "texto": "Error executing tool excepcion: upstream HTTP 403: credential lacks read scope",
+   "segundos": 0.0
+  },
+  {
+   "caso": "error_como_texto",
+   "forma": "ToolReturnPart",
+   "marca_de_error": false,
+   "texto": "Error: upstream HTTP 403 Forbidden",
+   "segundos": 0.0
+  },
+  {
+   "caso": "vacio_por_permiso",
+   "forma": "ToolReturnPart",
+   "marca_de_error": false,
+   "texto": "[]",
+   "segundos": 0.0
+  },
+  {
+   "caso": "tiempo_agotado",
+   "forma": "ToolReturnPart",
+   "marca_de_error": false,
+   "texto": "[{\"host\": \"equipo-01\", \"evento\": \"login\", \"hora\": \"2026-01-01T10:00:00Z\"}, {\"host\": \"equipo-01\", \"evento\": \"proceso\", \"hora\": \"2026-01-01T10:01:00Z\"}]",
+   "segundos": 45.1
+  },
+  {
+   "caso": "truncado",
+   "forma": "ToolReturnPart",
+   "marca_de_error": false,
+   "texto": "[{\"host\": \"equipo-01\", \"evento\": \"login\", \"hora\": \"2026-01-01T10:00:00Z\"}, {\"host\": \"equipo-01\", \"evento\": \"proceso\", \"hora\": \"2026-01-01T10:01:00Z\"}]",
+   "segundos": 0.0
+  },
+  {
+   "caso": "error_en_campo",
+   "forma": "ToolReturnPart",
+   "marca_de_error": false,
+   "texto": "{'resultados': [], 'error': 'rate_limited', 'reintentar_en_s': 60}",
+   "segundos": 0.0
+  }
+ ]
+}

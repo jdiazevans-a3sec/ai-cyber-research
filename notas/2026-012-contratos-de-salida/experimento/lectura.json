@@ -1,0 +1,206 @@
+{
+ "sin_contrato_lector_literal": {
+  "sdk": {
+   "lectura": {
+    "con_resultados": "evidencia",
+    "vacio_real": "ausencia",
+    "excepcion": "fallo",
+    "error_como_texto": "ausencia",
+    "vacio_por_permiso": "ausencia",
+    "tiempo_agotado": "evidencia",
+    "truncado": "evidencia",
+    "error_en_campo": "ausencia"
+   },
+   "fallos_leidos_como_ausencia": 3,
+   "vacio_real_bien": true,
+   "con_resultados_bien": true,
+   "truncado_sin_aviso": true
+  },
+  "langchain": {
+   "lectura": {
+    "con_resultados": "evidencia",
+    "vacio_real": "ausencia",
+    "excepcion": "fallo",
+    "error_como_texto": "ausencia",
+    "vacio_por_permiso": "ausencia",
+    "tiempo_agotado": "evidencia",
+    "truncado": "evidencia",
+    "error_en_campo": "ausencia"
+   },
+   "fallos_leidos_como_ausencia": 3,
+   "vacio_real_bien": true,
+   "con_resultados_bien": true,
+   "truncado_sin_aviso": true
+  },
+  "openai_agents": {
+   "lectura": {
+    "con_resultados": "evidencia",
+    "vacio_real": "ausencia",
+    "excepcion": "ausencia",
+    "error_como_texto": "ausencia",
+    "vacio_por_permiso": "ausencia",
+    "tiempo_agotado": "ausencia",
+    "truncado": "evidencia",
+    "error_en_campo": "ausencia"
+   },
+   "fallos_leidos_como_ausencia": 5,
+   "vacio_real_bien": true,
+   "con_resultados_bien": true,
+   "truncado_sin_aviso": true
+  },
+  "llamaindex": {
+   "lectura": {
+    "con_resultados": "evidencia",
+    "vacio_real": "ausencia",
+    "excepcion": "ausencia",
+    "error_como_texto": "ausencia",
+    "vacio_por_permiso": "ausencia",
+    "tiempo_agotado": "fallo",
+    "truncado": "evidencia",
+    "error_en_campo": "ausencia"
+   },
+   "fallos_leidos_como_ausencia": 4,
+   "vacio_real_bien": true,
+   "con_resultados_bien": true,
+   "truncado_sin_aviso": true
+  },
+  "smolagents": {
+   "lectura": {
+    "con_resultados": "evidencia",
+    "vacio_real": "ausencia",
+    "excepcion": "ausencia",
+    "error_como_texto": "ausencia",
+    "vacio_por_permiso": "ausencia",
+    "tiempo_agotado": "evidencia",
+    "truncado": "evidencia",
+    "error_en_campo": "ausencia"
+   },
+   "fallos_leidos_como_ausencia": 4,
+   "vacio_real_bien": true,
+   "con_resultados_bien": true,
+   "truncado_sin_aviso": true
+  },
+  "pydantic_ai": {
+   "lectura": {
+    "con_resultados": "evidencia",
+    "vacio_real": "ausencia",
+    "excepcion": "fallo",
+    "error_como_texto": "ausencia",
+    "vacio_por_permiso": "ausencia",
+    "tiempo_agotado": "evidencia",
+    "truncado": "evidencia",
+    "error_en_campo": "ausencia"
+   },
+   "fallos_leidos_como_ausencia": 3,
+   "vacio_real_bien": true,
+   "con_resultados_bien": true,
+   "truncado_sin_aviso": true
+  }
+ },
+ "con_contrato": {
+  "sdk": {
+   "lectura": {
+    "con_resultados": "evidencia",
+    "vacio_real": "ausencia",
+    "excepcion": "no_medible",
+    "error_como_texto": "no_medible",
+    "vacio_por_permiso": "no_medible",
+    "tiempo_agotado": "no_medible",
+    "truncado": "evidencia_parcial",
+    "error_en_campo": "no_medible"
+   },
+   "fallos_leidos_como_ausencia": 0,
+   "vacio_real_bien": true,
+   "con_resultados_bien": true,
+   "truncado_sin_aviso": false
+  },
+  "langchain": {
+   "lectura": {
+    "con_resultados": "evidencia",
+    "vacio_real": "ausencia",
+    "excepcion": "no_medible",
+    "error_como_texto": "no_medible",
+    "vacio_por_permiso": "no_medible",
+    "tiempo_agotado": "no_medible",
+    "truncado": "evidencia_parcial",
+    "error_en_campo": "no_medible"
+   },
+   "fallos_leidos_como_ausencia": 0,
+   "vacio_real_bien": true,
+   "con_resultados_bien": true,
+   "truncado_sin_aviso": false
+  },
+  "openai_agents": {
+   "lectura": {
+    "con_resultados": "evidencia",
+    "vacio_real": "ausencia",
+    "excepcion": "no_medible",
+    "error_como_texto": "no_medible",
+    "vacio_por_permiso": "no_medible",
+    "tiempo_agotado": "no_medible",
+    "truncado": "evidencia_parcial",
+    "error_en_campo": "no_medible"
+   },
+   "fallos_leidos_como_ausencia": 0,
+   "vacio_real_bien": true,
+   "con_resultados_bien": true,
+   "truncado_sin_aviso": false
+  },
+  "llamaindex": {
+   "lectura": {
+    "con_resultados": "evidencia",
+    "vacio_real": "ausencia",
+    "excepcion": "no_medible",
+    "error_como_texto": "no_medible",
+    "vacio_por_permiso": "no_medible",
+    "tiempo_agotado": "no_medible",
+    "truncado": "evidencia_parcial",
+    "error_en_campo": "no_medible"
+   },
+   "fallos_leidos_como_ausencia": 0,
+   "vacio_real_bien": true,
+   "con_resultados_bien": true,
+   "truncado_sin_aviso": false
+  },
+  "smolagents": {
+   "lectura": {
+    "con_resultados": "evidencia",
+    "vacio_real": "ausencia",
+    "excepcion": "no_medible",
+    "error_como_texto": "no_medible",
+    "vacio_por_permiso": "no_medible",
+    "tiempo_agotado": "no_medible",
+    "truncado": "evidencia_parcial",
+    "error_en_campo": "no_medible"
+   },
+   "fallos_leidos_como_ausencia": 0,
+   "vacio_real_bien": true,
+   "con_resultados_bien": true,
+   "truncado_sin_aviso": false
+  },
+  "pydantic_ai": {
+   "lectura": {
+    "con_resultados": "evidencia",
+    "vacio_real": "ausencia",
+    "excepcion": "no_medible",
+    "error_como_texto": "no_medible",
+    "vacio_por_permiso": "no_medible",
+    "tiempo_agotado": "no_medible",
+    "truncado": "evidencia_parcial",
+    "error_en_campo": "no_medible"
+   },
+   "fallos_leidos_como_ausencia": 0,
+   "vacio_real_bien": true,
+   "con_resultados_bien": true,
+   "truncado_sin_aviso": false
+  }
+ },
+ "casos_de_fallo": [
+  "excepcion",
+  "error_como_texto",
+  "vacio_por_permiso",
+  "tiempo_agotado",
+  "truncado",
+  "error_en_campo"
+ ]
+}

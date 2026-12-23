@@ -146,3 +146,5 @@ e8453b229a2da738a44989c81d0e7268d5f24b8d
 # Catálogo KEV de la nota 2026-011: commit público de cisagov/kev-data (2026.12.18) y sha256 del fichero.
 b1ef00331a9d0310564b42d15796615e02b73a28
 995789d1d2691cf7b98643f2a1bf927ad3aeb4bc507d8ffbdd6b7907c1268bd1
+# Loghub (nota 2026-012): commit público fijado de logpai/loghub.
+dd61d0952749ee7963bde24220d1be5ede023033
