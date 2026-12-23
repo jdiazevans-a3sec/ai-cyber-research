@@ -11,7 +11,7 @@ palabras_clave: [AI agents, tool use, Model Context Protocol, error handling, ou
 acm_ccs: ["Security and privacy → Systems security", "Computing methodologies → Artificial intelligence", "Software and its engineering → Error handling and recovery"]
 idiomas: [es, en]   # nota.md (original) y nota.en.md
 arxiv_categoria: cs.CR
-doi: ""
+doi: "10.5281/zenodo.25576078"
 datos:
   - nombre: Servidor MCP sintético (8 respuestas) y simulación de triaje (semilla 20261223); sin datos de ninguna organización
     url: ""
