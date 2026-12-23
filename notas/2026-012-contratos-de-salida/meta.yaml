@@ -3,7 +3,7 @@ titulo: "Cuando el fallo parece un «no hay nada»: qué recibe un agente si su 
 titulo_en: "When failure looks like \"nothing found\": what an agent receives when its tool fails, and an output contract that tells them apart"
 version: "0.1"
 fecha: "2026-12-23"
-estado: borrador
+estado: revisada
 autores:
   - nombre: "Javier Díaz Evans"
     orcid: "https://orcid.org/0009-0009-1798-947X"
@@ -23,6 +23,6 @@ datos:
     url: https://github.com/logpai/loghub
     descarga: "2026-12-23"
 revision:
-  filtro_automatico: ""
-  revisor_humano: ""
-  fecha_revision: ""
+  filtro_automatico: verde (2026-12-23, 46 términos)
+  revisor_humano: "Javier Díaz Evans (autor; checklist completa)"
+  fecha_revision: "2026-12-23"
