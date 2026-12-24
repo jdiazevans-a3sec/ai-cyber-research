@@ -1,0 +1,87 @@
+{
+ "ventana": [
+  2020,
+  2026
+ ],
+ "avisos": 2862,
+ "productos_en_avisos": 22646,
+ "productos_sin_parche": 6413,
+ "sin_parche_pct": 0.2832,
+ "avisos_con_algun_producto_sin_parche": 836,
+ "avisos_con_algun_producto_sin_parche_pct": 0.2921,
+ "por_anio": {
+  "2020": {
+   "productos": 1675,
+   "sin_parche_pct": 0.1534
+  },
+  "2021": {
+   "productos": 1971,
+   "sin_parche_pct": 0.1294
+  },
+  "2022": {
+   "productos": 4048,
+   "sin_parche_pct": 0.17
+  },
+  "2023": {
+   "productos": 3293,
+   "sin_parche_pct": 0.3356
+  },
+  "2024": {
+   "productos": 3663,
+   "sin_parche_pct": 0.2004
+  },
+  "2025": {
+   "productos": 3888,
+   "sin_parche_pct": 0.3843
+  },
+  "2026": {
+   "productos": 4108,
+   "sin_parche_pct": 0.4576
+  }
+ },
+ "fabricantes_con_mas_productos": {
+  "Siemens": {
+   "productos": 13780,
+   "sin_parche_pct": 0.2594
+  },
+  "Mitsubishi Electric": {
+   "productos": 1574,
+   "sin_parche_pct": 0.4098
+  },
+  "Mitsubishi Electric Corporation": {
+   "productos": 683,
+   "sin_parche_pct": 0.8741
+  },
+  "Rockwell Automation": {
+   "productos": 655,
+   "sin_parche_pct": 0.1786
+  },
+  "Mobotix": {
+   "productos": 644,
+   "sin_parche_pct": 0.0
+  },
+  "Hitachi Energy": {
+   "productos": 531,
+   "sin_parche_pct": 0.1827
+  },
+  "Schneider Electric": {
+   "productos": 528,
+   "sin_parche_pct": 0.2652
+  },
+  "ABB": {
+   "productos": 220,
+   "sin_parche_pct": 0.1955
+  }
+ },
+ "controles_en_avisos_sin_parche": {
+  "cortafuegos_o_restringir_acceso": 0.311,
+  "deshabilitar_funcion_o_puerto": 0.154,
+  "credenciales_y_autenticacion": 0.124,
+  "vpn_acceso_remoto": 0.112,
+  "segmentar_o_aislar": 0.094,
+  "fisico": 0.081,
+  "vigilar_registros": 0.043
+ },
+ "avisos_sin_parche_sin_texto_de_mitigacion": 68,
+ "parches_que_piden_contactar_al_fabricante_pct": 0.0586
+}

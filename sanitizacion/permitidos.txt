@@ -148,3 +148,7 @@ b1ef00331a9d0310564b42d15796615e02b73a28
 995789d1d2691cf7b98643f2a1bf927ad3aeb4bc507d8ffbdd6b7907c1268bd1
 # Loghub (nota 2026-012): commit público fijado de logpai/loghub.
 dd61d0952749ee7963bde24220d1be5ede023033
+# Fuentes de la nota 2026-013: commits públicos fijados (Debian security tracker, cisagov/CSAF, ComplianceAsCode/content).
+3ff14e77c0214506b4d59f611cbe5f76775a6d3b
+e3f8515adfc82c60adce58569b7b040abf3411a7
+d03edcc05eb4fb81034d358a657045283486d40d

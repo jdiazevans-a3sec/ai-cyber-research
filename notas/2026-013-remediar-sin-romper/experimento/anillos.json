@@ -1,0 +1,409 @@
+{
+ "semilla": 20261224,
+ "parches": 100000,
+ "tasa_regresion": 0.0234,
+ "clases": 20,
+ "mediana_dias_correccion": 7,
+ "entornos": {
+  "servidores_propios": {
+   "n": 400,
+   "deteccion": 0.8,
+   "reversion_dias": 0.5,
+   "ventana_dias": 1
+  },
+  "puestos": {
+   "n": 2000,
+   "deteccion": 0.3,
+   "reversion_dias": 1.0,
+   "ventana_dias": 1
+  },
+  "nube_inmutable": {
+   "n": 200,
+   "deteccion": 0.95,
+   "reversion_dias": 0.05,
+   "ventana_dias": 1
+  },
+  "ot": {
+   "n": 60,
+   "deteccion": 0.5,
+   "reversion_dias": 3.0,
+   "ventana_dias": 30
+  }
+ },
+ "resultados": {
+  "servidores_propios": {
+   "q=0.0": {
+    "todo_el_dia_0": {
+     "exposicion_dias_por_equipo_y_parche": 0.29,
+     "roto_por_100_parches_y_1000_equipos": 59.5,
+     "malos": 2247,
+     "malo_llega_a_mas_del_10pct": 0.992
+    },
+    "esperar_7_dias": {
+     "exposicion_dias_por_equipo_y_parche": 7.19,
+     "roto_por_100_parches_y_1000_equipos": 32.5,
+     "malos": 2321,
+     "malo_llega_a_mas_del_10pct": 0.492
+    },
+    "anillos_1_10_50_100": {
+     "exposicion_dias_por_equipo_y_parche": 2.64,
+     "roto_por_100_parches_y_1000_equipos": 10.0,
+     "malos": 2301,
+     "malo_llega_a_mas_del_10pct": 0.262
+    },
+    "anillos_5_25_100": {
+     "exposicion_dias_por_equipo_y_parche": 3.64,
+     "roto_por_100_parches_y_1000_equipos": 9.3,
+     "malos": 2315,
+     "malo_llega_a_mas_del_10pct": 0.368
+    },
+    "anillos_estratificados": {
+     "exposicion_dias_por_equipo_y_parche": 2.61,
+     "roto_por_100_parches_y_1000_equipos": 7.0,
+     "malos": 2324,
+     "malo_llega_a_mas_del_10pct": 0.018
+    }
+   },
+   "q=0.2": {
+    "todo_el_dia_0": {
+     "exposicion_dias_por_equipo_y_parche": 0.31,
+     "roto_por_100_parches_y_1000_equipos": 230.0,
+     "malos": 2311,
+     "malo_llega_a_mas_del_10pct": 0.984
+    },
+    "esperar_7_dias": {
+     "exposicion_dias_por_equipo_y_parche": 7.18,
+     "roto_por_100_parches_y_1000_equipos": 119.0,
+     "malos": 2346,
+     "malo_llega_a_mas_del_10pct": 0.507
+    },
+    "anillos_1_10_50_100": {
+     "exposicion_dias_por_equipo_y_parche": 2.65,
+     "roto_por_100_parches_y_1000_equipos": 13.6,
+     "malos": 2339,
+     "malo_llega_a_mas_del_10pct": 0.039
+    },
+    "anillos_5_25_100": {
+     "exposicion_dias_por_equipo_y_parche": 3.65,
+     "roto_por_100_parches_y_1000_equipos": 16.5,
+     "malos": 2364,
+     "malo_llega_a_mas_del_10pct": 0.086
+    },
+    "anillos_estratificados": {
+     "exposicion_dias_por_equipo_y_parche": 2.6,
+     "roto_por_100_parches_y_1000_equipos": 15.2,
+     "malos": 2334,
+     "malo_llega_a_mas_del_10pct": 0.002
+    }
+   },
+   "q=1.0": {
+    "todo_el_dia_0": {
+     "exposicion_dias_por_equipo_y_parche": 0.3,
+     "roto_por_100_parches_y_1000_equipos": 1168.7,
+     "malos": 2357,
+     "malo_llega_a_mas_del_10pct": 0.989
+    },
+    "esperar_7_dias": {
+     "exposicion_dias_por_equipo_y_parche": 7.2,
+     "roto_por_100_parches_y_1000_equipos": 574.8,
+     "malos": 2374,
+     "malo_llega_a_mas_del_10pct": 0.483
+    },
+    "anillos_1_10_50_100": {
+     "exposicion_dias_por_equipo_y_parche": 2.65,
+     "roto_por_100_parches_y_1000_equipos": 15.2,
+     "malos": 2341,
+     "malo_llega_a_mas_del_10pct": 0.0
+    },
+    "anillos_5_25_100": {
+     "exposicion_dias_por_equipo_y_parche": 3.65,
+     "roto_por_100_parches_y_1000_equipos": 62.9,
+     "malos": 2389,
+     "malo_llega_a_mas_del_10pct": 0.0
+    },
+    "anillos_estratificados": {
+     "exposicion_dias_por_equipo_y_parche": 2.61,
+     "roto_por_100_parches_y_1000_equipos": 61.1,
+     "malos": 2339,
+     "malo_llega_a_mas_del_10pct": 0.0
+    }
+   }
+  },
+  "puestos": {
+   "q=0.0": {
+    "todo_el_dia_0": {
+     "exposicion_dias_por_equipo_y_parche": 0.31,
+     "roto_por_100_parches_y_1000_equipos": 123.7,
+     "malos": 2443,
+     "malo_llega_a_mas_del_10pct": 0.985
+    },
+    "esperar_7_dias": {
+     "exposicion_dias_por_equipo_y_parche": 7.17,
+     "roto_por_100_parches_y_1000_equipos": 61.0,
+     "malos": 2375,
+     "malo_llega_a_mas_del_10pct": 0.51
+    },
+    "anillos_1_10_50_100": {
+     "exposicion_dias_por_equipo_y_parche": 2.65,
+     "roto_por_100_parches_y_1000_equipos": 11.9,
+     "malos": 2350,
+     "malo_llega_a_mas_del_10pct": 0.131
+    },
+    "anillos_5_25_100": {
+     "exposicion_dias_por_equipo_y_parche": 3.67,
+     "roto_por_100_parches_y_1000_equipos": 11.3,
+     "malos": 2419,
+     "malo_llega_a_mas_del_10pct": 0.19
+    },
+    "anillos_estratificados": {
+     "exposicion_dias_por_equipo_y_parche": 2.65,
+     "roto_por_100_parches_y_1000_equipos": 12.6,
+     "malos": 2292,
+     "malo_llega_a_mas_del_10pct": 0.089
+    }
+   },
+   "q=0.2": {
+    "todo_el_dia_0": {
+     "exposicion_dias_por_equipo_y_parche": 0.28,
+     "roto_por_100_parches_y_1000_equipos": 458.9,
+     "malos": 2289,
+     "malo_llega_a_mas_del_10pct": 0.987
+    },
+    "esperar_7_dias": {
+     "exposicion_dias_por_equipo_y_parche": 7.18,
+     "roto_por_100_parches_y_1000_equipos": 242.6,
+     "malos": 2363,
+     "malo_llega_a_mas_del_10pct": 0.498
+    },
+    "anillos_1_10_50_100": {
+     "exposicion_dias_por_equipo_y_parche": 2.65,
+     "roto_por_100_parches_y_1000_equipos": 16.8,
+     "malos": 2354,
+     "malo_llega_a_mas_del_10pct": 0.015
+    },
+    "anillos_5_25_100": {
+     "exposicion_dias_por_equipo_y_parche": 3.64,
+     "roto_por_100_parches_y_1000_equipos": 26.6,
+     "malos": 2316,
+     "malo_llega_a_mas_del_10pct": 0.022
+    },
+    "anillos_estratificados": {
+     "exposicion_dias_por_equipo_y_parche": 2.66,
+     "roto_por_100_parches_y_1000_equipos": 15.6,
+     "malos": 2303,
+     "malo_llega_a_mas_del_10pct": 0.01
+    }
+   },
+   "q=1.0": {
+    "todo_el_dia_0": {
+     "exposicion_dias_por_equipo_y_parche": 0.28,
+     "roto_por_100_parches_y_1000_equipos": 2292.2,
+     "malos": 2330,
+     "malo_llega_a_mas_del_10pct": 0.982
+    },
+    "esperar_7_dias": {
+     "exposicion_dias_por_equipo_y_parche": 7.17,
+     "roto_por_100_parches_y_1000_equipos": 1165.6,
+     "malos": 2319,
+     "malo_llega_a_mas_del_10pct": 0.502
+    },
+    "anillos_1_10_50_100": {
+     "exposicion_dias_por_equipo_y_parche": 2.66,
+     "roto_por_100_parches_y_1000_equipos": 26.8,
+     "malos": 2379,
+     "malo_llega_a_mas_del_10pct": 0.0
+    },
+    "anillos_5_25_100": {
+     "exposicion_dias_por_equipo_y_parche": 3.65,
+     "roto_por_100_parches_y_1000_equipos": 119.8,
+     "malos": 2366,
+     "malo_llega_a_mas_del_10pct": 0.0
+    },
+    "anillos_estratificados": {
+     "exposicion_dias_por_equipo_y_parche": 2.64,
+     "roto_por_100_parches_y_1000_equipos": 26.3,
+     "malos": 2323,
+     "malo_llega_a_mas_del_10pct": 0.0
+    }
+   }
+  },
+  "nube_inmutable": {
+   "q=0.0": {
+    "todo_el_dia_0": {
+     "exposicion_dias_por_equipo_y_parche": 0.31,
+     "roto_por_100_parches_y_1000_equipos": 9.6,
+     "malos": 2369,
+     "malo_llega_a_mas_del_10pct": 0.987
+    },
+    "esperar_7_dias": {
+     "exposicion_dias_por_equipo_y_parche": 7.2,
+     "roto_por_100_parches_y_1000_equipos": 4.9,
+     "malos": 2372,
+     "malo_llega_a_mas_del_10pct": 0.499
+    },
+    "anillos_1_10_50_100": {
+     "exposicion_dias_por_equipo_y_parche": 2.63,
+     "roto_por_100_parches_y_1000_equipos": 4.0,
+     "malos": 2258,
+     "malo_llega_a_mas_del_10pct": 0.387
+    },
+    "anillos_5_25_100": {
+     "exposicion_dias_por_equipo_y_parche": 3.64,
+     "roto_por_100_parches_y_1000_equipos": 4.2,
+     "malos": 2344,
+     "malo_llega_a_mas_del_10pct": 0.487
+    },
+    "anillos_estratificados": {
+     "exposicion_dias_por_equipo_y_parche": 2.57,
+     "roto_por_100_parches_y_1000_equipos": 4.5,
+     "malos": 2320,
+     "malo_llega_a_mas_del_10pct": 0.0
+    }
+   },
+   "q=0.2": {
+    "todo_el_dia_0": {
+     "exposicion_dias_por_equipo_y_parche": 0.32,
+     "roto_por_100_parches_y_1000_equipos": 26.8,
+     "malos": 2294,
+     "malo_llega_a_mas_del_10pct": 0.984
+    },
+    "esperar_7_dias": {
+     "exposicion_dias_por_equipo_y_parche": 7.19,
+     "roto_por_100_parches_y_1000_equipos": 13.0,
+     "malos": 2324,
+     "malo_llega_a_mas_del_10pct": 0.493
+    },
+    "anillos_1_10_50_100": {
+     "exposicion_dias_por_equipo_y_parche": 2.65,
+     "roto_por_100_parches_y_1000_equipos": 5.0,
+     "malos": 2339,
+     "malo_llega_a_mas_del_10pct": 0.074
+    },
+    "anillos_5_25_100": {
+     "exposicion_dias_por_equipo_y_parche": 3.64,
+     "roto_por_100_parches_y_1000_equipos": 5.3,
+     "malos": 2363,
+     "malo_llega_a_mas_del_10pct": 0.187
+    },
+    "anillos_estratificados": {
+     "exposicion_dias_por_equipo_y_parche": 2.57,
+     "roto_por_100_parches_y_1000_equipos": 6.1,
+     "malos": 2313,
+     "malo_llega_a_mas_del_10pct": 0.0
+    }
+   },
+   "q=1.0": {
+    "todo_el_dia_0": {
+     "exposicion_dias_por_equipo_y_parche": 0.31,
+     "roto_por_100_parches_y_1000_equipos": 120.1,
+     "malos": 2363,
+     "malo_llega_a_mas_del_10pct": 0.984
+    },
+    "esperar_7_dias": {
+     "exposicion_dias_por_equipo_y_parche": 7.2,
+     "roto_por_100_parches_y_1000_equipos": 60.4,
+     "malos": 2351,
+     "malo_llega_a_mas_del_10pct": 0.498
+    },
+    "anillos_1_10_50_100": {
+     "exposicion_dias_por_equipo_y_parche": 2.65,
+     "roto_por_100_parches_y_1000_equipos": 5.1,
+     "malos": 2392,
+     "malo_llega_a_mas_del_10pct": 0.0
+    },
+    "anillos_5_25_100": {
+     "exposicion_dias_por_equipo_y_parche": 3.64,
+     "roto_por_100_parches_y_1000_equipos": 9.7,
+     "malos": 2376,
+     "malo_llega_a_mas_del_10pct": 0.0
+    },
+    "anillos_estratificados": {
+     "exposicion_dias_por_equipo_y_parche": 2.57,
+     "roto_por_100_parches_y_1000_equipos": 15.1,
+     "malos": 2311,
+     "malo_llega_a_mas_del_10pct": 0.0
+    }
+   }
+  },
+  "ot": {
+   "q=0.0": {
+    "todo_el_dia_0": {
+     "exposicion_dias_por_equipo_y_parche": 15.25,
+     "roto_por_100_parches_y_1000_equipos": 144.4,
+     "malos": 2424,
+     "malo_llega_a_mas_del_10pct": 0.34
+    },
+    "esperar_7_dias": {
+     "exposicion_dias_por_equipo_y_parche": 22.19,
+     "roto_por_100_parches_y_1000_equipos": 88.3,
+     "malos": 2389,
+     "malo_llega_a_mas_del_10pct": 0.194
+    },
+    "anillos_1_10_50_100": {
+     "exposicion_dias_por_equipo_y_parche": 86.56,
+     "roto_por_100_parches_y_1000_equipos": 8.4,
+     "malos": 2277,
+     "malo_llega_a_mas_del_10pct": 0.028
+    },
+    "anillos_5_25_100": {
+     "exposicion_dias_por_equipo_y_parche": 66.03,
+     "roto_por_100_parches_y_1000_equipos": 18.1,
+     "malos": 2282,
+     "malo_llega_a_mas_del_10pct": 0.051
+    }
+   },
+   "q=0.2": {
+    "todo_el_dia_0": {
+     "exposicion_dias_por_equipo_y_parche": 15.29,
+     "roto_por_100_parches_y_1000_equipos": 491.8,
+     "malos": 2352,
+     "malo_llega_a_mas_del_10pct": 0.343
+    },
+    "esperar_7_dias": {
+     "exposicion_dias_por_equipo_y_parche": 22.15,
+     "roto_por_100_parches_y_1000_equipos": 315.1,
+     "malos": 2344,
+     "malo_llega_a_mas_del_10pct": 0.204
+    },
+    "anillos_1_10_50_100": {
+     "exposicion_dias_por_equipo_y_parche": 86.53,
+     "roto_por_100_parches_y_1000_equipos": 25.4,
+     "malos": 2335,
+     "malo_llega_a_mas_del_10pct": 0.013
+    },
+    "anillos_5_25_100": {
+     "exposicion_dias_por_equipo_y_parche": 66.02,
+     "roto_por_100_parches_y_1000_equipos": 44.3,
+     "malos": 2300,
+     "malo_llega_a_mas_del_10pct": 0.034
+    }
+   },
+   "q=1.0": {
+    "todo_el_dia_0": {
+     "exposicion_dias_por_equipo_y_parche": 15.28,
+     "roto_por_100_parches_y_1000_equipos": 2371.2,
+     "malos": 2328,
+     "malo_llega_a_mas_del_10pct": 0.337
+    },
+    "esperar_7_dias": {
+     "exposicion_dias_por_equipo_y_parche": 22.2,
+     "roto_por_100_parches_y_1000_equipos": 1342.9,
+     "malos": 2320,
+     "malo_llega_a_mas_del_10pct": 0.191
+    },
+    "anillos_1_10_50_100": {
+     "exposicion_dias_por_equipo_y_parche": 86.5,
+     "roto_por_100_parches_y_1000_equipos": 58.2,
+     "malos": 2364,
+     "malo_llega_a_mas_del_10pct": 0.0
+    },
+    "anillos_5_25_100": {
+     "exposicion_dias_por_equipo_y_parche": 66.05,
+     "roto_por_100_parches_y_1000_equipos": 135.4,
+     "malos": 2307,
+     "malo_llega_a_mas_del_10pct": 0.0
+    }
+   }
+  }
+ }
+}

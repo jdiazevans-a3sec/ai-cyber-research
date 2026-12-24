@@ -1,0 +1,530 @@
+{
+ "ventana": [
+  2016,
+  2026
+ ],
+ "DSA": {
+  "dias_lista": [
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   4,
+   4,
+   5,
+   5,
+   5,
+   5,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   7,
+   7,
+   7,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   9,
+   9,
+   9,
+   10,
+   10,
+   10,
+   12,
+   12,
+   13,
+   13,
+   14,
+   15,
+   16,
+   18,
+   19,
+   21,
+   25,
+   26,
+   26,
+   28,
+   29,
+   29,
+   31,
+   31,
+   37,
+   49,
+   52,
+   82,
+   89,
+   95
+  ],
+  "avisos": 3296,
+  "con_regresion": 77,
+  "tasa_regresion": 0.0234,
+  "con_arreglo_incompleto": 1,
+  "tasa_incompleto": 0.0003,
+  "dias_hasta_regresion": {
+   "p25": 3,
+   "mediana": 7,
+   "p75": 14,
+   "p90": 31,
+   "en_7_dias": 0.506,
+   "en_30_dias": 0.896
+  },
+  "por_familia": {
+   "criptografia_tls": {
+    "avisos": 98,
+    "regresiones": 2,
+    "tasa": 0.0204
+   },
+   "navegador": {
+    "avisos": 599,
+    "regresiones": 7,
+    "tasa": 0.0117
+   },
+   "nucleo": {
+    "avisos": 175,
+    "regresiones": 5,
+    "tasa": 0.0286
+   },
+   "otros": {
+    "avisos": 2058,
+    "regresiones": 47,
+    "tasa": 0.0228
+   },
+   "servidor_red": {
+    "avisos": 174,
+    "regresiones": 10,
+    "tasa": 0.0575
+   },
+   "sistema_base": {
+    "avisos": 192,
+    "regresiones": 6,
+    "tasa": 0.0312
+   }
+  },
+  "por_anio": {
+   "2016": {
+    "avisos": 318,
+    "regresiones": 11,
+    "tasa": 0.0346
+   },
+   "2017": {
+    "avisos": 326,
+    "regresiones": 10,
+    "tasa": 0.0307
+   },
+   "2018": {
+    "avisos": 281,
+    "regresiones": 9,
+    "tasa": 0.032
+   },
+   "2019": {
+    "avisos": 235,
+    "regresiones": 8,
+    "tasa": 0.034
+   },
+   "2020": {
+    "avisos": 225,
+    "regresiones": 6,
+    "tasa": 0.0267
+   },
+   "2021": {
+    "avisos": 212,
+    "regresiones": 4,
+    "tasa": 0.0189
+   },
+   "2022": {
+    "avisos": 277,
+    "regresiones": 3,
+    "tasa": 0.0108
+   },
+   "2023": {
+    "avisos": 282,
+    "regresiones": 3,
+    "tasa": 0.0106
+   },
+   "2024": {
+    "avisos": 246,
+    "regresiones": 8,
+    "tasa": 0.0325
+   },
+   "2025": {
+    "avisos": 253,
+    "regresiones": 4,
+    "tasa": 0.0158
+   },
+   "2026": {
+    "avisos": 641,
+    "regresiones": 11,
+    "tasa": 0.0172
+   }
+  },
+  "paquetes_con_mas_regresiones": [
+   [
+    "linux",
+    4
+   ],
+   [
+    "webkit2gtk",
+    3
+   ],
+   [
+    "ghostscript",
+    3
+   ],
+   [
+    "needrestart",
+    2
+   ],
+   [
+    "vim",
+    2
+   ],
+   [
+    "nginx",
+    2
+   ],
+   [
+    "dovecot",
+    2
+   ],
+   [
+    "apache2",
+    2
+   ],
+   [
+    "bind9",
+    2
+   ],
+   [
+    "prosody",
+    2
+   ]
+  ]
+ },
+ "DLA": {
+  "dias_lista": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   5,
+   5,
+   5,
+   5,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   7,
+   7,
+   7,
+   8,
+   8,
+   8,
+   8,
+   9,
+   9,
+   9,
+   9,
+   10,
+   10,
+   10,
+   10,
+   11,
+   11,
+   11,
+   12,
+   12,
+   12,
+   12,
+   12,
+   12,
+   13,
+   13,
+   13,
+   14,
+   14,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   21,
+   21,
+   22,
+   22,
+   22,
+   22,
+   24,
+   24,
+   25,
+   25,
+   27,
+   28,
+   30,
+   32,
+   34,
+   34,
+   35,
+   36,
+   36,
+   38,
+   44,
+   51,
+   51,
+   60,
+   60,
+   60,
+   63,
+   63,
+   79,
+   88,
+   97,
+   99,
+   101,
+   110,
+   114,
+   148,
+   151,
+   176,
+   215,
+   217,
+   260,
+   275,
+   322,
+   395,
+   491
+  ],
+  "avisos": 4507,
+  "con_regresion": 151,
+  "tasa_regresion": 0.0335,
+  "con_arreglo_incompleto": 0,
+  "tasa_incompleto": 0.0,
+  "dias_hasta_regresion": {
+   "p25": 3,
+   "mediana": 8,
+   "p75": 24,
+   "p90": 88,
+   "en_7_dias": 0.49,
+   "en_30_dias": 0.788
+  },
+  "por_familia": {
+   "criptografia_tls": {
+    "avisos": 113,
+    "regresiones": 7,
+    "tasa": 0.0619
+   },
+   "navegador": {
+    "avisos": 286,
+    "regresiones": 3,
+    "tasa": 0.0105
+   },
+   "nucleo": {
+    "avisos": 219,
+    "regresiones": 4,
+    "tasa": 0.0183
+   },
+   "otros": {
+    "avisos": 3424,
+    "regresiones": 119,
+    "tasa": 0.0348
+   },
+   "servidor_red": {
+    "avisos": 155,
+    "regresiones": 8,
+    "tasa": 0.0516
+   },
+   "sistema_base": {
+    "avisos": 310,
+    "regresiones": 10,
+    "tasa": 0.0323
+   }
+  },
+  "por_anio": {
+   "2016": {
+    "avisos": 385,
+    "regresiones": 23,
+    "tasa": 0.0597
+   },
+   "2017": {
+    "avisos": 441,
+    "regresiones": 12,
+    "tasa": 0.0272
+   },
+   "2018": {
+    "avisos": 384,
+    "regresiones": 13,
+    "tasa": 0.0339
+   },
+   "2019": {
+    "avisos": 421,
+    "regresiones": 23,
+    "tasa": 0.0546
+   },
+   "2020": {
+    "avisos": 448,
+    "regresiones": 19,
+    "tasa": 0.0424
+   },
+   "2021": {
+    "avisos": 355,
+    "regresiones": 15,
+    "tasa": 0.0423
+   },
+   "2022": {
+    "avisos": 372,
+    "regresiones": 6,
+    "tasa": 0.0161
+   },
+   "2023": {
+    "avisos": 437,
+    "regresiones": 13,
+    "tasa": 0.0297
+   },
+   "2024": {
+    "avisos": 292,
+    "regresiones": 6,
+    "tasa": 0.0205
+   },
+   "2025": {
+    "avisos": 409,
+    "regresiones": 12,
+    "tasa": 0.0293
+   },
+   "2026": {
+    "avisos": 563,
+    "regresiones": 9,
+    "tasa": 0.016
+   }
+  },
+  "paquetes_con_mas_regresiones": [
+   [
+    "tomcat7",
+    4
+   ],
+   [
+    "postgresql-13",
+    3
+   ],
+   [
+    "firefox-esr",
+    3
+   ],
+   [
+    "proftpd-dfsg",
+    3
+   ],
+   [
+    "ghostscript",
+    3
+   ],
+   [
+    "linux",
+    2
+   ],
+   [
+    "openvpn",
+    2
+   ],
+   [
+    "jinja2",
+    2
+   ],
+   [
+    "imagemagick",
+    2
+   ],
+   [
+    "bind9",
+    2
+   ]
+  ]
+ }
+}

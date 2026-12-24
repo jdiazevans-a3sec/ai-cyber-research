@@ -1,0 +1,31 @@
+id: "2026-013"
+titulo: "Cerrar sin romper: cuánta autonomía admite la remediación de vulnerabilidades en servidores, puestos, nube y OT"
+titulo_en: "Closing without breaking: how much autonomy vulnerability remediation can take on servers, endpoints, cloud and OT"
+version: "0.1"
+fecha: "2026-12-24"
+estado: borrador
+autores:
+  - nombre: "Javier Díaz Evans"
+    orcid: "https://orcid.org/0009-0009-1798-947X"
+palabras_clave: [vulnerability remediation, patch management, regression, canary deployment, operational technology, compensating controls, security automation]
+acm_ccs: ["Security and privacy → Systems security", "Software and its engineering → Software maintenance tools", "Computer systems organization → Embedded and cyber-physical systems"]
+idiomas: [es, en]   # nota.md (original) y nota.en.md
+arxiv_categoria: cs.CR
+doi: ""
+datos:
+  - nombre: Debian security tracker, data/DSA/list y data/DLA/list (commit 3ff14e7)
+    url: https://salsa.debian.org/security-tracker-team/security-tracker
+    descarga: "2026-12-24"
+  - nombre: Avisos ICS de CISA en CSAF, TLP:WHITE 2020-2026 (commit e3f8515)
+    url: https://github.com/cisagov/CSAF
+    descarga: "2026-12-24"
+  - nombre: ComplianceAsCode content, cabeceras de remediación (commit d03edcc)
+    url: https://github.com/ComplianceAsCode/content
+    descarga: "2026-12-24"
+  - nombre: Simulación de despliegue por anillos (semilla 20261224); sin datos de ninguna organización
+    url: ""
+    descarga: ""
+revision:
+  filtro_automatico: ""
+  revisor_humano: ""
+  fecha_revision: ""
