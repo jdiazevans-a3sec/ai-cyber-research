@@ -11,7 +11,7 @@ palabras_clave: [vulnerability remediation, patch management, regression, canary
 acm_ccs: ["Security and privacy → Systems security", "Software and its engineering → Software maintenance tools", "Computer systems organization → Embedded and cyber-physical systems"]
 idiomas: [es, en]   # nota.md (original) y nota.en.md
 arxiv_categoria: cs.CR
-doi: ""
+doi: "10.5281/zenodo.25596383"
 datos:
   - nombre: Debian security tracker, data/DSA/list y data/DLA/list (commit 3ff14e7)
     url: https://salsa.debian.org/security-tracker-team/security-tracker

@@ -10,7 +10,7 @@ Autor: Javier Díaz Evans · ORCID: [0009-0009-1798-947X](https://orcid.org/0009
 
 ## Cómo citar
 
-Díaz Evans, J. (2026). *Notas de investigación: IA aplicada a la ciberseguridad* (v0.1.10). Zenodo. https://doi.org/10.5281/zenodo.25576078
+Díaz Evans, J. (2026). *Notas de investigación: IA aplicada a la ciberseguridad* (v0.1.11). Zenodo. https://doi.org/10.5281/zenodo.25596383
 
 Para citar siempre la última versión, usa el DOI del conjunto: https://doi.org/10.5281/zenodo.25042356. GitHub ofrece también la cita en «Cite this repository» a partir de `CITATION.cff`.
 
@@ -36,7 +36,7 @@ Para citar siempre la última versión, usa el DOI del conjunto: https://doi.org
 | [2026-010](notas/2026-010-autonomia-verificable/nota.md) | Autonomía verificable: cuántos casos y qué prueba hacen falta para dar (y quitar) autonomía a un agente de seguridad | [Verifiable autonomy: how many cases and which test it takes to grant (and revoke) autonomy to a security agent](notas/2026-010-autonomia-verificable/nota.en.md) | revisada | [10.5281/zenodo.25480035](https://doi.org/10.5281/zenodo.25480035) |
 | [2026-011](notas/2026-011-epss-frente-a-kev/nota.md) | EPSS frente a KEV: ¿avisa la probabilidad de explotación antes de que una vulnerabilidad entre en el catálogo de explotadas? | [EPSS versus KEV: does the exploitation probability warn before a vulnerability enters the catalog of exploited ones?](notas/2026-011-epss-frente-a-kev/nota.en.md) | revisada | [10.5281/zenodo.25528782](https://doi.org/10.5281/zenodo.25528782) |
 | [2026-012](notas/2026-012-contratos-de-salida/nota.md) | Cuando el fallo parece un «no hay nada»: qué recibe un agente si su herramienta falla, y un contrato de salida que lo distingue | [When failure looks like "nothing found": what an agent receives when its tool fails, and an output contract that tells them apart](notas/2026-012-contratos-de-salida/nota.en.md) | revisada | [10.5281/zenodo.25576078](https://doi.org/10.5281/zenodo.25576078) |
-| [2026-013](notas/2026-013-remediar-sin-romper/nota.md) | Cerrar sin romper: cuánta autonomía admite la remediación de vulnerabilidades en servidores, puestos, nube y OT | [Closing without breaking: how much autonomy vulnerability remediation can take on servers, endpoints, cloud and OT](notas/2026-013-remediar-sin-romper/nota.en.md) | revisada | — |
+| [2026-013](notas/2026-013-remediar-sin-romper/nota.md) | Cerrar sin romper: cuánta autonomía admite la remediación de vulnerabilidades en servidores, puestos, nube y OT | [Closing without breaking: how much autonomy vulnerability remediation can take on servers, endpoints, cloud and OT](notas/2026-013-remediar-sin-romper/nota.en.md) | revisada | [10.5281/zenodo.25596383](https://doi.org/10.5281/zenodo.25596383) |
 
 ## Licencias
 

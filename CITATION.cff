@@ -9,8 +9,8 @@ authors:
     # affiliation: "A3Sec"                              # pendiente de decidir
 license: CC-BY-4.0
 doi: "10.5281/zenodo.25042356"
-version: "0.1.10"
-date-released: "2026-12-23"
+version: "0.1.11"
+date-released: "2026-12-24"
 repository-code: "https://github.com/jdiazevans-a3sec/ai-cyber-research"
 keywords:
   - cybersecurity
