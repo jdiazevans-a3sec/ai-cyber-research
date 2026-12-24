@@ -3,7 +3,7 @@ titulo: "Cerrar sin romper: cuánta autonomía admite la remediación de vulnera
 titulo_en: "Closing without breaking: how much autonomy vulnerability remediation can take on servers, endpoints, cloud and OT"
 version: "0.1"
 fecha: "2026-12-24"
-estado: borrador
+estado: revisada
 autores:
   - nombre: "Javier Díaz Evans"
     orcid: "https://orcid.org/0009-0009-1798-947X"
@@ -26,6 +26,6 @@ datos:
     url: ""
     descarga: ""
 revision:
-  filtro_automatico: ""
-  revisor_humano: ""
-  fecha_revision: ""
+  filtro_automatico: verde (2026-12-24, 46 términos)
+  revisor_humano: "Javier Díaz Evans (autor; checklist completa)"
+  fecha_revision: "2026-12-24"
