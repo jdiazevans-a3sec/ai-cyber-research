@@ -162,6 +162,10 @@ Cinco reglas completan el protocolo:
 
 El miedo a romper la operación tiene base: uno de cada 30 a 40 parches de una distribución madura necesita otro parche, uno de cada cuatro cambios automáticos de configuración molesta según sus autores, y en OT casi un tercio de las vulnerabilidades no tiene parche. Pero la respuesta no es esperar. Esperar una semana expone casi el triple que desplegar por anillos y deja la mitad de las roturas. Los anillos, con un primer anillo que cubra cada configuración y un freno que se accione con una señal de salud, reducen los equipos rotos hasta en dos órdenes de magnitud a cambio de unos dos días de exposición. Lo que decide cuánta autonomía admite un cierre es si se puede revertir rápido y si alguien se entera cuando falla, no la gravedad de la vulnerabilidad. En OT, donde no hay ni lo uno ni lo otro, la autonomía está en la frontera de red y en controles que caducan, y el parche se propone.
 
+# Fe de erratas
+
+La expresión que reconoce una mitigación que pide instalar una versión no casaba con «updating», «upgrading», «migrating» ni «has released … version», y esos productos se contaron como sin parche. Corregida, la proporción de productos sin parche pasa del 28,3 % al 27,5 %, la de 2020–2022 del 13–17 % al 11–16 % y la de 2026 del 46 % al 45 %. Las conclusiones no cambian. Detalle en la nota 2026-014, §6.
+
 # Reproducibilidad
 
 `experimento/reproducir.sh` descarga las tres fuentes en sus commits fijados (`descargar.sh`, unos 150 MB, solo las rutas que se usan) y ejecuta los cuatro análisis: regresiones de Debian (`regresiones_debian.py`), avisos ICS (`avisos_ot.py`), remediaciones de ComplianceAsCode (`remediaciones_cac.py`) y la simulación (`anillos.py`, semilla 20261224). Solo usa la biblioteca estándar de Python 3.12 y git, y tarda unos dos minutos. Una segunda ejecución desde cero produjo los mismos ficheros de resultados.

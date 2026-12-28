@@ -1,0 +1,25 @@
+id: "2026-014"
+titulo: "¿Cortan el vector o solo lo aparentan? Los controles compensatorios que se recomiendan cuando un sistema industrial no tiene parche"
+titulo_en: "Do they cut the attack vector or only appear to? The compensating controls recommended when an industrial system has no patch"
+version: "0.1"
+fecha: "2026-12-28"
+estado: borrador
+autores:
+  - nombre: "Javier Díaz Evans"
+    orcid: "https://orcid.org/0009-0009-1798-947X"
+palabras_clave: [compensating controls, operational technology, ICS advisories, CSAF, CVSS, vulnerability remediation, security automation]
+acm_ccs: ["Security and privacy → Systems security", "Computer systems organization → Embedded and cyber-physical systems"]
+idiomas: [es, en]   # nota.md (original) y nota.en.md
+arxiv_categoria: cs.CR
+doi: ""
+datos:
+  - nombre: Avisos ICS de CISA en CSAF, TLP:WHITE 2020-2026 (commit e3f8515)
+    url: https://github.com/cisagov/CSAF
+    descarga: "2026-12-24"
+  - nombre: Catálogo KEV de CISA 2026.12.18 (cisagov/kev-data, commit b1ef003)
+    url: https://github.com/cisagov/kev-data
+    descarga: "2026-12-22"
+revision:
+  filtro_automatico: ""
+  revisor_humano: ""
+  fecha_revision: ""

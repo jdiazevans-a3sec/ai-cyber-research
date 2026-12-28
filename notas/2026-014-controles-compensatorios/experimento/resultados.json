@@ -1,0 +1,219 @@
+{
+ "ventana": [
+  2020,
+  2026
+ ],
+ "avisos": 2862,
+ "frases_distintas": 9224,
+ "frases_genericas_3_fabricantes": 58,
+ "casos_sin_parche": 993,
+ "avisos_con_casos": 764,
+ "casos_en_avisos_de_menos_de_50_cve": 966,
+ "nivel": {
+  "n": 993,
+  "corta_vector": 0.284,
+  "solo_contactar": 0.175,
+  "sin_control_concreto": 0.171,
+  "elimina": 0.127,
+  "otro_vector": 0.116,
+  "sin_texto": 0.077,
+  "parche_parcial": 0.028,
+  "sustituir": 0.022
+ },
+ "nivel_sin_avisos_grandes": {
+  "n": 966,
+  "corta_vector": 0.287,
+  "solo_contactar": 0.18,
+  "sin_control_concreto": 0.176,
+  "elimina": 0.13,
+  "otro_vector": 0.096,
+  "sin_texto": 0.079,
+  "parche_parcial": 0.029,
+  "sustituir": 0.023
+ },
+ "nivel_por_vector": {
+  "N": {
+   "n": 615,
+   "corta_vector": 0.302,
+   "solo_contactar": 0.192,
+   "sin_control_concreto": 0.154,
+   "elimina": 0.145,
+   "otro_vector": 0.081,
+   "sin_texto": 0.076,
+   "sustituir": 0.028,
+   "parche_parcial": 0.021
+  },
+  "A": {
+   "n": 103,
+   "sin_control_concreto": 0.223,
+   "solo_contactar": 0.214,
+   "elimina": 0.146,
+   "corta_vector": 0.136,
+   "sin_texto": 0.126,
+   "parche_parcial": 0.078,
+   "otro_vector": 0.058,
+   "sustituir": 0.019
+  },
+  "L": {
+   "n": 205,
+   "corta_vector": 0.332,
+   "sin_control_concreto": 0.205,
+   "otro_vector": 0.151,
+   "solo_contactar": 0.127,
+   "elimina": 0.083,
+   "sin_texto": 0.063,
+   "parche_parcial": 0.024,
+   "sustituir": 0.015
+  },
+  "P": {
+   "n": 43,
+   "sin_control_concreto": 0.233,
+   "corta_vector": 0.209,
+   "solo_contactar": 0.186,
+   "otro_vector": 0.14,
+   "elimina": 0.116,
+   "sin_texto": 0.07,
+   "parche_parcial": 0.047
+  }
+ },
+ "nivel_local_por_interaccion": {
+  "R": {
+   "n": 94,
+   "corta_vector": 0.394,
+   "sin_control_concreto": 0.213,
+   "solo_contactar": 0.16,
+   "otro_vector": 0.096,
+   "sin_texto": 0.053,
+   "parche_parcial": 0.043,
+   "elimina": 0.032,
+   "sustituir": 0.011
+  },
+  "N": {
+   "n": 111,
+   "corta_vector": 0.279,
+   "otro_vector": 0.198,
+   "sin_control_concreto": 0.198,
+   "elimina": 0.126,
+   "solo_contactar": 0.099,
+   "sin_texto": 0.072,
+   "sustituir": 0.018,
+   "parche_parcial": 0.009
+  }
+ },
+ "control_de_red_nombra_puerto_o_protocolo": 0.395,
+ "casos_con_control_de_red": 314,
+ "control_de_red_en_vector_local": 0.215,
+ "edad_dias_p25_p50_p75_p90": [
+  434,
+  919,
+  1585,
+  2047
+ ],
+ "mas_de_1_anio": 0.784,
+ "mas_de_3_anios": 0.431,
+ "kev_sin_parche": {
+  "cves": [
+   "CVE-2021-3156",
+   "CVE-2023-20198",
+   "CVE-2023-4346",
+   "CVE-2025-0994",
+   "CVE-2025-1316",
+   "CVE-2025-20352",
+   "CVE-2026-109618",
+   "CVE-2026-111497",
+   "CVE-2026-31431"
+  ],
+  "nivel": {
+   "n": 14,
+   "sin_control_concreto": 0.286,
+   "solo_contactar": 0.214,
+   "corta_vector": 0.214,
+   "elimina": 0.143,
+   "sin_texto": 0.071,
+   "otro_vector": 0.071
+  },
+  "vector": {
+   "n": 14,
+   "N": 0.857,
+   "L": 0.143
+  }
+ },
+ "por_anio": {
+  "2020": {
+   "n": 69,
+   "corta_vector": 0.275,
+   "elimina": 0.232,
+   "solo_contactar": 0.159,
+   "sin_control_concreto": 0.116,
+   "otro_vector": 0.101,
+   "sustituir": 0.072,
+   "parche_parcial": 0.029,
+   "sin_texto": 0.014
+  },
+  "2021": {
+   "n": 96,
+   "corta_vector": 0.281,
+   "sin_control_concreto": 0.24,
+   "solo_contactar": 0.167,
+   "elimina": 0.156,
+   "otro_vector": 0.104,
+   "sustituir": 0.021,
+   "parche_parcial": 0.021,
+   "sin_texto": 0.01
+  },
+  "2022": {
+   "n": 146,
+   "corta_vector": 0.253,
+   "sin_control_concreto": 0.212,
+   "solo_contactar": 0.164,
+   "elimina": 0.151,
+   "otro_vector": 0.144,
+   "sin_texto": 0.041,
+   "parche_parcial": 0.021,
+   "sustituir": 0.014
+  },
+  "2023": {
+   "n": 115,
+   "corta_vector": 0.383,
+   "sin_control_concreto": 0.217,
+   "solo_contactar": 0.148,
+   "elimina": 0.087,
+   "otro_vector": 0.087,
+   "sin_texto": 0.052,
+   "sustituir": 0.026
+  },
+  "2024": {
+   "n": 146,
+   "corta_vector": 0.356,
+   "sin_control_concreto": 0.171,
+   "solo_contactar": 0.13,
+   "elimina": 0.103,
+   "parche_parcial": 0.082,
+   "sin_texto": 0.075,
+   "otro_vector": 0.062,
+   "sustituir": 0.021
+  },
+  "2025": {
+   "n": 192,
+   "corta_vector": 0.286,
+   "solo_contactar": 0.167,
+   "elimina": 0.161,
+   "sin_control_concreto": 0.13,
+   "otro_vector": 0.104,
+   "sin_texto": 0.094,
+   "parche_parcial": 0.036,
+   "sustituir": 0.021
+  },
+  "2026": {
+   "n": 198,
+   "solo_contactar": 0.278,
+   "corta_vector": 0.197,
+   "sin_control_concreto": 0.167,
+   "sin_texto": 0.167,
+   "elimina": 0.086,
+   "otro_vector": 0.081,
+   "sustituir": 0.015,
+   "parche_parcial": 0.01
+  }
+ }
+}

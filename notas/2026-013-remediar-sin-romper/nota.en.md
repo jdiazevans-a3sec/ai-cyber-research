@@ -162,6 +162,10 @@ Five rules complete the protocol:
 
 The fear of breaking operations is well founded: one patch in 30 to 40 from a mature distribution needs another patch, one automated configuration change in four is disruptive according to its authors, and in OT almost a third of vulnerabilities have no patch. But the answer is not to wait. Waiting a week exposes almost three times as long as deploying in rings and leaves half of the breakage. Rings, with a first ring that covers every configuration and a brake triggered by a health signal, cut broken hosts by up to two orders of magnitude in exchange for about two days of exposure. What decides how much autonomy a closure can take is whether it can be rolled back fast and whether anyone notices when it fails, not the severity of the vulnerability. In OT, where neither holds, autonomy lies at the network boundary and in controls that expire, and the patch is proposed.
 
+# Erratum
+
+The expression that recognizes a mitigation asking to install a version did not match "updating", "upgrading", "migrating" or "has released … version", and those products were counted as unpatched. Corrected, the share of unpatched products goes from 28.3% to 27.5%, the 2020–2022 share from 13–17% to 11–16% and the 2026 share from 46% to 45%. The conclusions do not change. Details in note 2026-014, §6.
+
 # Reproducibility
 
 `experimento/reproducir.sh` downloads the three sources at their pinned commits (`descargar.sh`, about 150 MB, only the paths used) and runs the four analyses: Debian regressions (`regresiones_debian.py`), ICS advisories (`avisos_ot.py`), ComplianceAsCode remediations (`remediaciones_cac.py`) and the simulation (`anillos.py`, seed 20261224). It uses only the Python 3.12 standard library and git, and takes about two minutes. A second run from scratch produced the same result files.
