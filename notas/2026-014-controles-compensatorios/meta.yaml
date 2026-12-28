@@ -3,7 +3,7 @@ titulo: "¿Cortan el vector o solo lo aparentan? Los controles compensatorios qu
 titulo_en: "Do they cut the attack vector or only appear to? The compensating controls vendors publish, in industrial systems and in IT"
 version: "0.1"
 fecha: "2026-12-28"
-estado: borrador
+estado: revisada
 autores:
   - nombre: "Javier Díaz Evans"
     orcid: "https://orcid.org/0009-0009-1798-947X"
@@ -29,6 +29,6 @@ datos:
     url: https://www.cisco.com/.well-known/csaf/
     descarga: "2026-12-28"
 revision:
-  filtro_automatico: ""
-  revisor_humano: ""
-  fecha_revision: ""
+  filtro_automatico: verde (2026-12-28, 46 términos)
+  revisor_humano: "Javier Díaz Evans (autor; checklist completa)"
+  fecha_revision: "2026-12-28"
