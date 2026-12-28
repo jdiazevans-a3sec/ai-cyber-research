@@ -164,7 +164,7 @@ The fear of breaking operations is well founded: one patch in 30 to 40 from a ma
 
 # Erratum
 
-The expression that recognizes a mitigation asking to install a version did not match "updating", "upgrading", "migrating" or "has released … version", and those products were counted as unpatched. Corrected, the share of unpatched products goes from 28.3% to 27.5%, the 2020–2022 share from 13–17% to 11–16% and the 2026 share from 46% to 45%. The conclusions do not change. Details in note 2026-014, §6.
+The expression that recognizes a mitigation asking to install a version did not match "updating", "upgrading", "migrating" or "has released … version", and those products were counted as unpatched. Corrected, the share of unpatched products goes from 28.3% to 27.5%, the 2020–2022 share from 13–17% to 11–16% and the 2026 share from 46% to 45%. The conclusions do not change. Details in note 2026-014, §7.
 
 # Reproducibility
 

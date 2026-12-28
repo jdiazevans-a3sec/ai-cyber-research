@@ -1,13 +1,13 @@
 id: "2026-014"
-titulo: "¿Cortan el vector o solo lo aparentan? Los controles compensatorios que se recomiendan cuando un sistema industrial no tiene parche"
-titulo_en: "Do they cut the attack vector or only appear to? The compensating controls recommended when an industrial system has no patch"
+titulo: "¿Cortan el vector o solo lo aparentan? Los controles compensatorios que publican los fabricantes, en sistemas industriales y en TI"
+titulo_en: "Do they cut the attack vector or only appear to? The compensating controls vendors publish, in industrial systems and in IT"
 version: "0.1"
 fecha: "2026-12-28"
 estado: borrador
 autores:
   - nombre: "Javier Díaz Evans"
     orcid: "https://orcid.org/0009-0009-1798-947X"
-palabras_clave: [compensating controls, operational technology, ICS advisories, CSAF, CVSS, vulnerability remediation, security automation]
+palabras_clave: [compensating controls, workarounds, operational technology, ICS advisories, CSAF, VEX, CVSS, vulnerability remediation, security automation]
 acm_ccs: ["Security and privacy → Systems security", "Computer systems organization → Embedded and cyber-physical systems"]
 idiomas: [es, en]   # nota.md (original) y nota.en.md
 arxiv_categoria: cs.CR
@@ -19,6 +19,15 @@ datos:
   - nombre: Catálogo KEV de CISA 2026.12.18 (cisagov/kev-data, commit b1ef003)
     url: https://github.com/cisagov/kev-data
     descarga: "2026-12-22"
+  - nombre: MSRC, documentos CVRF mensuales 2020-01 a 2026-12 (huellas en experimento/huellas/msrc_sha256.txt)
+    url: https://api.msrc.microsoft.com/cvrf/v3.0/
+    descarga: "2026-12-28"
+  - nombre: Red Hat, archivo CSAF VEX csaf_vex_2026-12-27.tar.zst (sha256 en experimento/descargar_ti.sh)
+    url: https://security.access.redhat.com/data/csaf/v2/vex/
+    descarga: "2026-12-28"
+  - nombre: Cisco, avisos CSAF 2020-2026 (huellas en experimento/huellas/cisco_sha256.txt)
+    url: https://www.cisco.com/.well-known/csaf/
+    descarga: "2026-12-28"
 revision:
   filtro_automatico: ""
   revisor_humano: ""

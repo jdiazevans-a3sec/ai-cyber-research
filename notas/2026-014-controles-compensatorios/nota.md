@@ -1,10 +1,10 @@
 ---
-title: "¿Cortan el vector o solo lo aparentan? Los controles compensatorios que se recomiendan cuando un sistema industrial no tiene parche"
+title: "¿Cortan el vector o solo lo aparentan? Los controles compensatorios que publican los fabricantes, en sistemas industriales y en TI"
 author: "Javier Díaz Evans"
 date: "2026-12-28"
 lang: es
 abstract: |
-  Cuando una vulnerabilidad no tiene parche, la recomendación habitual es un control compensatorio: segmentar, filtrar un puerto, deshabilitar una función. La nota 2026-013 propuso que, en OT, la protección rápida y autónoma venga de esos controles. Esta nota comprueba si los que se publican sirven para eso. Usamos los 2.862 avisos de sistemas industriales de CISA de 2020 a 2026 (CSAF) y nos quedamos con las vulnerabilidades que tienen algún producto sin parche: 993 casos en 764 avisos de 259 fabricantes. Separamos el texto del fabricante de las recomendaciones generales de CISA, descartamos las frases que se repiten de aviso en aviso y, para cada caso, comprobamos si lo que queda corta el vector de ataque que declara su propio CVSS. Solo el 41 % de los casos trae un control que lo haga: el 13 % deshabilita la función o el puerto vulnerable y el 28 % restringe el acceso por el camino del vector. Otro 12 % recomienda controles concretos, pero de otro vector, como un cortafuegos para una vulnerabilidad que se explota en local. El 44 % no trae ningún control concreto: el fabricante no respondió y solo queda contactarle (18 %), el texto remite a otro documento o da consejos generales (17 %), no hay texto (8 %) o el producto está al final de su vida (2 %). Solo el 14 % de los casos trae un control que corta el vector y además nombra el puerto o el protocolo, que es lo mínimo para escribir la regla sin interpretar el texto. Y lo temporal dura: en la fecha del corte, la mediana de los casos lleva 919 días sin parche, y el 43 %, más de tres años. De las vulnerabilidades explotadas (catálogo KEV) que aparecen sin parche, solo 5 de 14 casos traen un control que corte el vector. Concluimos que un producto que aplique controles compensatorios de forma autónoma no puede leerlos de los avisos: tiene que mantener su propio catálogo por vector, con la prueba de que el control corta, su caducidad y su reversión. Incluimos una fe de erratas de la nota 2026-013.
+  Cuando una vulnerabilidad no tiene parche, la recomendación habitual es un control compensatorio: segmentar, filtrar un puerto, deshabilitar una función. La nota 2026-013 propuso que, en OT, la protección rápida y autónoma venga de esos controles. Esta nota comprueba si los que se publican sirven para eso. Usamos los 2.862 avisos de sistemas industriales de CISA de 2020 a 2026 (CSAF) y nos quedamos con las vulnerabilidades que tienen algún producto sin parche: 993 casos en 764 avisos de 259 fabricantes. Separamos el texto del fabricante de las recomendaciones generales de CISA, descartamos las frases que se repiten de aviso en aviso y, para cada caso, comprobamos si lo que queda corta el vector de ataque que declara su propio CVSS. Solo el 41 % de los casos trae un control que lo haga: el 13 % deshabilita la función o el puerto vulnerable y el 28 % restringe el acceso por el camino del vector. Otro 12 % recomienda controles concretos, pero de otro vector, como un cortafuegos para una vulnerabilidad que se explota en local. El 44 % no trae ningún control concreto: el fabricante no respondió y solo queda contactarle (18 %), el texto remite a otro documento o da consejos generales (17 %), no hay texto (8 %) o el producto está al final de su vida (2 %). Solo el 14 % de los casos trae un control que corta el vector y además nombra el puerto o el protocolo, que es lo mínimo para escribir la regla sin interpretar el texto. Y lo temporal dura: en la fecha del corte, la mediana de los casos lleva 919 días sin parche, y el 43 %, más de tres años. De las vulnerabilidades explotadas (catálogo KEV) que aparecen sin parche, solo 5 de 14 casos traen un control que corte el vector. La parte B repite la medida en TI con los avisos de Microsoft (12.606 CVE), Red Hat (35.046 CVE) y Cisco (1.917 avisos) de 2020 a 2026. Ahí el parche casi siempre existe (solo el 0,6 % de las CVE de Microsoft y el 4 % de los avisos de Cisco salen sin él), y por eso casi nadie publica un control para el puente hasta parchear. Estimamos que cierra el vector una medida publicada en el 1 % de las CVE de Microsoft, el 13 % de los avisos de Cisco y el 19 % de las CVE de Red Hat. En las ya explotadas, en el 9 %, el 34 % y el 51 %. Cisco escribe «no hay workarounds» en el 84 % de sus avisos. Red Hat es la excepción: la mitad de las CVE que le afectan siguen sin parche en ningún producto, sobre todo por estar fuera de soporte o pendientes, y una de cada cinco trae una medida concreta. Concluimos que un producto que aplique controles compensatorios de forma autónoma no puede leerlos de los avisos: tiene que mantener su propio catálogo por vector, con la prueba de que el control corta, su caducidad y su reversión. Incluimos una fe de erratas de la nota 2026-013.
 ---
 
 # 1. Introducción y preguntas
@@ -19,6 +19,7 @@ Las preguntas son cuatro:
 - **P2.** ¿Corta ese control el vector de ataque que declara el propio aviso?
 - **P3.** ¿Se puede aplicar sin interpretar el texto, es decir, nombra el puerto, el protocolo o la función?
 - **P4.** ¿Cuánto tiempo tiene que durar el control, y qué pasa con las vulnerabilidades que ya se explotan?
+- **P5.** ¿Cambia algo en TI (Windows, Linux, aplicaciones y red), donde casi siempre hay parche? Es la parte B (§5).
 
 # 2. Contexto
 
@@ -109,7 +110,43 @@ Por año de publicación, la proporción que cierra se mantiene entre el 40 y el
 
 Nueve CVE del catálogo KEV aparecen en 14 casos sin parche. Doce de los 14 son por la red. Solo 5 traen un control que cierra, como una lista de acceso a la interfaz web o deshabilitar la función vulnerable y bloquearla en el cortafuegos. De los otros nueve, ocho remiten al fabricante, a otro documento o a consejos generales, o no traen texto, y uno recomienda un control de otro vector. Una vulnerabilidad que ya se explota, en un equipo que no se va a parchear, es justo donde un control compensatorio debería estar mejor definido, y no lo está.
 
-# 5. Qué implica para la remediación autónoma
+# 5. Parte B: TI (Windows, Linux, aplicaciones y red)
+
+## 5.1 Fuentes y método
+
+Repetimos la medida con tres fabricantes que publican sus avisos en un formato estructurado, todos de 2020 a 2026:
+
+- **Microsoft** (Windows, Office, Exchange, SQL Server y el resto de su software): los documentos CVRF mensuales del MSRC. Contamos las CVE cuya CNA es Microsoft y quitamos las de servicios en la nube que Microsoft arregla sin acción del cliente. Quedan 12.606 CVE. Las medidas van en las remediaciones de tipo *workaround* y *mitigation*.
+- **Red Hat** (RHEL y las aplicaciones que distribuye, de Apache a OpenShift): el archivo VEX en CSAF del 27-12-2026. Contamos las CVE que afectan a algún producto de Red Hat: 35.046.
+- **Cisco** (red, seguridad, colaboración y sus aplicaciones): sus 1.917 avisos CSAF. Cisco da los *workarounds* por aviso, así que la unidad es el aviso, con el vector de su vulnerabilidad más grave.
+
+Marcamos como explotadas las CVE del catálogo KEV, más las que Microsoft marca «Exploited: Yes» y los avisos en los que Cisco dice saber de explotación. Aplicamos la misma clasificación que en la parte A, con las frases genéricas calculadas dentro de cada fuente, y añadimos un nivel: el fabricante **declara que no hay medida** («There are no workarounds that address this vulnerability»).
+
+En TI la clasificación automática se queda corta. Los textos son más largos y nombran objetos que las expresiones no recogen («disable the HQC algorithm family», «no trapflags client excluded»). En una muestra de 40 unidades con texto propio (10 de Microsoft, 15 de Red Hat y 15 de Cisco), revisada a mano, cierran 36, frente a 22 según las expresiones. Por eso medimos con las expresiones lo que es robusto, que es si hay un texto propio o no, y estimamos la proporción que cierra multiplicando la parte con texto propio por la tasa de cierre de la muestra manual de cada fuente: 9 de 10 en Microsoft, 14 de 15 en Red Hat y 13 de 15 en Cisco. Las muestras son pequeñas y los intervalos al 95 % van del 60 al 99 %. Las cifras de esta sección son, por tanto, estimaciones de orden de magnitud.
+
+## 5.2 Resultados
+
+| | OT (parte A) | Microsoft | Red Hat | Cisco |
+| --- | --- | --- | --- | --- |
+| Unidades | 993 casos sin parche | 12.606 CVE | 35.046 CVE | 1.917 avisos |
+| Sin parche en ningún producto | (27,5 % de los productos) | 0,6 % | 48,9 % | 4,3 % |
+| El fabricante declara que no hay medida | — | 0 % | 27 % | 84 % |
+| Trae una medida propia | — | 1,6 % | 20,3 % | 15,5 % |
+| **Cierra el vector** (estimado) | **41 %** | **1 %** | **19 %** | **13 %** |
+| Entre las sin parche | 41 % | 0 de 72 | 14 % | 16 % |
+| **Entre las explotadas** | **5 de 14** | **9 %** (213) | **51 %** (126) | **34 %** (59) |
+
+En TI, el parche casi siempre sale con el aviso: solo el 0,6 % de las CVE de Microsoft y el 4,3 % de los avisos de Cisco salen sin él. Con el parche disponible, el control compensatorio solo hace falta para el puente entre la publicación y la instalación, que la nota 2026-013 midió en días con un despliegue por anillos. Y para ese puente casi nadie publica nada. Microsoft trae una medida estructurada en el 1,6 % de sus CVE, y en el 9,9 % de las explotadas. Si contamos también las FAQ del aviso que hablan de mitigar, deshabilitar o bloquear, se llega al 18,8 % de las explotadas, que sigue dejando ocho de cada diez sin medida publicada en el aviso. Cisco dice de forma explícita que no hay *workaround* en el 84 % de sus avisos. Cuando da uno, suele ser deshabilitar una función con el comando exacto («no feature mpls oam», «no ip http server»), que es la forma más fácil de automatizar de todo el corpus.
+
+Red Hat es distinto. La mitad de las CVE que le afectan no tienen parche en ningún producto: 8.850 están pendientes, 7.570 afectan solo a versiones fuera de soporte y 718 no se arreglarán. Red Hat escribe una medida propia en una de cada cinco CVE, y en más de la mitad de las explotadas. En el 27 % de las CVE escribe su fórmula de que no hay mitigación que cumpla sus criterios.
+
+La medida publicada nombra el objeto (comando, clave de registro, módulo, puerto) en el 0,3 % de las CVE de Microsoft, el 3,1 % de las de Red Hat y el 6,6 % de los avisos de Cisco. Estas cifras salen de las expresiones y son una cota inferior, porque en la muestra manual la mayoría de las medidas que cierran nombran su objeto.
+
+## 5.3 Qué cambia respecto a OT
+
+En OT el problema es que no hay parche, y el control publicado cierra en cuatro de cada diez casos. En TI el problema es el puente: el parche existe, pero tarda días en llegar a toda la flota, y es ahí donde una vulnerabilidad explotada hace daño. Para ese puente el fabricante publica un control que cierra en una de cada diez explotadas de Microsoft, en una de cada tres de Cisco y en la mitad de las de Red Hat. Con Windows, el catálogo de un producto de remediación autónoma tiene que construirse casi entero por su cuenta, con claves de registro, directivas de grupo, reglas del cortafuegos del sistema y la deshabilitación de servicios. Con Cisco y Red Hat se puede partir de lo que publica el fabricante, que cuando existe suele traer el comando, pero hace falta añadirle lo mismo que en OT: el vector que corta, la prueba de que corta y la reversión. Y en Linux hay un segundo uso permanente, el de las versiones fuera de soporte, que se parece más a OT que a TI.
+
+# 6. Qué implica para la remediación autónoma
 
 Si la protección rápida en OT tiene que venir de un control compensatorio aplicado de forma autónoma, el aviso no basta como fuente. Lo que se publica cierra en cuatro de cada diez casos y se puede traducir a una regla sin interpretar en uno de cada siete. Proponemos que cada control de un catálogo de remediación autónoma declare seis cosas antes de poder aplicarse solo:
 
@@ -122,7 +159,7 @@ Si la protección rápida en OT tiene que venir de un control compensatorio apli
 
 Lo que quede fuera del catálogo se propone a una persona, con la evidencia, y se declara «sin control» en lugar de darse por mitigado. Es la misma distinción entre «vacío» y «no medible» de la nota 2026-012, aplicada al cierre: una exposición sin control conocido no está cerrada aunque tenga un ticket.
 
-# 6. Fe de erratas de la nota 2026-013
+# 7. Fe de erratas de la nota 2026-013
 
 Al revisar la selección de esta nota encontramos un error en la expresión que la 2026-013 usó para reconocer una mitigación que pide instalar una versión. Buscaba «update», «upgrade» o «migrate» seguidos de una frontera de palabra, y por eso no reconocía «updating», «upgrading» ni «migrating». Tampoco reconocía «has released … version». Esos productos se contaron como sin parche. Con la expresión corregida (`fe_de_erratas_013.py`, que ejecuta el análisis original cambiando solo la expresión):
 
@@ -135,21 +172,25 @@ Al revisar la selección de esta nota encontramos un error en la expresión que 
 
 Las conclusiones de la 2026-013 no cambian: la proporción sin parche sigue en torno a un 28 % y se multiplica por cuatro de 2021 a 2026.
 
-# 7. Limitaciones
+# 8. Limitaciones
 
 - **Clasificación por palabras.** El nivel exacto acierta en 27 de 40 casos revisados, y el agrupado en 32 de 40. Las proporciones agregadas coinciden con las manuales, pero el nivel de un aviso concreto no es fiable. Las etiquetas manuales son del autor, sin un segundo revisor.
 - **«Corta el vector» es una regla, no una prueba.** Un control de red se acepta para una vulnerabilidad por la red aunque deje dentro al atacante que ya está en la zona permitida. Medimos si el control apunta al camino correcto, no si lo cierra del todo.
 - **El vector de los componentes de terceros.** El CVSS de una CVE del núcleo describe el núcleo, no el equipo. En un controlador, una vulnerabilidad del núcleo «por la red» puede ser local en la práctica. Agrupar por caso reduce su peso, pero no corrige el vector.
 - **Edad como cota superior.** Contamos desde la primera publicación del aviso. Un parche publicado por el fabricante sin actualización del aviso no se ve.
-- **Solo avisos industriales de CISA.** Los avisos de TI tienen otra estructura y no se miden aquí. Lo que mide esta nota es lo que recibe quien opera OT a partir de la fuente pública más completa, no lo que cada fabricante documenta en sus propios manuales.
+- **Fuentes de OT.** En la parte A usamos solo los avisos industriales de CISA, la fuente pública más completa para OT, y no lo que cada fabricante documenta en sus propios manuales.
+- **TI: tres fabricantes y un estimador con muestras pequeñas.** Microsoft, Red Hat y Cisco no son toda la TI, y la proporción que cierra se estima con 10 a 15 casos revisados a mano por fuente. Microsoft publica también medidas en entradas de blog y artículos de soporte que no están en el CVRF, y Cisco da los *workarounds* por aviso y no por vulnerabilidad. Las unidades (caso, CVE, aviso) no son iguales entre fuentes, así que la comparación vale como orden de magnitud.
+- **Gravedad en Red Hat.** No separamos por gravedad, y Red Hat deja sin corregir en versiones antiguas sobre todo lo que considera de menor impacto. La cifra de sin parche no debe leerse como «la mitad de las vulnerabilidades graves de Linux no tienen parche».
 
-# 8. Conclusiones
+# 9. Conclusiones
 
 Cuando un sistema industrial no tiene parche, el aviso recomienda un control que corta el vector de ataque en cuatro de cada diez casos, y uno que se pueda aplicar sin interpretar en uno de cada siete. En el resto, el control o no existe, o es una fórmula general, o protege por otro camino. Y como el parche tarda años en llegar, si llega, ese control es la protección real del equipo. Para que un producto aplique controles compensatorios por su cuenta, tiene que llevar su propio catálogo: cada control con el vector que corta, su objeto, la prueba de que corta, el modo observación, la reversión y una revisión periódica. Lo que no esté en el catálogo no se da por mitigado.
 
+En TI el parche casi siempre existe y el hueco está en el puente hasta instalarlo. Ahí los fabricantes publican todavía menos: estimamos que cierran el vector el 1 % de las CVE de Microsoft, el 13 % de los avisos de Cisco y el 19 % de las CVE de Red Hat, y entre las explotadas, el 9 %, el 34 % y el 51 %. El catálogo propio hace falta también en TI, y con Windows hay que construirlo casi entero.
+
 # Reproducibilidad
 
-`experimento/reproducir.sh` descarga los avisos CSAF de CISA en su commit fijado y el catálogo KEV con su sha256 (`descargar.sh`, unos 120 MB), y ejecuta `compensatorios.py` y `fe_de_erratas_013.py`. Solo usa la biblioteca estándar de Python 3.12, git y curl, y tarda menos de un minuto. Los resultados están en `resultados.json` y `erratas_013.json`. La segunda muestra revisada a mano está en `muestra_revisada.csv`.
+`experimento/reproducir.sh` descarga los avisos CSAF de CISA en su commit fijado y el catálogo KEV con su sha256 (`descargar.sh`, unos 120 MB), y ejecuta `compensatorios.py` y `fe_de_erratas_013.py`. Solo usa la biblioteca estándar de Python 3.12, git y curl, y tarda menos de un minuto. Los resultados están en `resultados.json` y `erratas_013.json`. La segunda muestra revisada a mano está en `muestra_revisada.csv`. La parte B la descarga y la resume `descargar_ti.sh` (unos 820 MB más, necesita zstd), con `resumir_msrc.py`, `resumir_redhat.py` y `resumir_cisco.py`, y la mide `ti.py`, con la muestra manual de `muestra_revisada_b.csv`. Su resultado está en `resultados_ti.json`. El MSRC y Cisco actualizan sus documentos y Red Hat publica un archivo nuevo cada día, así que guardamos en `huellas/` y en `descargar_ti.sh` las huellas sha256 de lo que usamos el 28-12-2026, y el script avisa si algo ha cambiado.
 
 # Uso de IA
 
@@ -159,12 +200,15 @@ El código del experimento y el borrador de la nota se escribieron con ayuda de 
 
 - CISA (2026). *CSAF advisories* (avisos ICS, TLP:WHITE). https://github.com/cisagov/CSAF
 - CISA (2026). *Known Exploited Vulnerabilities Catalog*. https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+- Cisco (2026). *Cisco Security Advisories, CSAF*. https://www.cisco.com/.well-known/csaf/
 - Díaz Evans, J. (2026). EPSS frente a KEV (nota 2026-011). https://doi.org/10.5281/zenodo.25528782
 - Díaz Evans, J. (2026). Cuando el fallo parece un «no hay nada» (nota 2026-012). https://doi.org/10.5281/zenodo.25576078
 - Díaz Evans, J. (2026). Cerrar sin romper (nota 2026-013). https://doi.org/10.5281/zenodo.25596383
 - FIRST (2019). *Common Vulnerability Scoring System v3.1: Specification Document*.
 - IEC (2013). *IEC 62443-3-3: Industrial communication networks — Network and system security — Part 3-3: System security requirements and security levels*.
+- Microsoft Security Response Center (2026). *MSRC CVRF API v3.0*. https://api.msrc.microsoft.com/cvrf/v3.0/
 - OASIS (2022). *Common Security Advisory Framework Version 2.0*. OASIS Standard.
 - PCI Security Standards Council (2022). *PCI DSS v4.0*. Apéndice B, «Compensating Controls».
+- Red Hat Product Security (2026). *CSAF VEX files*. https://security.access.redhat.com/data/csaf/v2/vex/
 - Souppaya, M. y Scarfone, K. (2022). *Guide to Enterprise Patch Management Planning: Preventive Maintenance for Technology*. NIST SP 800-40 Rev. 4.
 - Stouffer, K., Pease, M., Tang, C., Zimmerman, T., Pillitteri, V., Lightman, S., Hahn, A., Saravia, S., Sherule, A. y Thompson, M. (2023). *Guide to Operational Technology (OT) Security*. NIST SP 800-82 Rev. 3.

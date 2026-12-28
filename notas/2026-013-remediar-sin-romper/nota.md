@@ -164,7 +164,7 @@ El miedo a romper la operación tiene base: uno de cada 30 a 40 parches de una d
 
 # Fe de erratas
 
-La expresión que reconoce una mitigación que pide instalar una versión no casaba con «updating», «upgrading», «migrating» ni «has released … version», y esos productos se contaron como sin parche. Corregida, la proporción de productos sin parche pasa del 28,3 % al 27,5 %, la de 2020–2022 del 13–17 % al 11–16 % y la de 2026 del 46 % al 45 %. Las conclusiones no cambian. Detalle en la nota 2026-014, §6.
+La expresión que reconoce una mitigación que pide instalar una versión no casaba con «updating», «upgrading», «migrating» ni «has released … version», y esos productos se contaron como sin parche. Corregida, la proporción de productos sin parche pasa del 28,3 % al 27,5 %, la de 2020–2022 del 13–17 % al 11–16 % y la de 2026 del 46 % al 45 %. Las conclusiones no cambian. Detalle en la nota 2026-014, §7.
 
 # Reproducibilidad
 
