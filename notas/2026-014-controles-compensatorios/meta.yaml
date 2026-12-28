@@ -11,7 +11,7 @@ palabras_clave: [compensating controls, workarounds, operational technology, ICS
 acm_ccs: ["Security and privacy → Systems security", "Computer systems organization → Embedded and cyber-physical systems"]
 idiomas: [es, en]   # nota.md (original) y nota.en.md
 arxiv_categoria: cs.CR
-doi: ""
+doi: "10.5281/zenodo.25715445"
 datos:
   - nombre: Avisos ICS de CISA en CSAF, TLP:WHITE 2020-2026 (commit e3f8515)
     url: https://github.com/cisagov/CSAF
