@@ -1,0 +1,21 @@
+ruta,veredicto,nota
+detections/cloud/microsoft_intune_bulk_wipe.yml,valida,5 borrados por usuario en la pasada de 60 min
+detections/application/cisco_ai_defense_repeated_high_risk_activity.yml,valida,agrupa por _time con span de 10 min
+rules/integrations/okta/credential_access_okta_brute_force_multi_source.toml,valida,10 intentos y 5 IP en 30 min; el umbral leído es el de intentos
+rules/macos/discovery_potential_network_sweep_via_ping_or_netcat.toml,valida,25 destinos en 9 min
+rules/integrations/okta/credential_access_attempts_to_brute_force_okta_user_account.toml,valida,3 bloqueos en 180 min
+rules/integrations/azure/credential_access_entra_id_suspicious_signin.toml,valida,2 IP distintas en 60 min
+detections/endpoint/windows_smb_share_write_check_with_random_temporary_names.yml,valida,más de 1 recurso en 15 min
+detections/endpoint/windows_rapid_authentication_on_multiple_hosts.yml,valida,más de 30 equipos en 5 min
+detections/cloud/o365_exfiltration_via_file_download.yml,valida,más de 50 ficheros en la pasada de 60 min
+detections/endpoint/windows_detect_network_scanner_behavior.yml,valida,más de 10 puertos en 5 min
+rules/integrations/macos/credential_access_potential_macos_ssh_bruteforce_via_security_events.toml,valida,20 intentos en 9 min
+rules/integrations/aws/credential_access_root_console_failure_brute_force.toml,valida,10 fallos en 6 min
+rules/cross-platform/initial_access_elastic_defend_alert_genai_utility_descendant.toml,valida,2 detecciones distintas en 9 min
+rules/integrations/github/discovery_github_api_sensitive_resource_enumeration.toml,valida,15 llamadas en tramos de 10 min
+rules/network/discovery_potential_syn_port_scan_detected.toml,valida,250 puertos en 9 min
+detections/web/http_duplicated_header.yml,artefacto,cuenta cabeceras repetidas dentro de una misma petición: ir despacio no cambia nada
+detections/application/cisco_asa___reconnaissance_command_activity.yml,valida,7 comandos distintos en 5 min
+rules/integrations/github/execution_github_ueba_multiple_behavior_alerts_from_account.toml,valida,5 reglas distintas en 60 min
+detections/cloud/azure_ad_multiple_failed_mfa_requests_for_user.yml,valida,más de 10 fallos de MFA en 10 min
+rules/integrations/openai_chatgpt_enterprise/collection_openai_chatgpt_enterprise_google_drive_sensitive_query_burst.toml,valida,5 consultas distintas en 5 min

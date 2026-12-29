@@ -1,0 +1,20 @@
+id: "2026-017"
+titulo: "¿Llega a tiempo el SIEM? La velocidad de un atacante con agentes frente a la programación de 4.314 reglas públicas"
+titulo_en: "Does the SIEM arrive in time? The speed of an agent-driven attacker against the scheduling of 4,314 public rules"
+version: "0.1"
+fecha: "2026-12-29"
+estado: borrador
+autores:
+  - nombre: "Javier Díaz Evans"
+    orcid: "https://orcid.org/0009-0009-1798-947X"
+palabras_clave: [detection engineering, SIEM, scheduled search, detection latency, low and slow, threshold rules, sequence rules, agentic attacks]
+acm_ccs: ["Security and privacy → Intrusion/anomaly detection and malware mitigation", "Computing methodologies → Multi-agent systems"]
+idiomas: [es, en]   # nota.md (original) y nota.en.md
+arxiv_categoria: cs.CR
+datos:
+  - nombre: Splunk ESCU (splunk/security_content, commit f6a6e42)
+    url: https://github.com/splunk/security_content
+    descarga: "2026-12-29"
+  - nombre: Elastic detection-rules (elastic/detection-rules, commit ac02ecf)
+    url: https://github.com/elastic/detection-rules
+    descarga: "2026-12-29"

@@ -1,0 +1,11 @@
+ruta,veredicto,nota
+windows/command_and_control_remote_file_copy_scripts.toml,controla,el script puede esperar antes de conectar
+linux/privilege_escalation_suspicious_uid_guid_elevation.toml,controla,quien escribe el código decide la espera
+linux/lateral_movement_telnet_network_activity_external.toml,controla,sin maxspan: basta pasar de la ventana de 9 min
+linux/privilege_escalation_gdb_sys_ptrace_netcon.toml,controla,pasos del propio atacante
+linux/impact_potential_linux_ransomware_note_detected.toml,controla,el cifrador puede esperar entre renombrar y dejar la nota
+integrations/okta/persistence_stolen_credentials_used_to_login_to_okta_account_after_mfa_reset.toml,controla,pero hace falta esperar 12 h
+windows/privilege_escalation_krbrelayup_service_creation.toml,controla,pasos del propio atacante
+windows/lateral_movement_dcom_mmc20.toml,controla,pasos del propio atacante
+windows/credential_access_dollar_account_relay_ntlm.toml,no_controla,"el segundo paso lo provoca el sistema coaccionado, no el atacante"
+windows/execution_windows_script_from_internet.toml,controla,basta esperar más de 3 min entre descargar y ejecutar

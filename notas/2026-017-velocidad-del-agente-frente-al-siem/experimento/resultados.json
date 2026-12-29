@@ -1,0 +1,125 @@
+{
+ "fuentes_velocidad_atacante": {
+  "exfil_mas_rapida_min": 72,
+  "ruptura_mas_rapida_s": 27,
+  "ruptura_media_min": 29
+ },
+ "latencia": {
+  "elastic": {
+   "demora_media_min": {
+    "media": 3.62,
+    "mediana": 2.5
+   },
+   "ml": 109,
+   "p_alerta_antes_de_exfil_mas_rapida_pct": 99.9,
+   "p_alerta_antes_de_ruptura_mas_rapida_pct": 8.8,
+   "p_alerta_antes_de_ruptura_media_pct": 99.0,
+   "periodo_min": {
+    "<=5": 85.9,
+    ">=60": 1.7,
+    "mediana": 5.0
+   },
+   "reglas": 2351,
+   "ventana_menor_que_periodo": 1
+  },
+  "escu": {
+   "demora_dos_saltos_min": {
+    "maxima": 140.0,
+    "media": 80.0,
+    "minima": 20.0
+   },
+   "demora_min": {
+    "maxima": 70.0,
+    "media": 40.0,
+    "minima": 10.0
+   },
+   "p_alerta_antes_de_exfil_mas_rapida_pct": 100.0,
+   "p_alerta_antes_de_ruptura_mas_rapida_pct": 0.0,
+   "p_alerta_antes_de_ruptura_media_pct": 31.7,
+   "p_dos_saltos_antes_de_exfil_mas_rapida_pct": 37.6,
+   "p_dos_saltos_antes_de_ruptura_media_pct": 1.1,
+   "programacion": {
+    "cron": "0 * * * *",
+    "earliest": "-70m@m",
+    "latest": "-10m@m",
+    "periodo_min": 60.0,
+    "ventana_min": 60.0
+   },
+   "reglas": {
+    "hallazgo": 1073,
+    "solo_riesgo": 890
+   }
+  }
+ },
+ "lentitud": {
+  "correlaciones_escu": {
+   "con_umbral": 13,
+   "reglas": 16,
+   "umbral_mediana": 4,
+   "ventana_min": 60.0
+  },
+  "novedad": {
+   "historia_dias": {
+    "max": 30.0,
+    "mediana": 7.0,
+    "min": 1.0
+   },
+   "reglas": 257
+  },
+  "secuencias": {
+   "<=10min_pct": 94.4,
+   "<=10s_pct": 31.3,
+   "<=1min_pct": 76.8,
+   "con_maxspan": 189,
+   "espera_s": {
+    "mediana": 30.0
+   },
+   "reglas": 198
+  },
+  "umbral": {
+   "acciones": 100,
+   "clave_no_multiplicable": {
+    "en_24h_pct": 39.2,
+    "horas_mediana": 25.0,
+    "reglas": 51
+   },
+   "con_1_claves": {
+    "en_1h_pct": 30.4,
+    "en_24h_pct": 70.2,
+    "en_8h_pct": 55.4,
+    "horas_mediana": 5.38
+   },
+   "con_20_claves": {
+    "en_1h_pct": 68.9,
+    "en_24h_pct": 98.0,
+    "en_8h_pct": 93.4,
+    "horas_mediana": 0.5
+   },
+   "con_5_claves": {
+    "en_1h_pct": 48.5,
+    "en_24h_pct": 93.6,
+    "en_8h_pct": 77.8,
+    "horas_mediana": 1.11
+   },
+   "reglas": 392,
+   "ritmo_max_por_hora": {
+    "mediana": 19.0
+   },
+   "ventana_min": {
+    "<=10": 48.2,
+    "<=60": 91.3,
+    "mediana": 15.0
+   }
+  }
+ },
+ "revision_manual": {
+  "secuencias": {
+   "controla": 9,
+   "no_controla": 1
+  },
+  "umbrales": {
+   "artefacto": 1,
+   "valida": 19
+  }
+ }
+}
