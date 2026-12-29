@@ -10,7 +10,7 @@ Autor: Javier Díaz Evans · ORCID: [0009-0009-1798-947X](https://orcid.org/0009
 
 ## Cómo citar
 
-Díaz Evans, J. (2026). *Notas de investigación: IA aplicada a la ciberseguridad* (v0.1.13). Zenodo. https://doi.org/10.5281/zenodo.25744766
+Díaz Evans, J. (2026). *Notas de investigación: IA aplicada a la ciberseguridad* (v0.1.14). Zenodo. https://doi.org/10.5281/zenodo.25752555
 
 Para citar siempre la última versión, usa el DOI del conjunto: https://doi.org/10.5281/zenodo.25042356. GitHub ofrece también la cita en «Cite this repository» a partir de `CITATION.cff`.
 
@@ -39,7 +39,7 @@ Para citar siempre la última versión, usa el DOI del conjunto: https://doi.org
 | [2026-013](notas/2026-013-remediar-sin-romper/nota.md) | Cerrar sin romper: cuánta autonomía admite la remediación de vulnerabilidades en servidores, puestos, nube y OT | [Closing without breaking: how much autonomy vulnerability remediation can take on servers, endpoints, cloud and OT](notas/2026-013-remediar-sin-romper/nota.en.md) | revisada | [10.5281/zenodo.25596383](https://doi.org/10.5281/zenodo.25596383) |
 | [2026-014](notas/2026-014-controles-compensatorios/nota.md) | ¿Cortan el vector o solo lo aparentan? Los controles compensatorios que publican los fabricantes, en sistemas industriales y en TI | [Do they cut the attack vector or only appear to? The compensating controls vendors publish, in industrial systems and in IT](notas/2026-014-controles-compensatorios/nota.en.md) | revisada | [10.5281/zenodo.25715445](https://doi.org/10.5281/zenodo.25715445) |
 | [2026-015](notas/2026-015-exploit-publico-antes-del-kev/nota.md) | ¿Llega antes el exploit o el catálogo? Código de explotación público y entradas en KEV | [Which comes first, the exploit or the catalog? Public exploit code and KEV entries](notas/2026-015-exploit-publico-antes-del-kev/nota.en.md) | revisada | [10.5281/zenodo.25744766](https://doi.org/10.5281/zenodo.25744766) |
-| [2026-016](notas/2026-016-deteccion-frente-a-enjambre/nota.md) | ¿Se queda corta la detección ante un enjambre de agentes? Fragilidad, umbrales y visibilidad de 8.320 reglas públicas de SIEM y EDR | [Does detection fall short against a swarm of agents? Fragility, thresholds and visibility of 8,320 public SIEM and EDR rules](notas/2026-016-deteccion-frente-a-enjambre/nota.en.md) | revisada | — |
+| [2026-016](notas/2026-016-deteccion-frente-a-enjambre/nota.md) | ¿Se queda corta la detección ante un enjambre de agentes? Fragilidad, umbrales y visibilidad de 8.320 reglas públicas de SIEM y EDR | [Does detection fall short against a swarm of agents? Fragility, thresholds and visibility of 8,320 public SIEM and EDR rules](notas/2026-016-deteccion-frente-a-enjambre/nota.en.md) | revisada | [10.5281/zenodo.25752555](https://doi.org/10.5281/zenodo.25752555) |
 
 ## Licencias
 

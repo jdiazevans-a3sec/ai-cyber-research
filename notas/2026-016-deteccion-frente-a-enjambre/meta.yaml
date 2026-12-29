@@ -11,6 +11,7 @@ palabras_clave: [detection engineering, Sigma, Atomic Red Team, evasion, thresho
 acm_ccs: ["Security and privacy → Intrusion/anomaly detection and malware mitigation", "Computing methodologies → Multi-agent systems"]
 idiomas: [es, en]   # nota.md (original) y nota.en.md
 arxiv_categoria: cs.CR
+doi: "10.5281/zenodo.25752555"
 datos:
   - nombre: Sigma rules (SigmaHQ/sigma, commit 7e5653f)
     url: https://github.com/SigmaHQ/sigma
