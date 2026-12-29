@@ -1,0 +1,29 @@
+id: "2026-016"
+titulo: "¿Se queda corta la detección ante un enjambre de agentes? Fragilidad, umbrales y visibilidad de 8.320 reglas públicas de SIEM y EDR"
+titulo_en: "Does detection fall short against a swarm of agents? Fragility, thresholds and visibility of 8,320 public SIEM and EDR rules"
+version: "0.1"
+fecha: "2026-12-29"
+estado: borrador
+autores:
+  - nombre: "Javier Díaz Evans"
+    orcid: "https://orcid.org/0009-0009-1798-947X"
+palabras_clave: [detection engineering, Sigma, Atomic Red Team, evasion, threshold rules, agentic attacks, MITRE ATLAS, SIEM, EDR]
+acm_ccs: ["Security and privacy → Intrusion/anomaly detection and malware mitigation", "Computing methodologies → Multi-agent systems"]
+idiomas: [es, en]   # nota.md (original) y nota.en.md
+arxiv_categoria: cs.CR
+datos:
+  - nombre: Sigma rules (SigmaHQ/sigma, commit 7e5653f)
+    url: https://github.com/SigmaHQ/sigma
+    descarga: "2026-12-29"
+  - nombre: Atomic Red Team (redcanaryco/atomic-red-team, commit a0e3f9b), solo las definiciones de las pruebas
+    url: https://github.com/redcanaryco/atomic-red-team
+    descarga: "2026-12-29"
+  - nombre: Splunk ESCU (splunk/security_content, commit f6a6e42)
+    url: https://github.com/splunk/security_content
+    descarga: "2026-12-29"
+  - nombre: Elastic detection-rules (elastic/detection-rules, commit ac02ecf)
+    url: https://github.com/elastic/detection-rules
+    descarga: "2026-12-29"
+  - nombre: MITRE ATLAS 5.6.0 (mitre-atlas/atlas-data, commit 779ecb9)
+    url: https://github.com/mitre-atlas/atlas-data
+    descarga: "2026-12-29"

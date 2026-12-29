@@ -1,0 +1,668 @@
+{
+ "parte1": {
+  "campos_de_las_que_caen_con_todas": {
+   "CommandLine": 72.2,
+   "Description": 3.7,
+   "Image": 65.9,
+   "OriginalFileName": 26.7,
+   "ParentCommandLine": 3.3,
+   "ParentImage": 7.4,
+   "Product": 2.2,
+   "ScriptBlockText": 19.3
+  },
+  "campos_de_las_que_resisten_todas": {
+   "CommandLine": 64.8,
+   "Description": 2.8,
+   "Hashes": 2.8,
+   "Image": 63.9,
+   "OriginalFileName": 63.0,
+   "ParentImage": 6.5,
+   "Product": 2.8,
+   "ScriptBlockText": 24.1
+  },
+  "n_caen_todas": 270,
+  "n_resisten_todas": 108,
+  "por_plataforma": {
+   "linux": {
+    "alguna_variante_sencilla_evade_pct": 95.0,
+    "con_alguna_regla": 258,
+    "con_regla_especifica": 60,
+    "pct_alguna": 61.0,
+    "pct_especifica": 14.2,
+    "pruebas": 423,
+    "variantes": {
+     "comillas": {
+      "alguna_sigue_pct": 100.0,
+      "especifica_sigue_pct": 100.0,
+      "misma_regla_especifica_pct": 100.0,
+      "solo_reglas_nuevas": 0
+     },
+     "espacios": {
+      "alguna_sigue_pct": 100.0,
+      "especifica_sigue_pct": 100.0,
+      "misma_regla_especifica_pct": 100.0,
+      "solo_reglas_nuevas": 0
+     },
+     "guiones": {
+      "alguna_sigue_pct": 100.0,
+      "especifica_sigue_pct": 100.0,
+      "misma_regla_especifica_pct": 100.0,
+      "solo_reglas_nuevas": 0
+     },
+     "ofuscar_lanzador": {
+      "alguna_sigue_pct": 67.8,
+      "especifica_sigue_pct": 91.7,
+      "misma_regla_especifica_pct": 91.7,
+      "solo_reglas_nuevas": 2
+     },
+     "ofuscar_ps": {
+      "alguna_sigue_pct": 100.0,
+      "especifica_sigue_pct": 100.0,
+      "misma_regla_especifica_pct": 100.0,
+      "solo_reglas_nuevas": 0
+     },
+     "renombrar": {
+      "alguna_sigue_pct": 70.2,
+      "especifica_sigue_pct": 13.3,
+      "misma_regla_especifica_pct": 13.3,
+      "solo_reglas_nuevas": 0
+     },
+     "todas": {
+      "alguna_sigue_pct": 3.5,
+      "especifica_sigue_pct": 3.3,
+      "misma_regla_especifica_pct": 3.3,
+      "solo_reglas_nuevas": 5
+     }
+    }
+   },
+   "macos": {
+    "alguna_variante_sencilla_evade_pct": 84.9,
+    "con_alguna_regla": 107,
+    "con_regla_especifica": 53,
+    "pct_alguna": 42.0,
+    "pct_especifica": 20.8,
+    "pruebas": 255,
+    "variantes": {
+     "comillas": {
+      "alguna_sigue_pct": 100.0,
+      "especifica_sigue_pct": 100.0,
+      "misma_regla_especifica_pct": 100.0,
+      "solo_reglas_nuevas": 0
+     },
+     "espacios": {
+      "alguna_sigue_pct": 100.0,
+      "especifica_sigue_pct": 100.0,
+      "misma_regla_especifica_pct": 100.0,
+      "solo_reglas_nuevas": 0
+     },
+     "guiones": {
+      "alguna_sigue_pct": 100.0,
+      "especifica_sigue_pct": 100.0,
+      "misma_regla_especifica_pct": 100.0,
+      "solo_reglas_nuevas": 0
+     },
+     "ofuscar_lanzador": {
+      "alguna_sigue_pct": 97.2,
+      "especifica_sigue_pct": 96.2,
+      "misma_regla_especifica_pct": 96.2,
+      "solo_reglas_nuevas": 0
+     },
+     "ofuscar_ps": {
+      "alguna_sigue_pct": 100.0,
+      "especifica_sigue_pct": 100.0,
+      "misma_regla_especifica_pct": 100.0,
+      "solo_reglas_nuevas": 0
+     },
+     "renombrar": {
+      "alguna_sigue_pct": 18.7,
+      "especifica_sigue_pct": 18.9,
+      "misma_regla_especifica_pct": 18.9,
+      "solo_reglas_nuevas": 0
+     },
+     "todas": {
+      "alguna_sigue_pct": 14.0,
+      "especifica_sigue_pct": 11.3,
+      "misma_regla_especifica_pct": 11.3,
+      "solo_reglas_nuevas": 0
+     }
+    }
+   },
+   "windows": {
+    "alguna_variante_sencilla_evade_pct": 48.6,
+    "con_alguna_regla": 872,
+    "con_regla_especifica": 537,
+    "pct_alguna": 66.0,
+    "pct_especifica": 40.6,
+    "pruebas": 1322,
+    "variantes": {
+     "comillas": {
+      "alguna_sigue_pct": 88.4,
+      "especifica_sigue_pct": 84.4,
+      "misma_regla_especifica_pct": 84.4,
+      "solo_reglas_nuevas": 0
+     },
+     "espacios": {
+      "alguna_sigue_pct": 99.9,
+      "especifica_sigue_pct": 99.3,
+      "misma_regla_especifica_pct": 99.3,
+      "solo_reglas_nuevas": 0
+     },
+     "guiones": {
+      "alguna_sigue_pct": 95.6,
+      "especifica_sigue_pct": 93.9,
+      "misma_regla_especifica_pct": 93.7,
+      "solo_reglas_nuevas": 1
+     },
+     "ofuscar_lanzador": {
+      "alguna_sigue_pct": 93.3,
+      "especifica_sigue_pct": 89.6,
+      "misma_regla_especifica_pct": 89.2,
+      "solo_reglas_nuevas": 52
+     },
+     "ofuscar_ps": {
+      "alguna_sigue_pct": 87.2,
+      "especifica_sigue_pct": 82.3,
+      "misma_regla_especifica_pct": 82.1,
+      "solo_reglas_nuevas": 16
+     },
+     "renombrar": {
+      "alguna_sigue_pct": 94.8,
+      "especifica_sigue_pct": 91.2,
+      "misma_regla_especifica_pct": 90.7,
+      "solo_reglas_nuevas": 21
+     },
+     "todas": {
+      "alguna_sigue_pct": 77.1,
+      "especifica_sigue_pct": 47.3,
+      "misma_regla_especifica_pct": 44.1,
+      "solo_reglas_nuevas": 262
+     }
+    }
+   }
+  },
+  "reglas_de_arnes": [
+   "Linux Base64 Encoded Pipe to Shell",
+   "Linux Shell Pipe to Shell",
+   "Non Interactive PowerShell Process Spawned",
+   "Suspicious Execution of Powershell with Base64"
+  ],
+  "reglas_especificas_que_disparan": 409,
+  "reglas_evaluables": 1547,
+  "reglas_no_evaluables": {
+   "User|fieldref": 1
+  },
+  "reglas_que_resisten_siempre_pct": {
+   "comillas": 83.9,
+   "espacios": 98.0,
+   "guiones": 92.2,
+   "ofuscar_lanzador": 81.2,
+   "ofuscar_ps": 80.4,
+   "renombrar": 73.8,
+   "todas": 26.4
+  }
+ },
+ "parte2": {
+  "clase_clave": {
+   "elastic": {
+    "destino": {
+     "n": 26,
+     "pct": 11.3
+    },
+    "equipo": {
+     "n": 32,
+     "pct": 13.9
+    },
+    "global": {
+     "n": 4,
+     "pct": 1.7
+    },
+    "identidad": {
+     "n": 63,
+     "pct": 27.4
+    },
+    "multiplicable_pct": 78.7,
+    "origen+destino": {
+     "n": 36,
+     "pct": 15.7
+    },
+    "origen_red": {
+     "n": 50,
+     "pct": 21.7
+    },
+    "otro": {
+     "n": 19,
+     "pct": 8.3
+    }
+   },
+   "escu": {
+    "destino": {
+     "n": 7,
+     "pct": 3.8
+    },
+    "equipo": {
+     "n": 21,
+     "pct": 11.4
+    },
+    "global": {
+     "n": 3,
+     "pct": 1.6
+    },
+    "identidad": {
+     "n": 58,
+     "pct": 31.4
+    },
+    "multiplicable_pct": 82.7,
+    "objeto_de_riesgo": {
+     "n": 14,
+     "pct": 7.6
+    },
+    "origen+destino": {
+     "n": 46,
+     "pct": 24.9
+    },
+    "origen_red": {
+     "n": 28,
+     "pct": 15.1
+    },
+    "otro": {
+     "n": 8,
+     "pct": 4.3
+    }
+   },
+   "total": {
+    "destino": {
+     "n": 33,
+     "pct": 8.0
+    },
+    "equipo": {
+     "n": 53,
+     "pct": 12.8
+    },
+    "global": {
+     "n": 7,
+     "pct": 1.7
+    },
+    "identidad": {
+     "n": 121,
+     "pct": 29.2
+    },
+    "multiplicable_pct": 80.5,
+    "objeto_de_riesgo": {
+     "n": 14,
+     "pct": 3.4
+    },
+    "origen+destino": {
+     "n": 82,
+     "pct": 19.8
+    },
+    "origen_red": {
+     "n": 78,
+     "pct": 18.8
+    },
+    "otro": {
+     "n": 27,
+     "pct": 6.5
+    }
+   }
+  },
+  "enjambre_reparte": {
+   "por_acciones": {
+    "10": {
+     "con_100_pct": 95.2,
+     "con_1_agente_pct": 34.7,
+     "con_20_pct": 95.2,
+     "con_5_pct": 78.7,
+     "k_mediana": 2.0,
+     "no_evadible_pct": 4.8
+    },
+    "100": {
+     "con_100_pct": 95.2,
+     "con_1_agente_pct": 4.5,
+     "con_20_pct": 54.2,
+     "con_5_pct": 24.3,
+     "k_mediana": 20.0,
+     "no_evadible_pct": 4.8
+    },
+    "1000": {
+     "con_100_pct": 34.7,
+     "con_1_agente_pct": 0.3,
+     "con_20_pct": 10.5,
+     "con_5_pct": 3.0,
+     "k_mediana": 200.0,
+     "no_evadible_pct": 4.8
+    }
+   },
+   "reglas": 334
+  },
+  "novedad": {
+   "clase": {
+    "destino": 25,
+    "equipo": 70,
+    "identidad": 52,
+    "origen+destino": 62,
+    "origen_red": 30,
+    "otro": 18
+   },
+   "por_origen_pct": 83.3,
+   "reglas": 257
+  },
+  "reglas_umbral": {
+   "elastic": 230,
+   "escu": 185
+  },
+  "umbral_1_pct": 5.5,
+  "umbral_cuartiles": [
+   2.0,
+   5.0,
+   20.0
+  ],
+  "umbral_mediana": 5.0
+ },
+ "parte3": {
+  "atlas": {
+   "ids_no_en_version": [
+    "AML.T0110.002",
+    "AML.T0125"
+   ],
+   "mas_citadas": [
+    [
+     "AML.T0012",
+     "Valid Accounts",
+     32
+    ],
+    [
+     "AML.T0053",
+     "AI Agent Tool Invocation",
+     20
+    ],
+    [
+     "AML.T0051",
+     "LLM Prompt Injection",
+     18
+    ],
+    [
+     "AML.T0054",
+     "LLM Jailbreak",
+     16
+    ],
+    [
+     "AML.T0055",
+     "Unsecured Credentials",
+     12
+    ],
+    [
+     "AML.T0085",
+     "Data from AI Services",
+     11
+    ],
+    [
+     "AML.T0081",
+     "Modify AI Agent Configuration",
+     10
+    ],
+    [
+     "AML.T0057",
+     "LLM Data Leakage",
+     10
+    ],
+    [
+     "AML.T0025",
+     "Exfiltration via Cyber Means",
+     9
+    ],
+    [
+     "AML.T0034",
+     "Cost Harvesting",
+     8
+    ]
+   ],
+   "padre_con_regla": 38,
+   "padre_sin_equivalente_attack": 73,
+   "pct_padre_con_regla": 37.6,
+   "por_tactica": {
+    "AI Attack Staging": {
+     "con_regla": 0,
+     "tecnicas": 6
+    },
+    "AI Model Access": {
+     "con_regla": 2,
+     "tecnicas": 4
+    },
+    "Collection": {
+     "con_regla": 1,
+     "tecnicas": 4
+    },
+    "Command and Control": {
+     "con_regla": 3,
+     "tecnicas": 3
+    },
+    "Credential Access": {
+     "con_regla": 3,
+     "tecnicas": 6
+    },
+    "Defense Evasion": {
+     "con_regla": 6,
+     "tecnicas": 15
+    },
+    "Discovery": {
+     "con_regla": 2,
+     "tecnicas": 9
+    },
+    "Execution": {
+     "con_regla": 4,
+     "tecnicas": 6
+    },
+    "Exfiltration": {
+     "con_regla": 4,
+     "tecnicas": 6
+    },
+    "Impact": {
+     "con_regla": 6,
+     "tecnicas": 9
+    },
+    "Initial Access": {
+     "con_regla": 5,
+     "tecnicas": 7
+    },
+    "Lateral Movement": {
+     "con_regla": 1,
+     "tecnicas": 2
+    },
+    "Persistence": {
+     "con_regla": 4,
+     "tecnicas": 9
+    },
+    "Privilege Escalation": {
+     "con_regla": 4,
+     "tecnicas": 4
+    },
+    "Reconnaissance": {
+     "con_regla": 0,
+     "tecnicas": 8
+    },
+    "Resource Development": {
+     "con_regla": 0,
+     "tecnicas": 13
+    }
+   },
+   "reglas_con_atlas": 139,
+   "sin_equivalente_con_regla": 30,
+   "tecnicas": 170,
+   "tecnicas_padre": 101
+  },
+  "atlas_version": "5.6.0",
+  "ia_por_anio": {
+   "2024": 10,
+   "2025": 30,
+   "2026": 167
+  },
+  "ia_por_fuente": {
+   "elastic": 169,
+   "escu": 36,
+   "sigma": 2
+  },
+  "por_fuente": {
+   "elastic": {
+    "equipo": {
+     "n": 1156,
+     "pct": 49.2
+    },
+    "ia": {
+     "n": 169,
+     "pct": 7.2
+    },
+    "identidad": {
+     "n": 222,
+     "pct": 9.4
+    },
+    "nube": {
+     "n": 463,
+     "pct": 19.7
+    },
+    "otro": {
+     "n": 149,
+     "pct": 6.3
+    },
+    "red": {
+     "n": 73,
+     "pct": 3.1
+    },
+    "reglas": 2351,
+    "saas": {
+     "n": 119,
+     "pct": 5.1
+    },
+    "web": {
+     "n": 0,
+     "pct": 0.0
+    }
+   },
+   "escu": {
+    "equipo": {
+     "n": 1546,
+     "pct": 71.5
+    },
+    "ia": {
+     "n": 36,
+     "pct": 1.7
+    },
+    "identidad": {
+     "n": 112,
+     "pct": 5.2
+    },
+    "nube": {
+     "n": 217,
+     "pct": 10.0
+    },
+    "otro": {
+     "n": 0,
+     "pct": 0.0
+    },
+    "red": {
+     "n": 86,
+     "pct": 4.0
+    },
+    "reglas": 2162,
+    "saas": {
+     "n": 65,
+     "pct": 3.0
+    },
+    "web": {
+     "n": 100,
+     "pct": 4.6
+    }
+   },
+   "sigma": {
+    "equipo": {
+     "n": 3219,
+     "pct": 84.6
+    },
+    "ia": {
+     "n": 2,
+     "pct": 0.1
+    },
+    "identidad": {
+     "n": 118,
+     "pct": 3.1
+    },
+    "nube": {
+     "n": 138,
+     "pct": 3.6
+    },
+    "otro": {
+     "n": 58,
+     "pct": 1.5
+    },
+    "red": {
+     "n": 132,
+     "pct": 3.5
+    },
+    "reglas": 3807,
+    "saas": {
+     "n": 50,
+     "pct": 1.3
+    },
+    "web": {
+     "n": 90,
+     "pct": 2.4
+    }
+   },
+   "total": {
+    "equipo": {
+     "n": 5921,
+     "pct": 71.2
+    },
+    "ia": {
+     "n": 207,
+     "pct": 2.5
+    },
+    "identidad": {
+     "n": 452,
+     "pct": 5.4
+    },
+    "nube": {
+     "n": 818,
+     "pct": 9.8
+    },
+    "otro": {
+     "n": 207,
+     "pct": 2.5
+    },
+    "red": {
+     "n": 291,
+     "pct": 3.5
+    },
+    "reglas": 8320,
+    "saas": {
+     "n": 234,
+     "pct": 2.8
+    },
+    "web": {
+     "n": 190,
+     "pct": 2.3
+    }
+   }
+  }
+ },
+ "revision_manual": {
+  "perdidas": {
+   "artefacto": 3,
+   "dudosa": 2,
+   "válida": 15
+  },
+  "umbrales": {
+   "tanda_1": {
+    "atacante_actual_igual_a_revisado": 20,
+    "clase_actual_igual_a_revisada": 20,
+    "clasificador_acerto_al_revisar": 15,
+    "n": 20
+   },
+   "tanda_2": {
+    "atacante_actual_igual_a_revisado": 20,
+    "clase_actual_igual_a_revisada": 16,
+    "clasificador_acerto_al_revisar": 15,
+    "n": 20
+   }
+  }
+ }
+}

@@ -1,0 +1,41 @@
+tanda,fuente,id,nombre,umbral,clase_revisada,clave_del_atacante,clasificador_acerto,nota
+1,elastic,0145cb4e-5741-46a3-a3e7-afbc9a714994,AWS SSM Parameter Store Brute-Force Enumeration,10.0,origen+destino,sí,sí,
+1,elastic,0bca7e73-e1b5-4fb2-801b-9b5f5be20dfe,Elastic Defend and Network Security Alerts Correlation,2.0,origen_red,sí,sí,
+1,elastic,185c782e-f86a-11ee-9d9f-f661ea17fbce,AWS Secrets Manager Rapid Secrets Retrieval,20.0,identidad,sí,sí,
+1,elastic,1dd99dbf-b98d-4956-876b-f13bc0ce017f,Alerts From Multiple Integrations by User Name,2.0,identidad,sí,sí,
+1,elastic,1fb2c95f-b20e-41df-8209-05932a178cd7,Kubernetes Multiple Alert Behaviors from a Single Identity,3.0,identidad,sí,sí,
+1,elastic,45e23f23-eb7d-460d-98ee-81c9925efd4e,GitHub API Failed Access Burst,15.0,identidad,sí,no,"el usuario es quien llama a la API, no la cuenta atacada"
+1,elastic,a1b7ffa4-bf80-4bf1-86ad-c3f4dc718b35,Web Server Suspicious User Agent Requests,51.0,origen_red,sí,sí,
+1,elastic,aff74d85-5bfa-4ff1-ace2-4e3995a37cfa,Google Workspace Impossible Travel Login,2.0,destino,no,no,cuenta robada vista desde varios sitios: repartir no la oculta
+1,elastic,e15436ec-64a6-49fc-a8db-f59df8f54dc4,Potential Database Collection via Command Line Burst,3.0,identidad,sí,sí,
+1,elastic,ec65644d-c9b9-4e4b-a89f-457c75b1dad8,OpenAI ChatGPT Enterprise High Codex MCP Tool Diversity,10.0,origen+destino,sí,sí,
+1,escu,3f0b95e3-3195-46ac-bea3-84fb59e7fac5,Potential System Network Configuration Discovery Activity,5.0,equipo,sí,no,"la clave es transaction dest, no el by del tstats"
+1,escu,4c461f5a-c2cc-4e86-b132-c262fc9edca7,Windows Special Privileged Logon On Multiple Hosts,31.0,identidad,sí,no,Caller_User_Name no estaba en el diccionario
+1,escu,57ad5a64-9df7-11eb-a290-acde48001122,Windows Multiple Invalid Users Failed To Authenticate Using NTLM,31.0,equipo,sí,sí,
+1,escu,6e9d4f7a-3c8b-4a9e-8d2f-7b5c9e1a6f3d,Cisco ASA - Reconnaissance Command Activity,7.0,origen+destino,sí,sí,
+1,escu,7882ec59-0e5b-4899-bd1a-7f9b16078bd4,Cisco SD-WAN Multiple Source IP vManage Admin SSH Authentication,2.0,destino,no,no,"fuera del endpoint, dest es el equipo atacado"
+1,escu,8e99f89e-ae58-4ebc-bf52-ae0b1a277e72,System Information Discovery Detection,3.0,equipo,sí,sí,
+1,escu,8f3a614f-6b98-4f7d-82dd-d0df38452a8b,Windows Excessive Service Stop Attempt,5.0,identidad,sí,sí,
+1,escu,908bf0d5-0983-4afd-b6a4-e9eb5d361a7d,Windows Remote Desktop Network Bruteforce Attempt,11.0,origen+destino,sí,sí,
+1,escu,edb930df-64c2-4bb7-9b5c-889ed53fb973,Windows Post Exploitation Risk Behavior,4.0,objeto_de_riesgo,no,sí,
+1,escu,efaf40f5-779f-4b48-a941-b7d1a7c931ed,Python Site Hooks Creation During Package Installation,2.0,equipo,sí,sí,
+2,elastic,0d92d30a-5f3e-4b71-bc3d-4a0c4914b7e0,AWS Access Token Used from Multiple Addresses,2.0,identidad,sí,no,access_key_id no estaba en el diccionario
+2,elastic,126b077b-35a4-4d98-8a29-19cf7bfcfbbb,GCP IAM Service Account Impersonation Attempts Against Multiple Identities,5.0,identidad,sí,sí,
+2,elastic,1ca59146-7386-4033-a010-1c32717e9321,Potential SIP REGISTER Brute Force,25.0,origen+destino,sí,no,server_ip es el destino; la decisión de reparto no cambia
+2,elastic,3ca27e45-b0cd-417a-914c-d086869acd1b,AWS Potential Cryptomining via ECS Task Definition Deployment,1.0,identidad,sí,sí,
+2,elastic,3db029b3-fbb7-4697-ad07-33cbfd5bd080,Entra ID OAuth Device Code Flow with Concurrent Sign-ins,2.0,destino,no,sí,
+2,elastic,55260656-76d6-427b-bd02-7acdde131b64,AWS Lambda Function High-Frequency Invocation by a Single Principal,1000.0,identidad,sí,sí,
+2,elastic,64376548-53f9-53f3-869c-02c7d136b572,AWS EKS Potential Endpoint Permission Enumeration Attempt Detected,6.0,identidad,sí,no,username y sourceIPs no estaban en el diccionario
+2,elastic,67f8443a-4ff3-4a70-916d-3cfa3ae9f02b,High Number of Process Terminations,15.0,identidad,sí,sí,
+2,elastic,781f8746-2180-4691-890c-4c96d11ca91d,Potential Network Sweep Detected,100.0,origen_red,sí,sí,
+2,elastic,909bf7c8-d371-11ef-bcc3-f661ea17fbcd,Excessive AWS S3 Object Encryption with SSE-C,20.0,destino,no,no,server_name es el servicio atacado; la decisión de reparto no cambia
+2,elastic,9e81b1fd-e9fb-49a7-8ebe-0d1a14090142,Potential Password Spraying Attack via SSH,30.0,origen_red,sí,sí,
+2,elastic,b2c3d4e5-6f7a-8b9c-0d1e-2f3a4b5c6d7e,Azure Storage Account Deletions by User,5.0,identidad,sí,sí,
+2,elastic,de67f85e-2d43-11f0-b8c9-f661ea17fbcc,M365 Identity User Account Lockouts,10.0,global,no,sí,
+2,elastic,f9790abf-bd0c-45f9-8b5f-d0b74015e029,Privileged Accounts Brute Force,50.0,origen+destino,sí,no,computer_name es el destino; la decisión de reparto no cambia
+2,escu,4d347c4a-306e-41db-8d10-b46baf71b3e2,AWS Credential Access GetPasswordData,11.0,origen+destino,sí,sí,
+2,escu,a3d1df37-c2a9-41d0-aa8f-59f82d6192a8,Okta User Logins from Multiple Cities,2.0,destino,no,sí,
+2,escu,a7539705-7183-4a12-9b6a-b6eef645a6d7,Detect Password Spray Attack Behavior On User,10.0,destino,no,sí,
+2,escu,d92f2d95-05fb-48a7-910f-4d3d61ab8655,Windows Administrative Shares Accessed On Multiple Hosts,31.0,origen_red,sí,sí,
+2,escu,e8263bcc-21bf-4ba6-96f0-d8209b6e9422,Linux Kernel Oops Internal Error,1.0,equipo,sí,sí,
+2,escu,f75b7f1a-b8eb-4975-a214-ff3e0a944757,AWS High Number Of Failed Authentications From Ip,21.0,origen+destino,sí,sí,
