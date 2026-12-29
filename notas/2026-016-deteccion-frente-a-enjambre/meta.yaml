@@ -3,7 +3,7 @@ titulo: "¿Se queda corta la detección ante un enjambre de agentes? Fragilidad,
 titulo_en: "Does detection fall short against a swarm of agents? Fragility, thresholds and visibility of 8,320 public SIEM and EDR rules"
 version: "0.1"
 fecha: "2026-12-29"
-estado: borrador
+estado: revisada
 autores:
   - nombre: "Javier Díaz Evans"
     orcid: "https://orcid.org/0009-0009-1798-947X"
@@ -27,3 +27,7 @@ datos:
   - nombre: MITRE ATLAS 5.6.0 (mitre-atlas/atlas-data, commit 779ecb9)
     url: https://github.com/mitre-atlas/atlas-data
     descarga: "2026-12-29"
+revision:
+  filtro_automatico: verde (2026-12-29, 46 términos)
+  revisor_humano: "Javier Díaz Evans (autor; checklist completa)"
+  fecha_revision: "2026-12-29"
