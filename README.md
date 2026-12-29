@@ -10,7 +10,7 @@ Autor: Javier Díaz Evans · ORCID: [0009-0009-1798-947X](https://orcid.org/0009
 
 ## Cómo citar
 
-Díaz Evans, J. (2026). *Notas de investigación: IA aplicada a la ciberseguridad* (v0.1.14). Zenodo. https://doi.org/10.5281/zenodo.25752555
+Díaz Evans, J. (2026). *Notas de investigación: IA aplicada a la ciberseguridad* (v0.1.15). Zenodo. https://doi.org/10.5281/zenodo.25759372
 
 Para citar siempre la última versión, usa el DOI del conjunto: https://doi.org/10.5281/zenodo.25042356. GitHub ofrece también la cita en «Cite this repository» a partir de `CITATION.cff`.
 
@@ -40,7 +40,7 @@ Para citar siempre la última versión, usa el DOI del conjunto: https://doi.org
 | [2026-014](notas/2026-014-controles-compensatorios/nota.md) | ¿Cortan el vector o solo lo aparentan? Los controles compensatorios que publican los fabricantes, en sistemas industriales y en TI | [Do they cut the attack vector or only appear to? The compensating controls vendors publish, in industrial systems and in IT](notas/2026-014-controles-compensatorios/nota.en.md) | revisada | [10.5281/zenodo.25715445](https://doi.org/10.5281/zenodo.25715445) |
 | [2026-015](notas/2026-015-exploit-publico-antes-del-kev/nota.md) | ¿Llega antes el exploit o el catálogo? Código de explotación público y entradas en KEV | [Which comes first, the exploit or the catalog? Public exploit code and KEV entries](notas/2026-015-exploit-publico-antes-del-kev/nota.en.md) | revisada | [10.5281/zenodo.25744766](https://doi.org/10.5281/zenodo.25744766) |
 | [2026-016](notas/2026-016-deteccion-frente-a-enjambre/nota.md) | ¿Se queda corta la detección ante un enjambre de agentes? Fragilidad, umbrales y visibilidad de 8.320 reglas públicas de SIEM y EDR | [Does detection fall short against a swarm of agents? Fragility, thresholds and visibility of 8,320 public SIEM and EDR rules](notas/2026-016-deteccion-frente-a-enjambre/nota.en.md) | revisada | [10.5281/zenodo.25752555](https://doi.org/10.5281/zenodo.25752555) |
-| [2026-017](notas/2026-017-velocidad-del-agente-frente-al-siem/nota.md) | ¿Llega a tiempo el SIEM? La velocidad de un atacante con agentes frente a la programación de 4.314 reglas públicas | [Does the SIEM arrive in time? The speed of an agent-driven attacker against the scheduling of 4,314 public rules](notas/2026-017-velocidad-del-agente-frente-al-siem/nota.en.md) | revisada | — |
+| [2026-017](notas/2026-017-velocidad-del-agente-frente-al-siem/nota.md) | ¿Llega a tiempo el SIEM? La velocidad de un atacante con agentes frente a la programación de 4.314 reglas públicas | [Does the SIEM arrive in time? The speed of an agent-driven attacker against the scheduling of 4,314 public rules](notas/2026-017-velocidad-del-agente-frente-al-siem/nota.en.md) | revisada | [10.5281/zenodo.25759372](https://doi.org/10.5281/zenodo.25759372) |
 
 ## Licencias
 

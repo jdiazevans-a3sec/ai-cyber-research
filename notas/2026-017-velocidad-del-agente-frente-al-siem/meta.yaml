@@ -11,6 +11,7 @@ palabras_clave: [detection engineering, SIEM, scheduled search, detection latenc
 acm_ccs: ["Security and privacy → Intrusion/anomaly detection and malware mitigation", "Computing methodologies → Multi-agent systems"]
 idiomas: [es, en]   # nota.md (original) y nota.en.md
 arxiv_categoria: cs.CR
+doi: "10.5281/zenodo.25759372"
 datos:
   - nombre: Splunk ESCU (splunk/security_content, commit f6a6e42)
     url: https://github.com/splunk/security_content
