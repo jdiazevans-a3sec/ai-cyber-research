@@ -1,0 +1,20 @@
+id: "2026-018"
+titulo: "¿Para el EDR la fase rápida? Lo que bloquean Elastic Defend, CrowdStrike y SentinelOne según sus reglas públicas y las evaluaciones ATT&CK"
+titulo_en: "Does the EDR stop the fast phase? What Elastic Defend, CrowdStrike and SentinelOne block, according to their public rules and the ATT&CK evaluations"
+version: "0.1"
+fecha: "2026-12-30"
+estado: borrador
+autores:
+  - nombre: "Javier Díaz Evans"
+    orcid: "https://orcid.org/0009-0009-1798-947X"
+palabras_clave: [EDR, endpoint prevention, behavior rules, MITRE ATT&CK Evaluations, breakout, living off the land, detection latency, agentic attacks]
+acm_ccs: ["Security and privacy → Intrusion/anomaly detection and malware mitigation", "Computing methodologies → Multi-agent systems"]
+idiomas: [es, en]   # nota.md (original) y nota.en.md
+arxiv_categoria: cs.CR
+datos:
+  - nombre: Elastic protections-artifacts (elastic/protections-artifacts, commit d9ef7f6)
+    url: https://github.com/elastic/protections-artifacts
+    descarga: "2026-12-30"
+  - nombre: Resultados públicos de las MITRE ATT&CK Evaluations (Turla 2023, Enterprise 2024, Enterprise 2025; huellas sha256 en experimento/huellas_evals.txt)
+    url: https://evals.mitre.org/
+    descarga: "2026-12-30"

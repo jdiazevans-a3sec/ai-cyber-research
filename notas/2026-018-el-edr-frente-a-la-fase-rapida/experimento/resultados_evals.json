@@ -1,0 +1,1691 @@
+{
+ "er6": {
+  "foco": {
+   "sentinelone": {
+    "anio": 2024,
+    "deteccion": {
+     "alguna_pct": 100.0,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 80,
+     "pasos_ruido": 20,
+     "ruido_alertado": 11,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 100.0
+    },
+    "proteccion": null
+   }
+  },
+  "resumen": {
+   "alguna_retrasada_pct_mediana": 0.0,
+   "con_algo_retrasado": 2,
+   "productos": 19,
+   "tecnica_pct_mediana": 72.5
+  },
+  "todos": {
+   "ahnlab": {
+    "anio": 2024,
+    "deteccion": {
+     "alguna_pct": 70.0,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 80,
+     "pasos_ruido": 20,
+     "ruido_alertado": 17,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 61.2
+    },
+    "proteccion": null
+   },
+   "bitdefender": {
+    "anio": 2024,
+    "deteccion": {
+     "alguna_pct": 91.2,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 80,
+     "pasos_ruido": 20,
+     "ruido_alertado": 6,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 87.5
+    },
+    "proteccion": null
+   },
+   "checkpoint": {
+    "anio": 2024,
+    "deteccion": {
+     "alguna_pct": 71.2,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 80,
+     "pasos_ruido": 20,
+     "ruido_alertado": 16,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 70.0
+    },
+    "proteccion": null
+   },
+   "cisco": {
+    "anio": 2024,
+    "deteccion": {
+     "alguna_pct": 21.2,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 80,
+     "pasos_ruido": 20,
+     "ruido_alertado": 9,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 13.8
+    },
+    "proteccion": null
+   },
+   "cybereason": {
+    "anio": 2024,
+    "deteccion": {
+     "alguna_pct": 98.8,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 80,
+     "pasos_ruido": 20,
+     "ruido_alertado": 1,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 98.8
+    },
+    "proteccion": null
+   },
+   "cynet": {
+    "anio": 2024,
+    "deteccion": {
+     "alguna_pct": 96.2,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 80,
+     "pasos_ruido": 20,
+     "ruido_alertado": 0,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 96.2
+    },
+    "proteccion": null
+   },
+   "eset": {
+    "anio": 2024,
+    "deteccion": {
+     "alguna_pct": 61.2,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 80,
+     "pasos_ruido": 20,
+     "ruido_alertado": 6,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 51.2
+    },
+    "proteccion": null
+   },
+   "harfanglab": {
+    "anio": 2024,
+    "deteccion": {
+     "alguna_pct": 88.8,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 80,
+     "pasos_ruido": 20,
+     "ruido_alertado": 1,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 86.2
+    },
+    "proteccion": null
+   },
+   "microsoft": {
+    "anio": 2024,
+    "deteccion": {
+     "alguna_pct": 97.5,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 80,
+     "pasos_ruido": 20,
+     "ruido_alertado": 0,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 95.0
+    },
+    "proteccion": null
+   },
+   "paloaltonetworks": {
+    "anio": 2024,
+    "deteccion": {
+     "alguna_pct": 100.0,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 80,
+     "pasos_ruido": 20,
+     "ruido_alertado": 1,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 100.0
+    },
+    "proteccion": null
+   },
+   "qualys": {
+    "anio": 2024,
+    "deteccion": {
+     "alguna_pct": 67.5,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 80,
+     "pasos_ruido": 20,
+     "ruido_alertado": 1,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 63.8
+    },
+    "proteccion": null
+   },
+   "sentinelone": {
+    "anio": 2024,
+    "deteccion": {
+     "alguna_pct": 100.0,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 80,
+     "pasos_ruido": 20,
+     "ruido_alertado": 11,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 100.0
+    },
+    "proteccion": null
+   },
+   "sophos": {
+    "anio": 2024,
+    "deteccion": {
+     "alguna_pct": 98.8,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 80,
+     "pasos_ruido": 20,
+     "ruido_alertado": 15,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 97.5
+    },
+    "proteccion": null
+   },
+   "tehtris": {
+    "anio": 2024,
+    "deteccion": {
+     "alguna_pct": 50.0,
+     "alguna_retrasada_pct": 2.5,
+     "pasos": 80,
+     "pasos_ruido": 20,
+     "ruido_alertado": 14,
+     "solo_retrasada_pct": 2.5,
+     "tecnica_pct": 27.5
+    },
+    "proteccion": null
+   },
+   "threatdown": {
+    "anio": 2024,
+    "deteccion": {
+     "alguna_pct": 62.5,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 80,
+     "pasos_ruido": 20,
+     "ruido_alertado": 13,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 52.5
+    },
+    "proteccion": null
+   },
+   "trellix": {
+    "anio": 2024,
+    "deteccion": {
+     "alguna_pct": 83.8,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 80,
+     "pasos_ruido": 20,
+     "ruido_alertado": 16,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 72.5
+    },
+    "proteccion": null
+   },
+   "trendmicro": {
+    "anio": 2024,
+    "deteccion": {
+     "alguna_pct": 98.8,
+     "alguna_retrasada_pct": 1.2,
+     "pasos": 80,
+     "pasos_ruido": 20,
+     "ruido_alertado": 2,
+     "solo_retrasada_pct": 1.2,
+     "tecnica_pct": 97.5
+    },
+    "proteccion": null
+   },
+   "watchguard": {
+    "anio": 2024,
+    "deteccion": {
+     "alguna_pct": 58.8,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 80,
+     "pasos_ruido": 20,
+     "ruido_alertado": 2,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 41.2
+    },
+    "proteccion": null
+   },
+   "withsecure": {
+    "anio": 2024,
+    "deteccion": {
+     "alguna_pct": 73.8,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 80,
+     "pasos_ruido": 20,
+     "ruido_alertado": 9,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 51.2
+    },
+    "proteccion": null
+   }
+  }
+ },
+ "er7": {
+  "foco": {
+   "crowdstrike": {
+    "anio": 2025,
+    "deteccion": {
+     "alguna_pct": 100.0,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 90,
+     "pasos_ruido": 17,
+     "ruido_alertado": 0,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 100.0
+    },
+    "proteccion": null
+   }
+  },
+  "resumen": {
+   "alguna_retrasada_pct_mediana": 0.0,
+   "con_algo_retrasado": 0,
+   "productos": 11,
+   "tecnica_pct_mediana": 67.8
+  },
+  "todos": {
+   "acronis": {
+    "anio": 2025,
+    "deteccion": {
+     "alguna_pct": 41.1,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 90,
+     "pasos_ruido": 17,
+     "ruido_alertado": 1,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 24.4
+    },
+    "proteccion": null
+   },
+   "ahnlab": {
+    "anio": 2025,
+    "deteccion": {
+     "alguna_pct": 76.7,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 90,
+     "pasos_ruido": 17,
+     "ruido_alertado": 2,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 67.8
+    },
+    "proteccion": null
+   },
+   "crowdstrike": {
+    "anio": 2025,
+    "deteccion": {
+     "alguna_pct": 100.0,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 90,
+     "pasos_ruido": 17,
+     "ruido_alertado": 0,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 100.0
+    },
+    "proteccion": null
+   },
+   "cyberani": {
+    "anio": 2025,
+    "deteccion": {
+     "alguna_pct": 46.7,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 90,
+     "pasos_ruido": 17,
+     "ruido_alertado": 6,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 27.8
+    },
+    "proteccion": null
+   },
+   "cybereason": {
+    "anio": 2025,
+    "deteccion": {
+     "alguna_pct": 100.0,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 90,
+     "pasos_ruido": 17,
+     "ruido_alertado": 0,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 98.9
+    },
+    "proteccion": null
+   },
+   "cynet": {
+    "anio": 2025,
+    "deteccion": {
+     "alguna_pct": 100.0,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 90,
+     "pasos_ruido": 17,
+     "ruido_alertado": 0,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 100.0
+    },
+    "proteccion": null
+   },
+   "eset": {
+    "anio": 2025,
+    "deteccion": {
+     "alguna_pct": 40.0,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 90,
+     "pasos_ruido": 17,
+     "ruido_alertado": 9,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 36.7
+    },
+    "proteccion": null
+   },
+   "sophos": {
+    "anio": 2025,
+    "deteccion": {
+     "alguna_pct": 100.0,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 90,
+     "pasos_ruido": 17,
+     "ruido_alertado": 12,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 95.6
+    },
+    "proteccion": null
+   },
+   "trendmicro": {
+    "anio": 2025,
+    "deteccion": {
+     "alguna_pct": 96.7,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 90,
+     "pasos_ruido": 17,
+     "ruido_alertado": 0,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 91.1
+    },
+    "proteccion": null
+   },
+   "watchguard": {
+    "anio": 2025,
+    "deteccion": {
+     "alguna_pct": 30.0,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 90,
+     "pasos_ruido": 17,
+     "ruido_alertado": 1,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 25.6
+    },
+    "proteccion": null
+   },
+   "withsecure": {
+    "anio": 2025,
+    "deteccion": {
+     "alguna_pct": 74.4,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 90,
+     "pasos_ruido": 17,
+     "ruido_alertado": 9,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 46.7
+    },
+    "proteccion": null
+   }
+  }
+ },
+ "turla": {
+  "foco": {
+   "crowdstrike": {
+    "anio": 2023,
+    "deteccion": {
+     "alguna_pct": 100.0,
+     "alguna_retrasada_pct": 16.1,
+     "pasos": 143,
+     "pasos_ruido": 0,
+     "ruido_alertado": 0,
+     "solo_retrasada_pct": 10.5,
+     "tecnica_pct": 95.8
+    },
+    "proteccion": {
+     "avance_antes_del_bloqueo_mediana": 0.0,
+     "avances": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.25,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "bloqueadas": 13,
+     "pruebas": 13,
+     "tactica_del_bloqueo": {
+      "Command and Control": 7,
+      "Execution": 3,
+      "Initial Access": 2,
+      "Lateral Movement": 1
+     },
+     "tecnica_del_bloqueo": {
+      "T1021": 1,
+      "T1105": 8,
+      "T1189": 1,
+      "T1204": 2,
+      "T1566": 1
+     }
+    }
+   },
+   "elastic": {
+    "anio": 2023,
+    "deteccion": {
+     "alguna_pct": 80.4,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 143,
+     "pasos_ruido": 0,
+     "ruido_alertado": 0,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 31.5
+    },
+    "proteccion": {
+     "avance_antes_del_bloqueo_mediana": 0.0,
+     "avances": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "bloqueadas": 11,
+     "pruebas": 13,
+     "tactica_del_bloqueo": {
+      "Command and Control": 7,
+      "Execution": 3,
+      "Initial Access": 1
+     },
+     "tecnica_del_bloqueo": {
+      "T1105": 8,
+      "T1189": 1,
+      "T1204": 2
+     }
+    }
+   },
+   "sentinelone": {
+    "anio": 2023,
+    "deteccion": {
+     "alguna_pct": 88.1,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 143,
+     "pasos_ruido": 0,
+     "ruido_alertado": 0,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 76.9
+    },
+    "proteccion": {
+     "avance_antes_del_bloqueo_mediana": 0.0,
+     "avances": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.143,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "bloqueadas": 13,
+     "pruebas": 13,
+     "tactica_del_bloqueo": {
+      "Command and Control": 7,
+      "Defense Evasion": 1,
+      "Execution": 3,
+      "Initial Access": 2
+     },
+     "tecnica_del_bloqueo": {
+      "T1014": 1,
+      "T1105": 8,
+      "T1189": 1,
+      "T1204": 2,
+      "T1566": 1
+     }
+    }
+   }
+  },
+  "resumen": {
+   "alguna_retrasada_pct_mediana": 0.0,
+   "avance_mediana_todos": 0.0,
+   "bloqueadas_pct_mediana": 92.3,
+   "con_algo_retrasado": 10,
+   "con_proteccion": 23,
+   "primer_paso_bloqueado_pct": 75.7,
+   "productos": 29,
+   "tactica_del_bloqueo_todos": {
+    "Collection": 4,
+    "Command and Control": 113,
+    "Credential Access": 14,
+    "Defense Evasion": 6,
+    "Execution": 74,
+    "Initial Access": 31,
+    "Lateral Movement": 10,
+    "Persistence": 3
+   },
+   "tecnica_del_bloqueo_todos": {
+    "T1003": 12,
+    "T1021": 7,
+    "T1053": 5,
+    "T1105": 124,
+    "T1189": 16,
+    "T1204": 42,
+    "T1566": 15,
+    "T1569": 6
+   },
+   "tecnica_pct_mediana": 56.6,
+   "todas_bloqueadas": 7
+  },
+  "todos": {
+   "ahnlab": {
+    "anio": 2023,
+    "deteccion": {
+     "alguna_pct": 68.5,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 143,
+     "pasos_ruido": 0,
+     "ruido_alertado": 0,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 25.2
+    },
+    "proteccion": {
+     "avance_antes_del_bloqueo_mediana": 0.0,
+     "avances": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.125,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "bloqueadas": 12,
+     "pruebas": 13,
+     "tactica_del_bloqueo": {
+      "Command and Control": 6,
+      "Execution": 3,
+      "Initial Access": 2,
+      "Lateral Movement": 1
+     },
+     "tecnica_del_bloqueo": {
+      "T1021": 1,
+      "T1105": 7,
+      "T1189": 1,
+      "T1204": 2,
+      "T1566": 1
+     }
+    }
+   },
+   "bitdefender": {
+    "anio": 2023,
+    "deteccion": {
+     "alguna_pct": 91.6,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 143,
+     "pasos_ruido": 0,
+     "ruido_alertado": 0,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 75.5
+    },
+    "proteccion": {
+     "avance_antes_del_bloqueo_mediana": 0.0,
+     "avances": [
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.375,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.167
+     ],
+     "bloqueadas": 12,
+     "pruebas": 13,
+     "tactica_del_bloqueo": {
+      "Command and Control": 5,
+      "Defense Evasion": 1,
+      "Execution": 4,
+      "Initial Access": 2
+     },
+     "tecnica_del_bloqueo": {
+      "T1036": 1,
+      "T1047": 1,
+      "T1053": 1,
+      "T1105": 5,
+      "T1189": 1,
+      "T1204": 2,
+      "T1566": 1
+     }
+    }
+   },
+   "blackberry": {
+    "anio": 2023,
+    "deteccion": {
+     "alguna_pct": 81.8,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 143,
+     "pasos_ruido": 0,
+     "ruido_alertado": 0,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 42.7
+    },
+    "proteccion": {
+     "avance_antes_del_bloqueo_mediana": 0.0,
+     "avances": [
+      0.028,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "bloqueadas": 11,
+     "pruebas": 13,
+     "tactica_del_bloqueo": {
+      "Command and Control": 7,
+      "Defense Evasion": 1,
+      "Execution": 2,
+      "Initial Access": 1
+     },
+     "tecnica_del_bloqueo": {
+      "T1027": 1,
+      "T1105": 8,
+      "T1189": 1,
+      "T1204": 1
+     }
+    }
+   },
+   "crowdstrike": {
+    "anio": 2023,
+    "deteccion": {
+     "alguna_pct": 100.0,
+     "alguna_retrasada_pct": 16.1,
+     "pasos": 143,
+     "pasos_ruido": 0,
+     "ruido_alertado": 0,
+     "solo_retrasada_pct": 10.5,
+     "tecnica_pct": 95.8
+    },
+    "proteccion": {
+     "avance_antes_del_bloqueo_mediana": 0.0,
+     "avances": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.25,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "bloqueadas": 13,
+     "pruebas": 13,
+     "tactica_del_bloqueo": {
+      "Command and Control": 7,
+      "Execution": 3,
+      "Initial Access": 2,
+      "Lateral Movement": 1
+     },
+     "tecnica_del_bloqueo": {
+      "T1021": 1,
+      "T1105": 8,
+      "T1189": 1,
+      "T1204": 2,
+      "T1566": 1
+     }
+    }
+   },
+   "cybereason": {
+    "anio": 2023,
+    "deteccion": {
+     "alguna_pct": 100.0,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 143,
+     "pasos_ruido": 0,
+     "ruido_alertado": 0,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 96.5
+    },
+    "proteccion": {
+     "avance_antes_del_bloqueo_mediana": 0.0,
+     "avances": [
+      0.0,
+      0.0,
+      0.333,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "bloqueadas": 13,
+     "pruebas": 13,
+     "tactica_del_bloqueo": {
+      "Command and Control": 7,
+      "Execution": 4,
+      "Initial Access": 2
+     },
+     "tecnica_del_bloqueo": {
+      "T1059": 1,
+      "T1105": 8,
+      "T1189": 1,
+      "T1204": 2,
+      "T1566": 1
+     }
+    }
+   },
+   "cynet": {
+    "anio": 2023,
+    "deteccion": {
+     "alguna_pct": 100.0,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 143,
+     "pasos_ruido": 0,
+     "ruido_alertado": 0,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 93.0
+    },
+    "proteccion": {
+     "avance_antes_del_bloqueo_mediana": 0.0,
+     "avances": [
+      0.0,
+      0.0,
+      0.333,
+      0.0,
+      0.286,
+      0.125,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "bloqueadas": 12,
+     "pruebas": 13,
+     "tactica_del_bloqueo": {
+      "Command and Control": 4,
+      "Credential Access": 1,
+      "Execution": 4,
+      "Initial Access": 2,
+      "Lateral Movement": 1
+     },
+     "tecnica_del_bloqueo": {
+      "T1003": 1,
+      "T1021": 1,
+      "T1059": 1,
+      "T1105": 5,
+      "T1189": 1,
+      "T1204": 2,
+      "T1566": 1
+     }
+    }
+   },
+   "deepinstinct": {
+    "anio": 2023,
+    "deteccion": {
+     "alguna_pct": 82.5,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 143,
+     "pasos_ruido": 0,
+     "ruido_alertado": 0,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 79.0
+    },
+    "proteccion": {
+     "avance_antes_del_bloqueo_mediana": 0.0,
+     "avances": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.062,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "bloqueadas": 12,
+     "pruebas": 13,
+     "tactica_del_bloqueo": {
+      "Collection": 1,
+      "Command and Control": 6,
+      "Execution": 3,
+      "Initial Access": 2
+     },
+     "tecnica_del_bloqueo": {
+      "T1056": 1,
+      "T1105": 7,
+      "T1189": 1,
+      "T1204": 2,
+      "T1566": 1
+     }
+    }
+   },
+   "elastic": {
+    "anio": 2023,
+    "deteccion": {
+     "alguna_pct": 80.4,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 143,
+     "pasos_ruido": 0,
+     "ruido_alertado": 0,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 31.5
+    },
+    "proteccion": {
+     "avance_antes_del_bloqueo_mediana": 0.0,
+     "avances": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "bloqueadas": 11,
+     "pruebas": 13,
+     "tactica_del_bloqueo": {
+      "Command and Control": 7,
+      "Execution": 3,
+      "Initial Access": 1
+     },
+     "tecnica_del_bloqueo": {
+      "T1105": 8,
+      "T1189": 1,
+      "T1204": 2
+     }
+    }
+   },
+   "eset": {
+    "anio": 2023,
+    "deteccion": {
+     "alguna_pct": 77.6,
+     "alguna_retrasada_pct": 2.1,
+     "pasos": 143,
+     "pasos_ruido": 0,
+     "ruido_alertado": 0,
+     "solo_retrasada_pct": 2.1,
+     "tecnica_pct": 47.6
+    },
+    "proteccion": {
+     "avance_antes_del_bloqueo_mediana": 0.0,
+     "avances": [
+      0.0,
+      0.0,
+      0.667,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.167
+     ],
+     "bloqueadas": 10,
+     "pruebas": 13,
+     "tactica_del_bloqueo": {
+      "Command and Control": 4,
+      "Credential Access": 1,
+      "Execution": 3,
+      "Initial Access": 2
+     },
+     "tecnica_del_bloqueo": {
+      "T1047": 1,
+      "T1105": 4,
+      "T1110": 1,
+      "T1189": 1,
+      "T1204": 2,
+      "T1566": 1
+     }
+    }
+   },
+   "fortinet": {
+    "anio": 2023,
+    "deteccion": {
+     "alguna_pct": 97.9,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 143,
+     "pasos_ruido": 0,
+     "ruido_alertado": 0,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 93.7
+    },
+    "proteccion": {
+     "avance_antes_del_bloqueo_mediana": 0.0,
+     "avances": [
+      0.0,
+      0.778,
+      0.0,
+      0.0,
+      0.0,
+      0.438,
+      0.0,
+      0.0,
+      0.0,
+      0.222,
+      0.0,
+      0.167
+     ],
+     "bloqueadas": 12,
+     "pruebas": 13,
+     "tactica_del_bloqueo": {
+      "Command and Control": 6,
+      "Defense Evasion": 1,
+      "Execution": 3,
+      "Initial Access": 2
+     },
+     "tecnica_del_bloqueo": {
+      "T1047": 1,
+      "T1071": 1,
+      "T1105": 5,
+      "T1189": 1,
+      "T1204": 1,
+      "T1222": 1,
+      "T1566": 1,
+      "T1569": 1
+     }
+    }
+   },
+   "harfanglab": {
+    "anio": 2023,
+    "deteccion": {
+     "alguna_pct": 87.4,
+     "alguna_retrasada_pct": 2.1,
+     "pasos": 143,
+     "pasos_ruido": 0,
+     "ruido_alertado": 0,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 76.9
+    },
+    "proteccion": null
+   },
+   "ibmsecurity": {
+    "anio": 2023,
+    "deteccion": {
+     "alguna_pct": 72.0,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 143,
+     "pasos_ruido": 0,
+     "ruido_alertado": 0,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 46.9
+    },
+    "proteccion": {
+     "avance_antes_del_bloqueo_mediana": 0.17,
+     "avances": [
+      0.139,
+      0.5,
+      0.286,
+      0.5,
+      0.125,
+      0.0,
+      0.048,
+      0.222,
+      0.167
+     ],
+     "bloqueadas": 9,
+     "pruebas": 13,
+     "tactica_del_bloqueo": {
+      "Collection": 1,
+      "Credential Access": 2,
+      "Defense Evasion": 1,
+      "Execution": 3,
+      "Lateral Movement": 1,
+      "Persistence": 1
+     },
+     "tecnica_del_bloqueo": {
+      "T1003": 2,
+      "T1021": 1,
+      "T1053": 1,
+      "T1055": 1,
+      "T1056": 1,
+      "T1204": 1,
+      "T1543": 1,
+      "T1569": 1
+     }
+    }
+   },
+   "microsoft": {
+    "anio": 2023,
+    "deteccion": {
+     "alguna_pct": 100.0,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 143,
+     "pasos_ruido": 0,
+     "ruido_alertado": 0,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 93.0
+    },
+    "proteccion": {
+     "avance_antes_del_bloqueo_mediana": 0.0,
+     "avances": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.125,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "bloqueadas": 13,
+     "pruebas": 13,
+     "tactica_del_bloqueo": {
+      "Command and Control": 7,
+      "Execution": 3,
+      "Initial Access": 2,
+      "Lateral Movement": 1
+     },
+     "tecnica_del_bloqueo": {
+      "T1021": 1,
+      "T1105": 8,
+      "T1189": 1,
+      "T1204": 2,
+      "T1566": 1
+     }
+    }
+   },
+   "paloaltonetworks": {
+    "anio": 2023,
+    "deteccion": {
+     "alguna_pct": 100.0,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 143,
+     "pasos_ruido": 0,
+     "ruido_alertado": 0,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 99.3
+    },
+    "proteccion": {
+     "avance_antes_del_bloqueo_mediana": 0.0,
+     "avances": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "bloqueadas": 13,
+     "pruebas": 13,
+     "tactica_del_bloqueo": {
+      "Command and Control": 8,
+      "Execution": 3,
+      "Initial Access": 2
+     },
+     "tecnica_del_bloqueo": {
+      "T1105": 9,
+      "T1189": 1,
+      "T1204": 2,
+      "T1566": 1
+     }
+    }
+   },
+   "qualys": {
+    "anio": 2023,
+    "deteccion": {
+     "alguna_pct": 78.3,
+     "alguna_retrasada_pct": 0.7,
+     "pasos": 143,
+     "pasos_ruido": 0,
+     "ruido_alertado": 0,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 33.6
+    },
+    "proteccion": null
+   },
+   "rapid7": {
+    "anio": 2023,
+    "deteccion": {
+     "alguna_pct": 70.6,
+     "alguna_retrasada_pct": 3.5,
+     "pasos": 143,
+     "pasos_ruido": 0,
+     "ruido_alertado": 0,
+     "solo_retrasada_pct": 3.5,
+     "tecnica_pct": 23.8
+    },
+    "proteccion": null
+   },
+   "secureworks": {
+    "anio": 2023,
+    "deteccion": {
+     "alguna_pct": 78.3,
+     "alguna_retrasada_pct": 2.1,
+     "pasos": 143,
+     "pasos_ruido": 0,
+     "ruido_alertado": 0,
+     "solo_retrasada_pct": 1.4,
+     "tecnica_pct": 41.3
+    },
+    "proteccion": null
+   },
+   "sentinelone": {
+    "anio": 2023,
+    "deteccion": {
+     "alguna_pct": 88.1,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 143,
+     "pasos_ruido": 0,
+     "ruido_alertado": 0,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 76.9
+    },
+    "proteccion": {
+     "avance_antes_del_bloqueo_mediana": 0.0,
+     "avances": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.143,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "bloqueadas": 13,
+     "pruebas": 13,
+     "tactica_del_bloqueo": {
+      "Command and Control": 7,
+      "Defense Evasion": 1,
+      "Execution": 3,
+      "Initial Access": 2
+     },
+     "tecnica_del_bloqueo": {
+      "T1014": 1,
+      "T1105": 8,
+      "T1189": 1,
+      "T1204": 2,
+      "T1566": 1
+     }
+    }
+   },
+   "somma": {
+    "anio": 2023,
+    "deteccion": {
+     "alguna_pct": 58.7,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 143,
+     "pasos_ruido": 0,
+     "ruido_alertado": 0,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 23.8
+    },
+    "proteccion": null
+   },
+   "sophos": {
+    "anio": 2023,
+    "deteccion": {
+     "alguna_pct": 98.6,
+     "alguna_retrasada_pct": 4.9,
+     "pasos": 143,
+     "pasos_ruido": 0,
+     "ruido_alertado": 0,
+     "solo_retrasada_pct": 4.9,
+     "tecnica_pct": 79.7
+    },
+    "proteccion": {
+     "avance_antes_del_bloqueo_mediana": 0.0,
+     "avances": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.222
+     ],
+     "bloqueadas": 11,
+     "pruebas": 13,
+     "tactica_del_bloqueo": {
+      "Command and Control": 6,
+      "Execution": 3,
+      "Initial Access": 2
+     },
+     "tecnica_del_bloqueo": {
+      "T1059": 1,
+      "T1105": 6,
+      "T1189": 1,
+      "T1204": 2,
+      "T1566": 1
+     }
+    }
+   },
+   "symantec": {
+    "anio": 2023,
+    "deteccion": {
+     "alguna_pct": 75.5,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 143,
+     "pasos_ruido": 0,
+     "ruido_alertado": 0,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 39.9
+    },
+    "proteccion": {
+     "avance_antes_del_bloqueo_mediana": 0.0,
+     "avances": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.062,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "bloqueadas": 13,
+     "pruebas": 13,
+     "tactica_del_bloqueo": {
+      "Command and Control": 8,
+      "Execution": 3,
+      "Initial Access": 2
+     },
+     "tecnica_del_bloqueo": {
+      "T1105": 9,
+      "T1189": 1,
+      "T1204": 2,
+      "T1566": 1
+     }
+    }
+   },
+   "tehtris": {
+    "anio": 2023,
+    "deteccion": {
+     "alguna_pct": 67.1,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 143,
+     "pasos_ruido": 0,
+     "ruido_alertado": 0,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 28.0
+    },
+    "proteccion": {
+     "avance_antes_del_bloqueo_mediana": 0.0,
+     "avances": [
+      0.0,
+      0.5,
+      0.286,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "bloqueadas": 7,
+     "pruebas": 13,
+     "tactica_del_bloqueo": {
+      "Command and Control": 3,
+      "Credential Access": 1,
+      "Execution": 3
+     },
+     "tecnica_del_bloqueo": {
+      "T1003": 1,
+      "T1053": 1,
+      "T1105": 3,
+      "T1204": 2
+     }
+    }
+   },
+   "threatdown": {
+    "anio": 2023,
+    "deteccion": {
+     "alguna_pct": 82.5,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 143,
+     "pasos_ruido": 0,
+     "ruido_alertado": 0,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 67.8
+    },
+    "proteccion": {
+     "avance_antes_del_bloqueo_mediana": 0.17,
+     "avances": [
+      0.0,
+      0.75,
+      0.286,
+      0.0,
+      0.048,
+      0.222,
+      0.167
+     ],
+     "bloqueadas": 7,
+     "pruebas": 13,
+     "tactica_del_bloqueo": {
+      "Command and Control": 1,
+      "Credential Access": 2,
+      "Execution": 3,
+      "Persistence": 1
+     },
+     "tecnica_del_bloqueo": {
+      "T1003": 2,
+      "T1090": 1,
+      "T1204": 2,
+      "T1543": 1,
+      "T1569": 1
+     }
+    }
+   },
+   "trellix": {
+    "anio": 2023,
+    "deteccion": {
+     "alguna_pct": 81.1,
+     "alguna_retrasada_pct": 10.5,
+     "pasos": 143,
+     "pasos_ruido": 0,
+     "ruido_alertado": 0,
+     "solo_retrasada_pct": 7.0,
+     "tecnica_pct": 56.6
+    },
+    "proteccion": {
+     "avance_antes_del_bloqueo_mediana": 0.0,
+     "avances": [
+      0.0,
+      0.667,
+      0.25,
+      0.0,
+      0.0,
+      0.062,
+      0.0,
+      0.0,
+      0.222,
+      0.0,
+      0.056
+     ],
+     "bloqueadas": 11,
+     "pruebas": 13,
+     "tactica_del_bloqueo": {
+      "Command and Control": 5,
+      "Credential Access": 1,
+      "Execution": 3,
+      "Lateral Movement": 2
+     },
+     "tecnica_del_bloqueo": {
+      "T1105": 5,
+      "T1110": 1,
+      "T1204": 2,
+      "T1569": 1,
+      "T1570": 2
+     }
+    }
+   },
+   "trendmicro": {
+    "anio": 2023,
+    "deteccion": {
+     "alguna_pct": 88.1,
+     "alguna_retrasada_pct": 9.8,
+     "pasos": 143,
+     "pasos_ruido": 0,
+     "ruido_alertado": 0,
+     "solo_retrasada_pct": 7.0,
+     "tecnica_pct": 76.2
+    },
+    "proteccion": {
+     "avance_antes_del_bloqueo_mediana": 0.0,
+     "avances": [
+      0.0,
+      0.0,
+      0.0,
+      0.25,
+      0.143,
+      0.0,
+      0.062,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "bloqueadas": 13,
+     "pruebas": 13,
+     "tactica_del_bloqueo": {
+      "Command and Control": 6,
+      "Defense Evasion": 1,
+      "Execution": 3,
+      "Initial Access": 2,
+      "Lateral Movement": 1
+     },
+     "tecnica_del_bloqueo": {
+      "T1036": 1,
+      "T1105": 7,
+      "T1189": 1,
+      "T1204": 2,
+      "T1566": 1,
+      "T1570": 1
+     }
+    }
+   },
+   "uptycs": {
+    "anio": 2023,
+    "deteccion": {
+     "alguna_pct": 88.1,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 143,
+     "pasos_ruido": 0,
+     "ruido_alertado": 0,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 73.4
+    },
+    "proteccion": {
+     "avance_antes_del_bloqueo_mediana": 0.1,
+     "avances": [
+      0.083,
+      0.0,
+      0.286,
+      0.125,
+      0.0,
+      0.444,
+      0.167,
+      0.0
+     ],
+     "bloqueadas": 8,
+     "pruebas": 13,
+     "tactica_del_bloqueo": {
+      "Command and Control": 1,
+      "Credential Access": 2,
+      "Execution": 3,
+      "Lateral Movement": 1,
+      "Persistence": 1
+     },
+     "tecnica_del_bloqueo": {
+      "T1003": 2,
+      "T1021": 1,
+      "T1059": 1,
+      "T1105": 2,
+      "T1204": 1,
+      "T1547": 1
+     }
+    }
+   },
+   "vmware": {
+    "anio": 2023,
+    "deteccion": {
+     "alguna_pct": 72.0,
+     "alguna_retrasada_pct": 0.7,
+     "pasos": 143,
+     "pasos_ruido": 0,
+     "ruido_alertado": 0,
+     "solo_retrasada_pct": 0.7,
+     "tecnica_pct": 40.6
+    },
+    "proteccion": {
+     "avance_antes_del_bloqueo_mediana": 0.19,
+     "avances": [
+      0.0,
+      0.0,
+      0.5,
+      0.286,
+      0.5,
+      0.0,
+      0.0,
+      0.222,
+      0.167,
+      0.222
+     ],
+     "bloqueadas": 10,
+     "pruebas": 13,
+     "tactica_del_bloqueo": {
+      "Collection": 1,
+      "Command and Control": 1,
+      "Credential Access": 2,
+      "Execution": 5,
+      "Initial Access": 1
+     },
+     "tecnica_del_bloqueo": {
+      "T1003": 2,
+      "T1053": 1,
+      "T1056": 1,
+      "T1059": 1,
+      "T1105": 1,
+      "T1204": 2,
+      "T1566": 1,
+      "T1569": 1
+     }
+    }
+   },
+   "watchguard": {
+    "anio": 2023,
+    "deteccion": {
+     "alguna_pct": 72.7,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 143,
+     "pasos_ruido": 0,
+     "ruido_alertado": 0,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 47.6
+    },
+    "proteccion": {
+     "avance_antes_del_bloqueo_mediana": 0.22,
+     "avances": [
+      0.0,
+      0.5,
+      0.286,
+      0.5,
+      0.25,
+      0.0,
+      0.0,
+      0.222,
+      0.167
+     ],
+     "bloqueadas": 9,
+     "pruebas": 13,
+     "tactica_del_bloqueo": {
+      "Collection": 1,
+      "Command and Control": 1,
+      "Credential Access": 2,
+      "Execution": 4,
+      "Lateral Movement": 1
+     },
+     "tecnica_del_bloqueo": {
+      "T1003": 2,
+      "T1021": 1,
+      "T1053": 1,
+      "T1056": 1,
+      "T1105": 1,
+      "T1204": 2,
+      "T1569": 1
+     }
+    }
+   },
+   "withsecure": {
+    "anio": 2023,
+    "deteccion": {
+     "alguna_pct": 67.1,
+     "alguna_retrasada_pct": 0.0,
+     "pasos": 143,
+     "pasos_ruido": 0,
+     "ruido_alertado": 0,
+     "solo_retrasada_pct": 0.0,
+     "tecnica_pct": 37.1
+    },
+    "proteccion": null
+   }
+  }
+ }
+}

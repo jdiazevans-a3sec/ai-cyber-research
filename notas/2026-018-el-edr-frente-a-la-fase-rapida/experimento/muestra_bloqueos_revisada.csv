@@ -1,0 +1,21 @@
+producto,prueba,paso,tactica,tecnica,fichero_del_atacante,paso_bloqueado
+crowdstrike,12,16.A.2,Command and Control,T1105,sí,"escribe mimikatz, psexec y el instalador de Snake"
+blackberry,10,12.A.1,Command and Control,T1105,sí,descarga gupsys.exe
+sophos,5,6.A.1,Command and Control,T1105,sí,crea terabox.exe
+fortinet,10,12.A.1,Command and Control,T1105,sí,descarga gupsys.exe
+elastic,2,1.A.2,Execution,T1204,sí,el usuario ejecuta NTFVersion.exe
+cynet,1,1.A.1,Initial Access,T1566,sí,descarga NTFVersion.exe desde el enlace del correo
+cybereason,3,5.A.2,Execution,T1059,sí,ejecuta winsas64.bat
+vmware,11,14.A.4,Execution,T1569,sí,ejecuta fs_cmu_v2.exe en otro equipo
+ibmsecurity,11,14.A.4,Execution,T1569,sí,ejecuta fs_cmu_v2.exe en otro equipo
+sentinelone,8,11.A.1,Initial Access,T1189,sí,descarga NFVersion_5e.exe desde la web comprometida
+ibmsecurity,12,16.A.3,Credential Access,T1003,sí,mimikatz vuelca credenciales
+ibmsecurity,7,9.A.3,Lateral Movement,T1021,sí,"copia un fichero con pscp.exe, traído por el atacante"
+deepinstinct,4,5.A.5,Command and Control,T1105,sí,crea wmimetricsq.exe
+fortinet,13,18.A.5,Execution,T1047,no,WMIC del sistema ejecuta un script en otro equipo
+trendmicro,13,18.A.2,Execution,T1105,sí,escribe DLL y script del atacante
+cynet,8,11.A.1,Initial Access,T1189,sí,descarga NFVersion_5e.exe desde la web comprometida
+cynet,4,5.A.5,Command and Control,T1105,sí,crea wmimetricsq.exe
+uptycs,5,6.A.3,Credential Access,T1003,sí,ejecuta terabox.exe
+symantec,1,1.A.1,Initial Access,T1566,sí,descarga NTFVersion.exe desde el enlace del correo
+blackberry,9,11.A.3,Execution,T1204,sí,el usuario ejecuta NFVersion_5e.exe
