@@ -10,7 +10,7 @@ Autor: Javier Díaz Evans · ORCID: [0009-0009-1798-947X](https://orcid.org/0009
 
 ## Cómo citar
 
-Díaz Evans, J. (2026). *Notas de investigación: IA aplicada a la ciberseguridad* (v0.1.15). Zenodo. https://doi.org/10.5281/zenodo.25759372
+Díaz Evans, J. (2026). *Notas de investigación: IA aplicada a la ciberseguridad* (v0.1.16). Zenodo. https://doi.org/10.5281/zenodo.25788963
 
 Para citar siempre la última versión, usa el DOI del conjunto: https://doi.org/10.5281/zenodo.25042356. GitHub ofrece también la cita en «Cite this repository» a partir de `CITATION.cff`.
 
@@ -41,7 +41,7 @@ Para citar siempre la última versión, usa el DOI del conjunto: https://doi.org
 | [2026-015](notas/2026-015-exploit-publico-antes-del-kev/nota.md) | ¿Llega antes el exploit o el catálogo? Código de explotación público y entradas en KEV | [Which comes first, the exploit or the catalog? Public exploit code and KEV entries](notas/2026-015-exploit-publico-antes-del-kev/nota.en.md) | revisada | [10.5281/zenodo.25744766](https://doi.org/10.5281/zenodo.25744766) |
 | [2026-016](notas/2026-016-deteccion-frente-a-enjambre/nota.md) | ¿Se queda corta la detección ante un enjambre de agentes? Fragilidad, umbrales y visibilidad de 8.320 reglas públicas de SIEM y EDR | [Does detection fall short against a swarm of agents? Fragility, thresholds and visibility of 8,320 public SIEM and EDR rules](notas/2026-016-deteccion-frente-a-enjambre/nota.en.md) | revisada | [10.5281/zenodo.25752555](https://doi.org/10.5281/zenodo.25752555) |
 | [2026-017](notas/2026-017-velocidad-del-agente-frente-al-siem/nota.md) | ¿Llega a tiempo el SIEM? La velocidad de un atacante con agentes frente a la programación de 4.314 reglas públicas | [Does the SIEM arrive in time? The speed of an agent-driven attacker against the scheduling of 4,314 public rules](notas/2026-017-velocidad-del-agente-frente-al-siem/nota.en.md) | revisada | [10.5281/zenodo.25759372](https://doi.org/10.5281/zenodo.25759372) |
-| [2026-018](notas/2026-018-el-edr-frente-a-la-fase-rapida/nota.md) | ¿Para el EDR la fase rápida? Lo que bloquean Elastic Defend, CrowdStrike y SentinelOne según sus reglas públicas y las evaluaciones ATT&CK | [Does the EDR stop the fast phase? What Elastic Defend, CrowdStrike and SentinelOne block, according to their public rules and the ATT&CK evaluations](notas/2026-018-el-edr-frente-a-la-fase-rapida/nota.en.md) | revisada | — |
+| [2026-018](notas/2026-018-el-edr-frente-a-la-fase-rapida/nota.md) | ¿Para el EDR la fase rápida? Lo que bloquean Elastic Defend, CrowdStrike y SentinelOne según sus reglas públicas y las evaluaciones ATT&CK | [Does the EDR stop the fast phase? What Elastic Defend, CrowdStrike and SentinelOne block, according to their public rules and the ATT&CK evaluations](notas/2026-018-el-edr-frente-a-la-fase-rapida/nota.en.md) | revisada | [10.5281/zenodo.25788963](https://doi.org/10.5281/zenodo.25788963) |
 
 ## Licencias
 

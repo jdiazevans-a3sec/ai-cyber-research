@@ -11,6 +11,7 @@ palabras_clave: [EDR, endpoint prevention, behavior rules, MITRE ATT&CK Evaluati
 acm_ccs: ["Security and privacy → Intrusion/anomaly detection and malware mitigation", "Computing methodologies → Multi-agent systems"]
 idiomas: [es, en]   # nota.md (original) y nota.en.md
 arxiv_categoria: cs.CR
+doi: "10.5281/zenodo.25788963"
 datos:
   - nombre: Elastic protections-artifacts (elastic/protections-artifacts, commit d9ef7f6)
     url: https://github.com/elastic/protections-artifacts
