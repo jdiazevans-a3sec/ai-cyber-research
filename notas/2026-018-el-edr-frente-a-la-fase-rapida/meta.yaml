@@ -3,7 +3,7 @@ titulo: "¿Para el EDR la fase rápida? Lo que bloquean Elastic Defend, CrowdStr
 titulo_en: "Does the EDR stop the fast phase? What Elastic Defend, CrowdStrike and SentinelOne block, according to their public rules and the ATT&CK evaluations"
 version: "0.1"
 fecha: "2026-12-30"
-estado: borrador
+estado: revisada
 autores:
   - nombre: "Javier Díaz Evans"
     orcid: "https://orcid.org/0009-0009-1798-947X"
@@ -18,3 +18,7 @@ datos:
   - nombre: Resultados públicos de las MITRE ATT&CK Evaluations (Turla 2023, Enterprise 2024, Enterprise 2025; huellas sha256 en experimento/huellas_evals.txt)
     url: https://evals.mitre.org/
     descarga: "2026-12-30"
+revision:
+  filtro_automatico: verde (2026-12-30, 46 términos)
+  revisor_humano: "Javier Díaz Evans (autor; checklist completa)"
+  fecha_revision: "2026-12-30"
