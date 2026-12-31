@@ -10,7 +10,7 @@ Autor: Javier Díaz Evans · ORCID: [0009-0009-1798-947X](https://orcid.org/0009
 
 ## Cómo citar
 
-Díaz Evans, J. (2026). *Notas de investigación: IA aplicada a la ciberseguridad* (v0.1.17). Zenodo. https://doi.org/10.5281/zenodo.25829459
+Díaz Evans, J. (2026). *Notas de investigación: IA aplicada a la ciberseguridad* (v0.1.18). Zenodo. https://doi.org/10.5281/zenodo.25831175
 
 Para citar siempre la última versión, usa el DOI del conjunto: https://doi.org/10.5281/zenodo.25042356. GitHub ofrece también la cita en «Cite this repository» a partir de `CITATION.cff`.
 
@@ -43,7 +43,7 @@ Para citar siempre la última versión, usa el DOI del conjunto: https://doi.org
 | [2026-017](notas/2026-017-velocidad-del-agente-frente-al-siem/nota.md) | ¿Llega a tiempo el SIEM? La velocidad de un atacante con agentes frente a la programación de 4.314 reglas públicas | [Does the SIEM arrive in time? The speed of an agent-driven attacker against the scheduling of 4,314 public rules](notas/2026-017-velocidad-del-agente-frente-al-siem/nota.en.md) | revisada | [10.5281/zenodo.25759372](https://doi.org/10.5281/zenodo.25759372) |
 | [2026-018](notas/2026-018-el-edr-frente-a-la-fase-rapida/nota.md) | ¿Para el EDR la fase rápida? Lo que bloquean Elastic Defend, CrowdStrike y SentinelOne según sus reglas públicas y las evaluaciones ATT&CK | [Does the EDR stop the fast phase? What Elastic Defend, CrowdStrike and SentinelOne block, according to their public rules and the ATT&CK evaluations](notas/2026-018-el-edr-frente-a-la-fase-rapida/nota.en.md) | revisada | [10.5281/zenodo.25788963](https://doi.org/10.5281/zenodo.25788963) |
 | [2026-019](notas/2026-019-el-ndr-frente-al-agente/nota.md) | ¿Ve el NDR al agente? Lo que miran las 53.332 reglas activas de ET Open para Suricata y las detecciones de Zeek | [Does the NDR see the agent? What the 53,332 active ET Open rules for Suricata and Zeek's detections look at](notas/2026-019-el-ndr-frente-al-agente/nota.en.md) | revisada | [10.5281/zenodo.25829459](https://doi.org/10.5281/zenodo.25829459) |
-| [2026-020](notas/2026-020-ciclo-de-vida-de-una-regla/nota.md) | ¿Cuánto dura una regla? El ciclo de vida de 11.560 reglas públicas de detección en Sigma, Splunk ESCU y Elastic | [How long does a rule last? The life cycle of 11,560 public detection rules in Sigma, Splunk ESCU and Elastic](notas/2026-020-ciclo-de-vida-de-una-regla/nota.en.md) | revisada | — |
+| [2026-020](notas/2026-020-ciclo-de-vida-de-una-regla/nota.md) | ¿Cuánto dura una regla? El ciclo de vida de 11.560 reglas públicas de detección en Sigma, Splunk ESCU y Elastic | [How long does a rule last? The life cycle of 11,560 public detection rules in Sigma, Splunk ESCU and Elastic](notas/2026-020-ciclo-de-vida-de-una-regla/nota.en.md) | revisada | [10.5281/zenodo.25831175](https://doi.org/10.5281/zenodo.25831175) |
 
 ## Licencias
 

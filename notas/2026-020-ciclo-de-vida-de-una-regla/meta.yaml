@@ -11,6 +11,7 @@ palabras_clave: [detection engineering, detection as code, rule maintenance, fal
 acm_ccs: ["Security and privacy → Intrusion/anomaly detection and malware mitigation", "Software and its engineering → Software evolution"]
 idiomas: [es, en]   # nota.md (original) y nota.en.md
 arxiv_categoria: cs.CR
+doi: "10.5281/zenodo.25831175"
 datos:
   - nombre: Sigma (SigmaHQ/sigma, commit 7421f5e, solo historial)
     url: https://github.com/SigmaHQ/sigma
