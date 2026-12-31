@@ -1,0 +1,97 @@
+{
+ "anclaje_pct": {
+  "contenido": 47.9,
+  "indicador": 52.0,
+  "sin_contenido": 0.1
+ },
+ "categorias": {
+  "ET ADWARE_PUP": 683,
+  "ET DYN_DNS": 6107,
+  "ET EXPLOIT": 1718,
+  "ET EXPLOIT_KIT": 2718,
+  "ET HUNTING": 1470,
+  "ET INFO": 4552,
+  "ET MALWARE": 19623,
+  "ET MOBILE_MALWARE": 1146,
+  "ET PHISHING": 2954,
+  "ET TOR": 863,
+  "ET WEB_SERVER": 695,
+  "ET WEB_SPECIFIC_APPS": 6117
+ },
+ "con_tactica": 28347,
+ "contenido_en_claro_pct": 52.3,
+ "familia_de_malware_pct": 26.2,
+ "ia": {
+  "categorias": {
+   "ET INFO": 3,
+   "ET MALWARE": 23,
+   "ET SCAN": 1,
+   "ET USER_AGENTS": 1,
+   "ET WEB_SPECIFIC_APPS": 1
+  },
+  "reglas": 29
+ },
+ "ia_servicio_legitimo": 3,
+ "interno_a_interno": 25,
+ "protocolos": {
+  "dns": 14066,
+  "ftp": 68,
+  "http": 22512,
+  "http1": 1066,
+  "icmp": 62,
+  "ip": 466,
+  "rdp": 118,
+  "smtp": 153,
+  "tcp": 4163,
+  "tcp-pkt": 269,
+  "tls": 9934,
+  "udp": 377
+ },
+ "protocolos_laterales": 186,
+ "reglas_activas": 53332,
+ "reglas_comentadas": 19528,
+ "ritmo": {
+  "acciones_hora_sin_alerta_mediana": 120.0,
+  "reglas": 382,
+  "ventana_le_60s_pct": 44.5,
+  "ventana_max_s": 3600,
+  "ventana_s_mediana": 120.0
+ },
+ "tacticas_pct_de_las_que_la_traen": {
+  "Collection": 0.4,
+  "Command_And_Control": 53.7,
+  "Credential_Access": 0.0,
+  "Defense_Evasion": 2.3,
+  "Discovery": 1.0,
+  "Execution": 0.0,
+  "Exfiltration": 2.3,
+  "Impact": 1.1,
+  "Initial_Access": 35.7,
+  "Lateral_Movement": 0.6,
+  "Persistence": 0.2,
+  "Privilege_Escalation": 0.0,
+  "Reconnaissance": 0.1,
+  "Resource_Development": 2.6
+ },
+ "visible_sin_descifrar_pct": 47.7,
+ "zeek": {
+  "con_scan_en_el_nombre": [],
+  "ftp_fuerza_bruta": {
+   "acciones_hora_sin_alerta": 76.0,
+   "umbral": 20.0,
+   "ventana_s": 900.0
+  },
+  "http_inyeccion_sql": {
+   "acciones_hora_sin_alerta": 588.0,
+   "umbral": 50.0,
+   "ventana_s": 300.0
+  },
+  "mencionan_beacon": [],
+  "scripts": 499,
+  "ssh_fuerza_bruta": {
+   "acciones_hora_sin_alerta": 58.0,
+   "umbral": 30.0,
+   "ventana_s": 1800.0
+  }
+ }
+}

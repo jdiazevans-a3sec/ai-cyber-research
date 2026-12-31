@@ -1,0 +1,20 @@
+id: "2026-019"
+titulo: "¿Ve el NDR al agente? Lo que miran las 53.332 reglas activas de ET Open para Suricata y las detecciones de Zeek"
+titulo_en: "Does the NDR see the agent? What the 53,332 active ET Open rules for Suricata and Zeek's detections look at"
+version: "0.1"
+fecha: "2026-12-31"
+estado: borrador
+autores:
+  - nombre: "Javier Díaz Evans"
+    orcid: "https://orcid.org/0009-0009-1798-947X"
+palabras_clave: [NDR, network detection, Suricata, Zeek, signatures, encrypted traffic, east-west, beaconing, agentic attacks]
+acm_ccs: ["Security and privacy → Intrusion/anomaly detection and malware mitigation", "Networks → Network monitoring"]
+idiomas: [es, en]   # nota.md (original) y nota.en.md
+arxiv_categoria: cs.CR
+datos:
+  - nombre: ET Open para Suricata 7.0.3 (versión 11367; huella sha256 en experimento/descargar.sh)
+    url: https://rules.emergingthreats.net/
+    descarga: "2026-12-31"
+  - nombre: Zeek (zeek/zeek, commit 13366d6, carpeta scripts/)
+    url: https://github.com/zeek/zeek
+    descarga: "2026-12-31"

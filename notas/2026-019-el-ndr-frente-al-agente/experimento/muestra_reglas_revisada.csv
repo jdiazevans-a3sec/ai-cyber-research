@@ -1,0 +1,21 @@
+sid,protocolo,anclaje,visible_con_tls,revision,que_mira
+2030964,http,contenido,no,correcta,agente de usuario de Mirai en HTTP en claro
+2040020,dns,indicador,sí,correcta,consulta DNS a un dominio dinámico
+2060961,http,contenido,no,correcta,cuerpo de petición SAML en HTTP
+2062364,tls,indicador,sí,correcta,dominio de Lumma en el SNI
+2070748,dns,indicador,sí,correcta,consulta DNS a un dominio dinámico
+2061275,tls,indicador,sí,correcta,dominio de Lumma en el SNI
+2017322,tcp,contenido,no,correcta,orden de IRC en TCP en claro
+2037736,dns,indicador,sí,correcta,dominio de Cobalt Strike en DNS
+2046707,tls,indicador,sí,correcta,dominio de TA444 en el SNI
+2063424,tls,indicador,sí,correcta,dominio de Lumma en el SNI
+2069149,dns,indicador,sí,correcta,dominio en DNS
+2072026,tcp,contenido,no,correcta,baliza de un RAT con protocolo propio en TCP
+2034480,http,contenido,no,correcta,URI de un exploit en HTTP
+2026136,tls,indicador,sí,correcta,dominio de APT-C-23 en el SNI
+2045923,tls,indicador,sí,correcta,dominio de DNS sobre HTTPS en el SNI
+2065169,http,indicador,no,correcta,dominio dinámico en el Host de HTTP en claro
+2043937,tls,indicador,sí,correcta,dominio de DNS sobre HTTPS en el SNI
+2016439,http,contenido,no,correcta,cuerpo de la petición de un malware en HTTP
+2018181,tcp,contenido,no,correcta,protocolo propio de Gh0st en TCP
+2047042,tls,indicador,sí,correcta,dominio de DNS sobre HTTPS en el SNI
