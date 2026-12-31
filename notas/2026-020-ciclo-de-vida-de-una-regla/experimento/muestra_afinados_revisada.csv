@@ -1,0 +1,31 @@
+repo,commit,mensaje,tipo
+detection-rules,4c984b0ed5a2,[Rule Tuning] Potential Execution via XZBackdoor (#5318),logica
+detection-rules,81c25c2b38a6,[Rule Tuning] PKINIT Followed by Same-Principal U2U Service Ticket (#7160),logica
+sigma,fbe138ed900a,rule: reduced level of rule to medium due to FPs,falso_positivo
+detection-rules,32eebcf4602e,[Rule Tuning] Azure RBAC Built-In Administrator Roles Assigned (#6650),logica
+detection-rules,a3cb002ef462,[Rule Tuning] Potential CVE-2025-32463 Sudo Chroot Execution Attempt (#5227),logica
+sigma,883040ee968f,Rama: aurora-false-positive-fixing,falso_positivo
+detection-rules,546e43071c69,[Rule Tuning] Attempts to brute force a microsoft 365 user account (#1163),logica
+detection-rules,0ce4b85aaadc,[Rule Tuning] Add pfSense support for existing rules (#6260),cobertura
+detection-rules,cdbd3c0640d3,[Rule Tuning] - Tuning of 3 Existing Windows Rules (#123),logica
+detection-rules,ccb2d5e3b6cb,[Rule Tuning] LLM Completion Rules (#5744),logica
+detection-rules,21217e553613,[Rule Tuning] Elastic Agent Service Terminated (#5272),logica
+detection-rules,34bd88a37e25,[Tuning] Potential Ransomware Behavior - Note Files by System (#5235),logica
+detection-rules,41a8256aa305,[tuning] LLM DNS queries (#5709),logica
+detection-rules,9cff72bbcb08,[Rule Tuning] Connection to Commonly Abused Web Services (#1016),logica
+detection-rules,ef453d8f4d37,[Rule Tuning] Add Investigation Fields to Specific AWS Rules (#4261),metadatos
+sigma,98249b6916bf,Rama: aurora-false-positive-fixing,falso_positivo
+detection-rules,e41a57f2ad40,[Rule Tuning] Message-of-the-Day (MOTD) (#3730),logica
+detection-rules,cde6b55f46ac,[Rule Tuning] Network Packet Capture v2 Support (#7132),cobertura
+detection-rules,66559321902c,[Rule Tuning] Startup or Run Key Registry Modification (#2766),logica
+detection-rules,625d1df2bf9c,[Rule Tuning] Interactive Terminal Spawned via Python - Python3 and bypasses fix (#1649),cobertura
+detection-rules,9c4740ec18b5,[Rule Tuning] Windows High-Severity Rules Revamp - 15 (#6034),logica
+sigma,eb87ed8f4020,Rama: aurora-false-positive-fixing,falso_positivo
+detection-rules,a9208f465f48,[Rule Tuning] Entra ID User Sign-in with Unusual Non-Managed Device (#6639),logica
+detection-rules,a495b4b9b2ff,[Rule Tuning] Potential DLL Side-Loading via Trusted Microsoft Programs (#4627),logica
+detection-rules,d65c5d6d62f5,[Rule Tuning] Entra ID OAuth user_impersonation Scope for Unusual User and Client (#6641),logica
+detection-rules,2d4d56bf2106,[Rule Tuning] PowerShell Rules Revamp - 4 (#5698),logica
+sigma,ee156b8c46ad,Rama: fix-false-positives,falso_positivo
+sigma,15d7855c1c3e,Rama: fix-false-positives,falso_positivo
+detection-rules,f9ba8a8f71e2,[Tuning] Top Noisy Windows BBR (#5480),falso_positivo
+detection-rules,cbf07986462f,[Rule Tuning] Change Rules to use Source.ip instead of source.address (#1704),metadatos

@@ -1,0 +1,23 @@
+id: "2026-020"
+titulo: "¿Cuánto dura una regla? El ciclo de vida de 11.560 reglas públicas de detección en Sigma, Splunk ESCU y Elastic"
+titulo_en: "How long does a rule last? The life cycle of 11,560 public detection rules in Sigma, Splunk ESCU and Elastic"
+version: "0.1"
+fecha: "2026-12-31"
+estado: borrador
+autores:
+  - nombre: "Javier Díaz Evans"
+    orcid: "https://orcid.org/0009-0009-1798-947X"
+palabras_clave: [detection engineering, detection as code, rule maintenance, false positives, rule tuning, continuous improvement, security operations, mining software repositories]
+acm_ccs: ["Security and privacy → Intrusion/anomaly detection and malware mitigation", "Software and its engineering → Software evolution"]
+idiomas: [es, en]   # nota.md (original) y nota.en.md
+arxiv_categoria: cs.CR
+datos:
+  - nombre: Sigma (SigmaHQ/sigma, commit 7421f5e, solo historial)
+    url: https://github.com/SigmaHQ/sigma
+    descarga: "2026-12-31"
+  - nombre: Splunk ESCU (splunk/security_content, commit f6a6e42, solo historial)
+    url: https://github.com/splunk/security_content
+    descarga: "2026-12-31"
+  - nombre: Elastic detection-rules (elastic/detection-rules, commit ac02ecf, solo historial)
+    url: https://github.com/elastic/detection-rules
+    descarga: "2026-12-31"

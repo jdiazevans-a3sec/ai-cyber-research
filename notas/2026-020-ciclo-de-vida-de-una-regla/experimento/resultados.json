@@ -1,0 +1,113 @@
+{
+ "detection-rules": {
+  "afinado_medible_por_mensaje": true,
+  "afinados_mes_por_100_reglas_mediana_24m": 2.57,
+  "cambiadas_tras_nacer_pct": 73.9,
+  "cambios_mes_por_100_reglas_mediana_24m": 3.8,
+  "cambios_por_regla_y_anio_mediana": 0.56,
+  "cambios_por_regla_y_anio_p75": 1.04,
+  "con_afinado_pct": 60.4,
+  "dias_desde_el_ultimo_cambio_mediana": 261,
+  "dias_hasta_primer_afinado_mediana": 217,
+  "dias_hasta_primer_cambio_mediana": 187,
+  "fecha_del_commit": "2026-12-23",
+  "masivos_excluidos_umbral": 20,
+  "nacidas_antes_de_2026": 2066,
+  "primer_afinado_en_90_dias_pct": 26.1,
+  "primer_cambio_en_90_dias_pct": 34.3,
+  "reglas_nacidas": 3095,
+  "retiradas": 566,
+  "retiradas_pct": 18.3,
+  "sensibilidad_umbral_masivo": {
+   "10": {
+    "cambiadas_tras_nacer_pct": 60.6,
+    "cambios_mes_por_100_reglas_mediana_24m": 3.6,
+    "retiradas_pct": 18.3,
+    "vivas_sin_tocar_mas_de_2_anios_pct": 19.2
+   },
+   "50": {
+    "cambiadas_tras_nacer_pct": 84.6,
+    "cambios_mes_por_100_reglas_mediana_24m": 6.3,
+    "retiradas_pct": 18.3,
+    "vivas_sin_tocar_mas_de_2_anios_pct": 10.6
+   }
+  },
+  "vida_de_las_retiradas_dias_mediana": 407.5,
+  "vivas": 2529,
+  "vivas_sin_tocar_mas_de_2_anios_pct": 15.3
+ },
+ "security_content": {
+  "afinado_medible_por_mensaje": false,
+  "afinados_mes_por_100_reglas_mediana_24m": 0.0,
+  "cambiadas_tras_nacer_pct": 48.1,
+  "cambios_mes_por_100_reglas_mediana_24m": 2.0,
+  "cambios_por_regla_y_anio_mediana": 0.0,
+  "cambios_por_regla_y_anio_p75": 0.52,
+  "con_afinado_pct": 0.0,
+  "dias_desde_el_ultimo_cambio_mediana": 696,
+  "dias_hasta_primer_afinado_mediana": null,
+  "dias_hasta_primer_cambio_mediana": 127,
+  "fecha_del_commit": "2026-12-21",
+  "masivos_excluidos_umbral": 20,
+  "nacidas_antes_de_2026": 2749,
+  "primer_afinado_en_90_dias_pct": 0.0,
+  "primer_cambio_en_90_dias_pct": 43.9,
+  "reglas_nacidas": 3121,
+  "retiradas": 862,
+  "retiradas_pct": 27.6,
+  "sensibilidad_umbral_masivo": {
+   "10": {
+    "cambiadas_tras_nacer_pct": 34.7,
+    "cambios_mes_por_100_reglas_mediana_24m": 1.2,
+    "retiradas_pct": 27.6,
+    "vivas_sin_tocar_mas_de_2_anios_pct": 54.2
+   },
+   "50": {
+    "cambiadas_tras_nacer_pct": 65.9,
+    "cambios_mes_por_100_reglas_mediana_24m": 4.9,
+    "retiradas_pct": 27.6,
+    "vivas_sin_tocar_mas_de_2_anios_pct": 29.5
+   }
+  },
+  "vida_de_las_retiradas_dias_mediana": 222.0,
+  "vivas": 2259,
+  "vivas_sin_tocar_mas_de_2_anios_pct": 47.5
+ },
+ "sigma": {
+  "afinado_medible_por_mensaje": true,
+  "afinados_mes_por_100_reglas_mediana_24m": 0.16,
+  "cambiadas_tras_nacer_pct": 47.6,
+  "cambios_mes_por_100_reglas_mediana_24m": 1.0,
+  "cambios_por_regla_y_anio_mediana": 0.0,
+  "cambios_por_regla_y_anio_p75": 0.43,
+  "con_afinado_pct": 8.2,
+  "dias_desde_el_ultimo_cambio_mediana": 1262,
+  "dias_hasta_primer_afinado_mediana": 413,
+  "dias_hasta_primer_cambio_mediana": 168,
+  "fecha_del_commit": "2026-12-30",
+  "masivos_excluidos_umbral": 20,
+  "nacidas_antes_de_2026": 5180,
+  "primer_afinado_en_90_dias_pct": 23.4,
+  "primer_cambio_en_90_dias_pct": 38.8,
+  "reglas_nacidas": 5344,
+  "retiradas": 1545,
+  "retiradas_pct": 28.9,
+  "sensibilidad_umbral_masivo": {
+   "10": {
+    "cambiadas_tras_nacer_pct": 38.0,
+    "cambios_mes_por_100_reglas_mediana_24m": 0.6,
+    "retiradas_pct": 28.9,
+    "vivas_sin_tocar_mas_de_2_anios_pct": 76.5
+   },
+   "50": {
+    "cambiadas_tras_nacer_pct": 65.3,
+    "cambios_mes_por_100_reglas_mediana_24m": 1.3,
+    "retiradas_pct": 28.9,
+    "vivas_sin_tocar_mas_de_2_anios_pct": 65.0
+   }
+  },
+  "vida_de_las_retiradas_dias_mediana": 450,
+  "vivas": 3799,
+  "vivas_sin_tocar_mas_de_2_anios_pct": 72.7
+ }
+}
