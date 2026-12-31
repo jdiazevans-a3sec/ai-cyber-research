@@ -3,7 +3,7 @@ titulo: "¿Cuánto dura una regla? El ciclo de vida de 11.560 reglas públicas d
 titulo_en: "How long does a rule last? The life cycle of 11,560 public detection rules in Sigma, Splunk ESCU and Elastic"
 version: "0.1"
 fecha: "2026-12-31"
-estado: borrador
+estado: revisada
 autores:
   - nombre: "Javier Díaz Evans"
     orcid: "https://orcid.org/0009-0009-1798-947X"
@@ -21,3 +21,7 @@ datos:
   - nombre: Elastic detection-rules (elastic/detection-rules, commit ac02ecf, solo historial)
     url: https://github.com/elastic/detection-rules
     descarga: "2026-12-31"
+revision:
+  filtro_automatico: verde (2026-12-31, 46 términos)
+  revisor_humano: "Javier Díaz Evans (autor; checklist completa)"
+  fecha_revision: "2026-12-31"
