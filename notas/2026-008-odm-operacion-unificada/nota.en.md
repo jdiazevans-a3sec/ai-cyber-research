@@ -1,10 +1,12 @@
 ---
 title: "Do thirteen outcome metrics measure a unified cybersecurity operation? Content and behavioral validity of a composite index for transforming a SOC"
 author: "Javier Díaz Evans"
-date: "2026-12-15"
+date: "2026-12-31"
 lang: en
 abstract: |
   A SOC service that wants to transform needs to measure outcomes, not activity. This note evaluates a framework of 13 outcome-driven metrics (ODMs) and the index that aggregates them (COI, Cyber Operations Index). The framework was designed for an operation that joins exposure management, detection and response, and the governance of AI agents. We run two tests. The first is content validity: we map the 13 ODMs onto the 22 categories of NIST CSF 2.0. The second is behavioral validity: we simulate SOCs that transform, stall or degrade over 52 weeks and compute levels and index with a reimplementation of the rules, identical to the implementation in use on 20,000 level cases and 50,000 index cases. The 13 ODMs cover 14 of the 22 CSF categories: all of Identify and Detect, and none of Recover. As a set of metrics, the framework works. Definitions are versioned, periods are frozen, and "not measured" is not confused with zero. As a single number to steer a transformation, the index fails in four ways. Without agreed targets, a SOC whose posture goes from 25 to 97 out of 100 sees the index move only from 25 to 30. Very different situations fit inside the base level: 0% and 89% control coverage score the same. The index also rewards measuring less: reporting only the best ODM in each component raises it by up to 21 points, while the published coverage stays at 100%. Finally, adding a measured ODM can lower it even when the operation has not changed. We propose six corrections, among them counting unmeasured ODMs as zero and reading progress within a level on a continuous scale. With them, the rank correlation between index and true posture rises from 0.92 to 0.99 without any agreement, and the strategy of measuring less no longer pays.
+
+  **Version 0.2 (2026-12-31).** The framework moved to 14 ODMs and adopted two of the corrections: unmeasured ODMs count as zero, and the change between periods compares only the ODMs measured in both. We repeat the tests with a reimplementation identical to the production code. Measuring less no longer pays: reporting only the best ODM loses between 16 and 23 points. But without agreements the index still does not see the transformation, the three thresholds that are still provisional set a ceiling of 86 out of 100, and the total rises when a new ODM starts being measured, so the comparable change is what must be read. The "not applicable" rule for weeks without critical incidents cuts the swing from 11 to 2 points, but ODM 14 still counts zero in those weeks. We propose that it should not apply either.
 ---
 
 > English version of the Spanish original (`nota.md`). In case of discrepancy, the Spanish text prevails.
@@ -240,9 +242,105 @@ In addition, for the framework to transform a service and not only measure prote
 
 Thirteen well-defined ODMs measure what sets a unified operation apart, except recovery and communication. Their aggregate index, as it stands, cannot yet steer a transformation: without agreements it does not move, it does not separate 0% from 89%, it rewards measuring less and it oscillates with noise. The six proposed corrections are small and can be checked with the same simulation: with them, the index tracks posture with a rank correlation of 0.99 and omission no longer pays. The general lesson for any composite security index is that the rule for absent values is as important a design decision as the weights, and that an index must be tested against known trajectories before it is shown to management.
 
+# 10. Version 0.2: the revised framework
+
+Between 15 and 31 December 2026 the framework changed, partly because of this note. This section repeats the tests on the new framework, adds two more, and records what was learned while rolling it out. Sections 1 to 9 describe version 0.1 and have not been changed.
+
+## 10.1 What changed
+
+| Change | What it was (v0.1) | What it is (v0.2) | Origin |
+| --- | --- | --- | --- |
+| Number of ODMs | 13 | 14: ODM 10 leaves, ODMs 14 and 15 enter | coverage review |
+| ODM 10, adaptation time | detection, 1/3 of 20% | retired; kept as a detail of ODM 9 | no data producer |
+| ODM 14, validated exploitable exposure | L4 condition of ODM 2 | its own ODM in *risk*: incidents that came in through a known, open exposure, over the period's incidents | R5 |
+| ODM 15, decision accuracy | did not exist | its own ODM in *improvement*: actions that did not turn out wrong (reverted by hand or marked wrong by the analyst) | agent governance |
+| Absent | left out of its component's mean | counts 0 points; coverage is published ODM by ODM | R1 |
+| Change between periods | difference of totals | only with the ODMs measured in both periods; anything else is a "change of base" | R3 |
+| Thresholds of ODMs 8, 9, 12 and 13 | provisional (L2 at most) | fixed | two periods with data |
+| Provisional thresholds | 8 to 13 | 11, 14 and 15 | |
+| ODM 1 universe | Tier-0 and Tier-1 assets | all own assets; Tier-0/1 becomes an L4 condition | universe without a sample |
+| ODM 2 universe | Tier-0 | Tier-0 and Tier-1; Tier-0 becomes an L4 and L5 condition | universe without a sample |
+| Period without critical incidents | ODMs 6 and 11 unmeasured | ODMs 6 and 11 are "not applicable" and do not count | |
+| Regulatory deadlines (NIS2, DORA) and recovery | — | indicators next to the index, with no weight | R6, in part |
+
+Component weights do not change. R2 (two indices), R4 (hysteresis) and the part of R6 on service efficiency are still pending.
+
+Retiring ODM 10 leaves no NIST CSF 2.0 category uncovered: its three categories (ID.RA, ID.IM and DE.AE) are also measured by other ODMs. ODMs 14 and 15 add no new categories either (`experimento/mapa_csf_v2.csv`). Coverage stays at 14 of 22, and Recover is still empty.
+
+The weight of each ODM does change. ODM 2 goes from 17.5% to 11.7% of the index, because it now shares the risk component with ODMs 12 and 14. The three risk ODMs weigh the most (11.7% each). The three improvement ODMs weigh the least (3.3%).
+
+## 10.2 Method
+
+We repeat the tests of §4 with a reimplementation of the new framework (`experimento/coi_v5.py`). In 20,000 random level cases, 50,000 index cases and 20,000 cases of change between periods, it gives exactly the same result as the production code. Trajectories, configurations and seed are those of v0.1. The thresholds of ODMs 8, 9, 12 and 13 are fixed from the first week. The metrics of the new ODMs come from *q* like the others: ODM 14 is a fraction that falls with *q* (L3 from *q* ≈ 0.67) and ODM 15 rises from 0.80 to 1.00.
+
+We add two tests:
+
+- **Ceiling**: what index a perfect posture (*q* = 1) reaches with every target agreed.
+- **Few incidents**: with posture constant at *q* = 0.9, the number of critical incidents each week follows a Poisson distribution with mean λ between 0.1 and 3, over 200 seeds. A week without incidents leaves ODMs 6, 11 and 14 without a sample. We compare three rules: the framework's (6 and 11 are not applicable, 14 stays unmeasured), no rule (all three count as absent), and ODM 14 also "not applicable".
+
+## 10.3 Results
+
+**Measuring less no longer pays.** Sending only the best ODM of each component now loses between 15.6 and 23.1 points on average, in all six combinations of configuration and trajectory. It never gains in any week. In v0.1 it added up to 21 points.
+
+**Without agreement, the index still does not see the transformation.**
+
+| Configuration | Trajectory | v0.1: COI start → end (ρ) | v0.2: COI start → end (ρ) |
+| --- | --- | --- | --- |
+| no agreement | transforms | 25 → 30 (0.92) | 25 → 32.5 (0.92) |
+| no agreement | degrades | 26.7 → 25 (0.66) | 27.5 → 25 (0.66) |
+| agreement (w8) | transforms | 25 → 82.3 (1.00) | 25 → 72.3 (1.00) |
+| agreement (w8) | stalled | 25 → 31.3 | 25 → 29.8 |
+| agreement (w8) | degrades | 26.7 → 25 (0.19) | 27.5 → 25 (0.50; 0.96 from w10) |
+| agreement, staggered | transforms | 25 → 82.3 (0.99) | 7.9 → 72.3 (1.00) |
+| agreement, staggered | degrades | 25 → 25 (0.43) | 7.9 → 25 (−0.53) |
+
+R1 and R3 do not touch the L2 floor or the need for agreement. Without agreed targets, a year of improvement from 25 to 97 in posture raises the index by 7.5 points. The continuous variant (R2) on the new framework solves it as in v0.1: 26.4 → 55.0 in *transforms* and 49.5 → 25.6 in *degrades*, with ρ = 0.99-1.00 and no agreements.
+
+**Provisional thresholds set a ceiling.** With a perfect posture and everything agreed, the v0.1 index reaches 100 and the v0.2 index 86.25. ODMs 11, 14 and 15 cannot go past L2 while their thresholds are provisional, and under R1 their L2 weighs in the mean. That is why *transforms* ends at 72.3 and not at 82.3. The ceiling goes away once those three thresholds are fixed. Until then, an index of 72 for a very mature SOC should not be read as 72 out of 100.
+
+**With staggered arrival, read the comparable change, not the total.** Under R1, an ODM that starts being measured goes from 0 to 25 points or more. The total rises even if the operation does not change. In the three trajectories there are 8 weeks with a change of base. In them, the total rises 17.1 points in *stalled* and 22.1 in *degrades*, while the comparable change adds up to 0. In *degrades*, the total has a correlation of −0.53 with posture. An index rebuilt only from comparable changes raises it to 0.69. R3 works, but only if whoever reads the dashboard looks at the change and not at the total. In v0.1 the error went the other way: adding an ODM lowered the index.
+
+**"Not applicable" removes almost all the swing of quiet weeks, but not the swing from ODM 14.**
+
+| λ (criticals/week) | Weeks without criticals | No rule: mean (range) | Framework rule: mean (range) | ODM 14 too: mean (range) |
+| --- | --- | --- | --- | --- |
+| 0.1 | 90% | 47.1 (11.3) | 55.4 (2.1) | 62.0 (5.2) |
+| 0.3 | 74% | 48.9 (11.3) | 55.7 (2.1) | 61.2 (5.2) |
+| 1 | 37% | 53.2 (11.3) | 56.5 (2.1) | 59.2 (5.2) |
+| 3 | 5% | 56.7 (11.3) | 57.2 (2.1) | 57.6 (5.2) |
+
+Posture is the same in every row. Without the rule, an organization that almost never has critical incidents would score 10 points less than one that has them every week, and its index would swing 11 points depending on whether there was an incident. The framework's rule cuts the swing to 2 points. What is left comes from ODM 14: without incidents it has no sample, and since it is not among the "not applicable" ODMs, it counts 0. With λ ≤ 1, the quiet organization still loses between 3 and 7 points on average for having no incidents. If ODM 14 were not applicable either, the loss would disappear. The swing would then be 5 points, but only while ODM 14 stays provisional at L2. With λ ≤ 1, between 6 and 18 of the 38 weekly transitions are changes of base: in a small organization, the comparable change is the normal reading, not the exception.
+
+**Noise has not changed.** With posture constant at *q* = 0.9, the index changes in 37, 35 and 32 of 38 weeks with 10, 30 and 200 samples per proportion. The typical range is 11.9, 9.6 and 5.4 points. Somewhat less than in v0.1 (14.2, 11.7 and 6.9), because fewer ODMs have a fixed threshold near *q* = 0.9. Without hysteresis (R4), a 10-point change still cannot be told apart from noise.
+
+## 10.4 New lessons from the rollout
+
+As in §6, they are qualitative and include no figures from any organization.
+
+- **A new formula starts in a new period.** Periods already frozen are not recalculated, even if the new formula is better. The series shows a step that is recorded as a change of definition. It is awkward on a dashboard, but it is what makes the series auditable.
+- **A universe that is too narrow leaves the ODM without a sample.** Measuring discovery latency only on critical assets gave weeks without a single new asset, and the exposure window only on Tier-0 gave weeks without a single closure. Widening the universe and turning the critical part into an L4 condition gave a sample without lowering the bar.
+- **A source's first load is not discovery.** When a new inventory source comes in, assets that already existed look new. If their birth is dated by the load, discovery latency comes out in months. It has to be dated by the first time the source itself saw the asset.
+- **A closure is not a remediation.** Cleanup closures (advisories the vendor declares fixed in its packaged version, false positives in the vulnerability database, removal of duplicates or administrative cut-offs) change the exposure window without anyone fixing anything. Excluding them requires storing the reason for each closure. Without it, they cannot be separated.
+- **Sector comparison has no source yet.** Management asks to see, for each ODM, the target, the current state and the sector reference. We have not found a public source with values by sector and a definition comparable to each ODM. Until there is one, the sector cell is declared as having no data and is not filled with an estimate.
+
+## 10.5 What is left
+
+- **R2** (two indices) is now the pending correction with the largest effect: without it, the index still does not move when there are no agreements.
+- **R4** (hysteresis and a minimum number of samples) is still needed: noise has not changed.
+- **R7**, new: ODM 14 should be "not applicable" in a period without incidents, like 6 and 11. Its denominator is the period's incidents, and without incidents there is no sample.
+- **Fixing the thresholds of ODMs 11, 14 and 15** removes the 86.25 ceiling.
+- **The dashboard should show the comparable change** and flag changes of base, not just the total.
+- **R6**: service efficiency metrics (cost per case, analyst effort) are still missing.
+
+
 # Reproducibility
 
-`experimento/reproducir.sh` runs `evaluar.py`, which uses `simular.py` and `coi_referencia.py` (Python 3 standard library only, seed 20261215, about 10 seconds). `resultados.json` contains every figure in the note and `mapa_csf.csv` the NIST CSF 2.0 assignment.
+`experimento/reproducir.sh` runs `evaluar.py`, which uses `simular.py` and `coi_referencia.py`, and `evaluar_v2.py`, which also uses `coi_v5.py` (Python 3 standard library only, seed 20261215, about 25 seconds). `resultados.json` contains the figures of sections 5 to 9 and `resultados_v2.json` those of section 10. `mapa_csf.csv` and `mapa_csf_v2.csv` contain the NIST CSF 2.0 assignment for each version.
+
+# Version history
+
+- **0.1** (2026-12-15): 13 ODMs, COI with absent ODMs left out of the mean.
+- **0.2** (2026-12-31): section 10, on the revised framework (14 ODMs, absent counts zero and comparable change), with two new tests and proposal R7. Sections 1 to 9 are unchanged.
 
 # References
 

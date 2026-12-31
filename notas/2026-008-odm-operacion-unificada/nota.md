@@ -1,10 +1,12 @@
 ---
 title: "¿Miden trece métricas de resultado una operación de ciberseguridad unificada? Validez de contenido y de comportamiento de un índice compuesto para transformar un SOC"
 author: "Javier Díaz Evans"
-date: "2026-12-15"
+date: "2026-12-31"
 lang: es
 abstract: |
   Un servicio de SOC que quiere transformarse necesita medir resultados y no actividad. Esta nota evalúa un marco de 13 métricas orientadas a resultados (ODM, *outcome-driven metrics*) y el índice que las agrega (COI, *Cyber Operations Index*). El marco se diseñó para una operación que une la gestión de la exposición, la detección y respuesta, y el gobierno de agentes de IA. Hacemos dos pruebas. La primera es de validez de contenido: proyectamos los 13 ODM sobre las 22 categorías de NIST CSF 2.0. La segunda es de validez de comportamiento: simulamos SOC que se transforman, se estancan o se degradan durante 52 semanas y calculamos niveles e índice con una reimplementación de las reglas, idéntica a la implementación en uso en 20.000 casos de nivel y 50.000 de índice. Los 13 ODM cubren 14 de las 22 categorías del CSF: todas las de Identificar y Detectar, y ninguna de Recuperar. Como conjunto de métricas, el marco funciona. Las definiciones tienen versión, los periodos se congelan y el «sin medir» no se confunde con un cero. Como número único para dirigir una transformación, el índice falla de cuatro formas. Sin objetivos acordados, un SOC que pasa de una postura de 25 a 97 sobre 100 ve el índice moverse solo de 25 a 30. Dentro del nivel base caben situaciones muy distintas: una cobertura de controles del 0 % y una del 89 % puntúan igual. Además, el índice premia medir menos: enviar solo el mejor ODM de cada componente lo sube hasta 21 puntos, y la cobertura publicada sigue en el 100 %. Por último, añadir un ODM medido puede bajarlo aunque la operación no cambie. Proponemos seis correcciones, entre ellas que lo no medido cuente cero y que el progreso dentro de un nivel se lea en continuo. Con ellas, la correlación de rangos entre el índice y la postura real pasa de 0,92 a 0,99 sin necesidad de acuerdos, y la estrategia de medir menos deja de compensar.
+
+  **Versión 0.2 (31-12-2026).** El marco pasó a 14 ODM y adoptó dos de las correcciones: lo no medido cuenta cero y la variación entre periodos compara solo los ODM medidos en ambos. Repetimos las pruebas con una reimplementación idéntica al código en producción. Medir menos ya no compensa: enviar solo el mejor ODM resta entre 16 y 23 puntos. Pero sin acuerdos el índice sigue sin ver la transformación, los tres umbrales aún provisionales ponen un techo de 86 sobre 100, y el total sube cuando empieza a medirse un ODM nuevo, así que hay que leer la variación comparable. La regla de «no aplica» en semanas sin incidentes críticos reduce la oscilación de 11 a 2 puntos, pero el ODM 14 sigue contando cero en esas semanas. Proponemos que tampoco aplique.
 ---
 
 # 1. Introducción y preguntas
@@ -238,9 +240,105 @@ Además, para que el marco sirva para transformar un servicio y no solo para med
 
 Trece ODM bien definidos miden lo que distingue a una operación unificada, salvo la recuperación y la comunicación. Su índice agregado, tal como está, no sirve todavía para dirigir una transformación: sin acuerdos no se mueve, no distingue el 0 % del 89 %, premia medir menos y oscila con el ruido. Las seis correcciones propuestas son pequeñas y se pueden comprobar con la misma simulación: con ellas, el índice sigue la postura con una correlación de rangos de 0,99 y la omisión deja de compensar. La lección general para cualquier índice de seguridad compuesto es que la regla para lo ausente es una decisión de diseño tan importante como los pesos, y que hay que probar el índice contra trayectorias conocidas antes de enseñarlo a dirección.
 
+# 10. Versión 0.2: el marco revisado
+
+Entre el 15 y el 31 de diciembre de 2026 el marco cambió, en parte por esta nota. Esta sección repite las pruebas sobre el marco nuevo, añade dos y recoge lo aprendido al ponerlo en marcha. Las secciones 1 a 9 describen la versión 0.1 y no se han tocado.
+
+## 10.1 Qué cambió
+
+| Cambio | Qué era (v0.1) | Qué es (v0.2) | Origen |
+| --- | --- | --- | --- |
+| Número de ODM | 13 | 14: sale el 10, entran el 14 y el 15 | revisión de cobertura |
+| ODM 10, tiempo de adaptación | detección, 1/3 del 20 % | retirado; queda como detalle del ODM 9 | sin productor de datos |
+| ODM 14, exposición explotable validada | condición de L4 del ODM 2 | ODM propio en *riesgo*: incidentes que entraron por una exposición conocida y abierta, sobre los incidentes del periodo | R5 |
+| ODM 15, acierto de decisiones | no existía | ODM propio en *mejora*: acciones que no resultaron erróneas (revertidas a mano o marcadas así por el analista) | gobierno de agentes |
+| Ausente | fuera de la media de su componente | cuenta 0 puntos; la cobertura se publica ODM a ODM | R1 |
+| Variación entre periodos | resta de totales | solo con los ODM medidos en los dos periodos; lo demás es «cambio de base» | R3 |
+| Umbrales de los ODM 8, 9, 12 y 13 | provisionales (máximo L2) | fijados | dos periodos con datos |
+| Umbrales provisionales | 8 a 13 | 11, 14 y 15 | |
+| Universo del ODM 1 | activos Tier-0 y Tier-1 | todos los activos propios; Tier-0/1 pasa a condición de L4 | universo sin muestra |
+| Universo del ODM 2 | Tier-0 | Tier-0 y Tier-1; Tier-0 pasa a condición de L4 y L5 | universo sin muestra |
+| Periodo sin incidentes críticos | ODM 6 y 11 sin medir | ODM 6 y 11 «no aplican» y no cuentan | |
+| Plazos regulatorios (NIS2, DORA) y recuperación | — | indicadores junto al índice, sin peso | R6, en parte |
+
+Los pesos de los componentes no cambian. R2 (dos índices), R4 (histéresis) y la parte de R6 sobre eficiencia del servicio siguen pendientes.
+
+Retirar el ODM 10 no deja ninguna categoría de NIST CSF 2.0 sin cubrir: sus tres categorías (ID.RA, ID.IM y DE.AE) las miden también otros ODM. Los ODM 14 y 15 tampoco añaden categorías nuevas (`experimento/mapa_csf_v2.csv`). La cobertura sigue en 14 de 22, y Recuperar sigue vacía.
+
+El reparto de pesos por ODM sí cambia. El ODM 2 pasa del 17,5 % al 11,7 % del índice, porque ahora comparte el componente de riesgo con el 12 y el 14. Los tres ODM de riesgo son los que más pesan (11,7 % cada uno). Los tres de mejora son los que menos (3,3 %).
+
+## 10.2 Método
+
+Repetimos las pruebas de la §4 con una reimplementación del marco nuevo (`experimento/coi_v5.py`). En 20.000 casos aleatorios de nivel, 50.000 de índice y 20.000 de variación entre periodos, da exactamente lo mismo que el código en producción. Las trayectorias, las configuraciones y la semilla son las de la v0.1. Los umbrales de los ODM 8, 9, 12 y 13 están fijados desde la primera semana. Las métricas de los ODM nuevos salen de *q* igual que las demás: el 14 es una fracción que baja con *q* (L3 desde *q* ≈ 0,67) y el 15 sube de 0,80 a 1,00.
+
+Añadimos dos pruebas:
+
+- **Techo**: qué índice alcanza una postura perfecta (*q* = 1) con todos los objetivos acordados.
+- **Pocos incidentes**: con la postura constante en *q* = 0,9, el número de incidentes críticos de cada semana sigue una distribución de Poisson con media λ entre 0,1 y 3, en 200 semillas. Una semana sin incidentes deja sin muestra a los ODM 6, 11 y 14. Comparamos tres reglas: la del marco (6 y 11 no aplican, el 14 queda sin medir), sin la regla (los tres cuentan como ausentes) y con el 14 también como «no aplica».
+
+## 10.3 Resultados
+
+**Medir menos ya no compensa.** Enviar solo el mejor ODM de cada componente ahora resta entre 15,6 y 23,1 puntos de media, en las seis combinaciones de configuración y trayectoria. En ninguna semana gana. En la v0.1 sumaba hasta 21 puntos.
+
+**Sin acuerdo, el índice sigue sin ver la transformación.**
+
+| Configuración | Trayectoria | v0.1: COI ini → fin (ρ) | v0.2: COI ini → fin (ρ) |
+| --- | --- | --- | --- |
+| sin acuerdo | transforma | 25 → 30 (0,92) | 25 → 32,5 (0,92) |
+| sin acuerdo | degrada | 26,7 → 25 (0,66) | 27,5 → 25 (0,66) |
+| acuerdo (s8) | transforma | 25 → 82,3 (1,00) | 25 → 72,3 (1,00) |
+| acuerdo (s8) | estancado | 25 → 31,3 | 25 → 29,8 |
+| acuerdo (s8) | degrada | 26,7 → 25 (0,19) | 27,5 → 25 (0,50; 0,96 desde s10) |
+| acuerdo, escalonada | transforma | 25 → 82,3 (0,99) | 7,9 → 72,3 (1,00) |
+| acuerdo, escalonada | degrada | 25 → 25 (0,43) | 7,9 → 25 (−0,53) |
+
+R1 y R3 no tocan el suelo de L2 ni la necesidad de acuerdo. Sin objetivos acordados, un año de mejora de 25 a 97 de postura sube el índice 7,5 puntos. La variante continua (R2) sobre el marco nuevo lo resuelve igual que en la v0.1: 26,4 → 55,0 en *transforma* y 49,5 → 25,6 en *degrada*, con ρ = 0,99-1,00 y sin acuerdos.
+
+**Los umbrales provisionales ponen un techo.** Con la postura perfecta y todo acordado, el índice de la v0.1 llega a 100 y el de la v0.2 a 86,25. Los ODM 11, 14 y 15 no pasan de L2 mientras sus umbrales sean provisionales, y con la regla R1 su L2 pesa en la media. Por eso *transforma* termina en 72,3 y no en 82,3. El techo desaparece cuando se fijen esos tres umbrales. Mientras tanto, un índice de 72 en un SOC muy maduro no se debe leer como 72 sobre 100.
+
+**Con llegada escalonada, hay que leer la variación comparable, no el total.** Con R1, un ODM que empieza a medirse pasa de 0 a 25 puntos o más. El total sube aunque la operación no cambie. En las tres trayectorias hay 8 semanas con cambio de base. En ellas, el total sube 17,1 puntos en *estancado* y 22,1 en *degrada*, mientras la variación comparable suma 0. En *degrada*, el total tiene una correlación de −0,53 con la postura. Un índice reconstruido solo con variaciones comparables la sube a 0,69. R3 funciona, pero solo si quien lee el panel mira la variación y no el total. En la v0.1 el error iba en el sentido contrario: añadir un ODM bajaba el índice.
+
+**«No aplica» quita casi todo el vaivén de las semanas tranquilas, pero no el del ODM 14.**
+
+| λ (críticos/semana) | Semanas sin críticos | Sin la regla: media (rango) | Regla del marco: media (rango) | Con el 14 también: media (rango) |
+| --- | --- | --- | --- | --- |
+| 0,1 | 90 % | 47,1 (11,3) | 55,4 (2,1) | 62,0 (5,2) |
+| 0,3 | 74 % | 48,9 (11,3) | 55,7 (2,1) | 61,2 (5,2) |
+| 1 | 37 % | 53,2 (11,3) | 56,5 (2,1) | 59,2 (5,2) |
+| 3 | 5 % | 56,7 (11,3) | 57,2 (2,1) | 57,6 (5,2) |
+
+La postura es la misma en todas las filas. Sin la regla, una organización que casi nunca tiene incidentes críticos puntuaría 10 puntos menos que una que los tiene cada semana, y su índice oscilaría 11 puntos según hubiera o no un incidente. La regla del marco reduce la oscilación a 2 puntos. Lo que queda viene del ODM 14: sin incidentes no tiene muestra, y como no está entre los que «no aplican», cuenta 0. Con λ ≤ 1, la organización tranquila sigue perdiendo de media entre 3 y 7 puntos por no tener incidentes. Si el 14 tampoco aplicara, la pérdida desaparecería. La oscilación sería entonces de 5 puntos, pero solo mientras el 14 siga provisional en L2. Con λ ≤ 1, entre 6 y 18 de las 38 transiciones semanales son cambios de base: en una organización pequeña, la variación comparable es la lectura normal, no la excepción.
+
+**El ruido no ha cambiado.** Con la postura constante en *q* = 0,9, el índice cambia 37, 35 y 32 de 38 semanas con 10, 30 y 200 muestras por proporción. El rango típico es de 11,9, 9,6 y 5,4 puntos. Algo menos que en la v0.1 (14,2, 11,7 y 6,9), porque hay menos ODM con umbral firme cerca de *q* = 0,9. Sin histéresis (R4), una variación de 10 puntos sigue sin distinguirse del ruido.
+
+## 10.4 Lecciones nuevas de la puesta en marcha
+
+Como en la §6, son cualitativas y no incluyen cifras de ninguna organización.
+
+- **Una fórmula nueva empieza en un periodo nuevo.** Los periodos ya congelados no se recalculan, aunque la fórmula nueva sea mejor. La serie muestra un escalón que se anota como cambio de definición. Es incómodo en un panel, pero es lo que hace la serie auditable.
+- **Un universo demasiado estrecho deja el ODM sin muestra.** Medir la latencia de descubrimiento solo en los activos críticos dio semanas sin ningún activo nuevo, y la ventana de exposición solo en Tier-0 dio semanas sin ningún cierre. Ampliar el universo y llevar lo crítico a una condición de L4 dio muestra sin perder exigencia.
+- **La primera carga de una fuente no es descubrimiento.** Cuando entra una fuente nueva de inventario, los activos que ya existían parecen nuevos. Si su nacimiento se fecha por la carga, la latencia de descubrimiento sale de meses. Hay que fecharlo por la primera vez que la propia fuente vio el activo.
+- **Un cierre no es una remediación.** Los cierres de limpieza (avisos que el fabricante declara corregidos en su versión empaquetada, falsos positivos de la base de vulnerabilidades, depuración de duplicados o cortes administrativos) cambian la ventana de exposición sin que nadie haya corregido nada. Para excluirlos hace falta guardar el motivo de cada cierre. Sin él, no se pueden separar.
+- **Comparar con el sector no tiene todavía una fuente.** Dirección pide ver, en cada ODM, el objetivo, el estado y la referencia del sector. No hemos encontrado una fuente pública con valores por sector y una definición comparable a la de cada ODM. Hasta tenerla, la casilla del sector se declara sin dato y no se rellena con una estimación.
+
+## 10.5 Qué queda
+
+- **R2** (dos índices) es ahora la corrección con más efecto pendiente: sin ella, el índice sigue sin moverse cuando no hay acuerdos.
+- **R4** (histéresis y mínimo de muestras) sigue siendo necesaria: el ruido no ha cambiado.
+- **R7**, nueva: el ODM 14 debe «no aplicar» en un periodo sin incidentes, igual que el 6 y el 11. Su denominador son los incidentes del periodo, y sin incidentes no hay muestra.
+- **Fijar los umbrales de los ODM 11, 14 y 15** quita el techo de 86,25.
+- **El panel debe enseñar la variación comparable** y marcar los cambios de base, no solo el total.
+- **R6**: faltan las métricas de eficiencia del servicio (coste por caso, esfuerzo de analista).
+
+
 # Reproducibilidad
 
-`experimento/reproducir.sh` ejecuta `evaluar.py`, que usa `simular.py` y `coi_referencia.py` (solo biblioteca estándar de Python 3, semilla 20261215, unos 10 segundos). `resultados.json` contiene todas las cifras de la nota y `mapa_csf.csv` la asignación a NIST CSF 2.0.
+`experimento/reproducir.sh` ejecuta `evaluar.py`, que usa `simular.py` y `coi_referencia.py`, y `evaluar_v2.py`, que usa además `coi_v5.py` (solo biblioteca estándar de Python 3, semilla 20261215, unos 25 segundos). `resultados.json` contiene las cifras de las secciones 5 a 9 y `resultados_v2.json` las de la sección 10. `mapa_csf.csv` y `mapa_csf_v2.csv` contienen la asignación a NIST CSF 2.0 de cada versión.
+
+# Historial de versiones
+
+- **0.1** (15-12-2026): 13 ODM, COI con ausentes fuera de la media.
+- **0.2** (31-12-2026): sección 10, sobre el marco revisado (14 ODM, ausente cero y variación comparable), con dos pruebas nuevas y la propuesta R7. Las secciones 1 a 9 no cambian.
 
 # Referencias
 
