@@ -3,7 +3,7 @@ titulo: "¿Ve el NDR al agente? Lo que miran las 53.332 reglas activas de ET Ope
 titulo_en: "Does the NDR see the agent? What the 53,332 active ET Open rules for Suricata and Zeek's detections look at"
 version: "0.1"
 fecha: "2026-12-31"
-estado: borrador
+estado: revisada
 autores:
   - nombre: "Javier Díaz Evans"
     orcid: "https://orcid.org/0009-0009-1798-947X"
@@ -18,3 +18,7 @@ datos:
   - nombre: Zeek (zeek/zeek, commit 13366d6, carpeta scripts/)
     url: https://github.com/zeek/zeek
     descarga: "2026-12-31"
+revision:
+  filtro_automatico: verde (2026-12-31, 46 términos)
+  revisor_humano: "Javier Díaz Evans (autor; checklist completa)"
+  fecha_revision: "2026-12-31"
