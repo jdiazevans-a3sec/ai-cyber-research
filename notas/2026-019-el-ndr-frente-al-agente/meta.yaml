@@ -11,6 +11,7 @@ palabras_clave: [NDR, network detection, Suricata, Zeek, signatures, encrypted t
 acm_ccs: ["Security and privacy → Intrusion/anomaly detection and malware mitigation", "Networks → Network monitoring"]
 idiomas: [es, en]   # nota.md (original) y nota.en.md
 arxiv_categoria: cs.CR
+doi: "10.5281/zenodo.25829459"
 datos:
   - nombre: ET Open para Suricata 7.0.3 (versión 11367; huella sha256 en experimento/descargar.sh)
     url: https://rules.emergingthreats.net/
